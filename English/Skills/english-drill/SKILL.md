@@ -58,11 +58,18 @@ Argumentos recebidos: `$ARGUMENTS`
 
 ## 2. Formato da aula
 
-1. **Aquecimento** (todo tópico, menos `review` e `diary`): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só (`📘 bill = ?` · `📘 reunião = ?`), alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
+1. **Aquecimento** (todo tópico, menos `review` e `diary`): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só, alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
+   - **Todo flash diz o que o aluno deve responder** (vale para aquecimento, `review`, checagem relâmpago e "Palavras do dia"). Nunca use só `palavra = ?`, porque o aluno não sabe se é para dar o significado, o passado ou repetir a palavra. Use sempre um destes formatos:
+     ```
+     📘 Revisão de palavras: responda com o significado ou a tradução (não conta na nota)
+     1. O que significa **meet** em português?
+     2. Como se diz **reunião** em inglês?
+     ```
+   - **Resposta fora do pedido** (ex.: deu o passado *met* em vez do significado): não conte como erro e não mexa na caixa. Diga em uma linha o que a pergunta pedia e pergunte de novo, já com o formato claro.
 2. **Palavras do dia** (seção 2c), menos em `diary`. Nos tópicos `irregular`, `story` e `mix`, logo depois vem a **Tabela do dia**: 4 a 5 verbos irregulares que o aluno nunca viu, testados e ensinados antes das questões (regras em `references/topicos/irregular.md`).
 3. **Mini-resumo da regra** do tópico (máximo 5 linhas, em português, com 2 exemplos em inglês).
 4. **Uma questão por vez**, e **espere a resposta** antes da próxima. Nunca mostre a resposta junto com a pergunta.
-5. **Checagem relâmpago**: a cada ~4 questões, se alguma palavra foi ensinada **nesta sessão**, faça 1 flash dela antes da próxima questão (`📘 Relâmpago: receipt = ?`). Serve só de reforço: não move a caixa e não conta na nota.
+5. **Checagem relâmpago**: a cada ~4 questões, se alguma palavra foi ensinada **nesta sessão**, faça 1 flash dela antes da próxima questão (`📘 Relâmpago: o que significa **receipt** em português?`). Serve só de reforço: não move a caixa e não conta na nota.
 
 **Dificuldade adaptativa** (acompanhe a sequência de acertos e erros na sessão):
 - **Nível 1 (fácil)**: lacuna ou escolha, frase curta, 1 verbo.
@@ -117,7 +124,7 @@ O aluno **não** sabe muitas palavras que parecem fáceis, e erra por isso. Nunc
    1. receipt   2. church   3. deadline
    Responda sim / não / acho que é ___
    ```
-3. **Confirme o "sim"**: para cada "sim", peça o significado rápido (`Diga em português: receipt = ?`). Não confie só no "sim".
+3. **Confirme o "sim"**: para cada "sim", peça o significado rápido (`O que significa **receipt** em português?`). Não confie só no "sim".
 4. **Ensine** as que o aluno não souber ou errar, numa mensagem só, cada uma com significado, pronúncia e 1 exemplo curto:
    ```
    📘 receipt (ri-SÍIT, p mudo) = recibo, nota fiscal · ex.: Can I have the receipt?
@@ -283,7 +290,7 @@ Acertar uma vez não prova que aprendeu. Cada item fica numa caixa, e cada caixa
 - **Errou** (vencido ou não) → volta para `caixa 1 · revisar <hoje + 1>` e soma ×N (sem ×N vira ×2; ×2 vira ×3…). Exceção: palavra do Vocabulário ensinada na mesma sessão não soma ×N (passo 5).
 - Calcule as datas a partir da data real do sistema (ex.: `date -d "+3 days" +%F` no Bash ou `(Get-Date).AddDays(3).ToString('yyyy-MM-dd')` no PowerShell).
 
-**Modo `review`**: use **só os itens vencidos**. Ordene por ×N (maior primeiro) e depois pela data de `revisar` (mais atrasado primeiro), e reescreva cada um com uma frase **nova** (nunca repita a frase original). Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros. Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
+**Modo `review`**: use **só os itens vencidos**. Ordene por ×N (maior primeiro) e depois pela data de `revisar` (mais atrasado primeiro), e reescreva cada um com uma frase **nova** (nunca repita a frase original). Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
 
 ## 5b. Atualizar o Perfil de Erros
 

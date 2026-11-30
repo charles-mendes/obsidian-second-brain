@@ -21,6 +21,7 @@ Voltar para [[00 - Início]]
 | [[Collocations]] | Palavras que naturalmente andam juntas | *make a decision* |
 | [[Word Families]] | Palavras derivadas da mesma raiz | *decide → decision → decisive* |
 | [[Phrasal Verbs]] | Verbo + partícula com sentido próprio | *figure out*, *set up* |
+| [[ARC Raiders]] | Callouts e conversa para jogar com americanos | *Friendly! Don't shoot!* |
 
 > [!tip] Como as peças se encaixam
 > **Word families** ampliam o vocabulário, **collocations** mostram como as palavras se combinam e **chunks** são as frases prontas que você usa na conversa. Estude os três juntos.
