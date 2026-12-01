@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Skills/english-drill/SKILL.md",
+                "file": "Análise de Inglês/Caderno de Erros.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SKILL"
+              "title": "Caderno de Erros"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#p2",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -194,8 +195,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b96f73cd2ae48225",
+  "active": "d5671c9431c6a02a",
   "lastOpenFiles": [
+    "Skills/english-drill/SKILL.md",
     "Skills/sedODb2QW",
     "Skills/sed2Was2F",
     "Análise de Inglês/Caderno de Erros.md",
@@ -203,7 +205,6 @@
     "Skills/lang-tutor/LICENSE.md",
     "Skills/lang-tutor/languages/english.md",
     "Skills/lang-tutor/languages/_common.md",
-    "Skills/english-drill/SKILL.md",
     "Skills/README.md",
     "Skills/lang-tutor/SKILL.md.tmp.26036.019a2f4b05c5",
     "Skills/lang-tutor/languages",
@@ -215,7 +216,6 @@
     "Análise de Inglês/Caderno de Erros.md.tmp.10684.41445d57e539",
     "Análise de Inglês/Análise do ChatGPT.md",
     "Tutor-English/lang-tutor/test/run-skill-tests.sh",
-    "Tutor-English/lang-tutor/test",
     "Tutor-English/lang-tutor/skills/lang-tutor/languages/_common.md",
     "Tutor-English/lang-tutor/skills/lang-tutor/languages/vietnamese.md",
     "Tutor-English/lang-tutor/skills/lang-tutor/languages/ukrainian.md",
