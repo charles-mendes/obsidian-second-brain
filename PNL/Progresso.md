@@ -1,7 +1,7 @@
 # Progresso em PNL
 
-**Módulo atual:** 1 — Fundamentos e pressupostos
-**Desafio da semana:** —
+**Módulo atual:** 1 — Fundamentos e pressupostos (quiz feito 4/5 ✅ · falta o exercício prático)
+**Desafio da semana:** observar 1 situação em que duas pessoas reagiram diferente à mesma coisa (mapa x território) e contar na próxima sessão. Vale como o exercício prático do Módulo 1.
 
 ## Módulos
 - [ ] 1 — Fundamentos e pressupostos
@@ -23,3 +23,4 @@
 ## Histórico de sessões
 | Data | Tipo | Módulo | Acertos | Observação |
 |---|---|---|---|---|
+| 2026-12-01 | aula | 1 — Fundamentos e pressupostos | 4/5 | Errou mapa x território (confundiu com flexibilidade). Pulou o exercício prático. |
