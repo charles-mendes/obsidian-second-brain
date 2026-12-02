@@ -1,10 +1,10 @@
 # Progresso em PNL
 
-**Módulo atual:** 1 — Fundamentos e pressupostos (quiz feito 4/5 ✅ · falta o exercício prático)
-**Desafio da semana:** observar 1 situação em que duas pessoas reagiram diferente à mesma coisa (mapa x território) e contar na próxima sessão. Vale como o exercício prático do Módulo 1.
+**Módulo atual:** 2 — Objetivos bem formulados (aula dada ✅ · quiz parou na 4 com 3/3 · falta: perguntas 4-5 + exercício prático)
+**Desafio da semana:** quando alguém reclamar de você, antes de responder pergunte-se: "qual é o mapa dela agora? o que ela quer?" — contar 1 caso na próxima sessão.
 
 ## Módulos
-- [ ] 1 — Fundamentos e pressupostos
+- [x] 1 — Fundamentos e pressupostos (concluído 2026-12-01)
 - [ ] 2 — Objetivos bem formulados
 - [ ] 3 — Sistemas representacionais (VAC)
 - [ ] 4 — Rapport
@@ -24,3 +24,5 @@
 | Data | Tipo | Módulo | Acertos | Observação |
 |---|---|---|---|---|
 | 2026-12-01 | aula | 1 — Fundamentos e pressupostos | 4/5 | Errou mapa x território (confundiu com flexibilidade). Pulou o exercício prático. |
+| 2026-12-01 | prática | 1 — Fundamentos e pressupostos | exercício ✅ | Esposa x trabalho: separou território dos mapas e usou intenção positiva sem brigar. Módulo 1 concluído (quiz 4/5 + exercício). |
+| 2026-12-01 | aula | 2 — Objetivos bem formulados | 3/3 (parou na 4) | Acertou positivo, especificidade, ecologia e controle (com ótima justificativa). Pediu para fechar. |

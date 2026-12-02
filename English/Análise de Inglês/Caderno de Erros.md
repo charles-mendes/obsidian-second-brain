@@ -19,6 +19,8 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-01 | review | 4 | 6 |
 | 2026-12-01 | review (2ª) | 2 | 6 |
 | 2026-12-01 | review (3ª) | 3 | 6 |
+| 2026-12-01 | present-past (parou na 3) | 2 | 2 |
+| 2026-12-01 | have-to-must (parou na 1) | 0 | 1 |
 
 ## Erros para revisar
 
@@ -64,6 +66,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p8 · night · **naturalidade** — ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p1 · cost · **story** — ❌ my father taught me to drive, and the classes costs 500 reais → ✅ ...and the classes cost 500 reais — 💡 last year vale para os dois verbos; cost é igual nas 3 formas (cost/cost/cost), então "costs" é presente (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p10 · arrive · **present-past** — ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived (2026-12-01) · caixa 1 · revisar 2026-12-02
+- [ ] #p11 · work · **have-to-must** — ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") (2026-12-01) · caixa 1 · revisar 2026-12-02
 
 ## Pronúncia
 

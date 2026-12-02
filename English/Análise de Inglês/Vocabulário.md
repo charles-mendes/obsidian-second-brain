@@ -19,6 +19,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×3 · caixa 1 · revisar 2026-12-02
 - [ ] craft (kréft) = fabricar, criar (um item) (≠ build = construir) · ex.: I craft ammo in the workshop. · aprendida 2026-11-29 ×3 · caixa 1 · revisar 2026-12-02
 - [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
+- [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 1 · revisar 2026-12-02
 
 ## Conhecidas
 

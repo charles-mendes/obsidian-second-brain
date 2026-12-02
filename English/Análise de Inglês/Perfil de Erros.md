@@ -16,10 +16,10 @@ As contagens são recalculadas a partir das tags (#p1, #p2…) do [[Caderno de E
 | 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 6 | 4 |
 | 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 12 | 4 |
 | 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** | 7 | 4 |
+| 11 | **Verbo depois de *to* / *did* fora da forma base** | *how to **drove*** · *forgot to **paid*** · *forgot **payment*** | 5 | 3 |
 | 6 | **she/he para coisas** | *the meeting… **she** began* · *the class… **she** began* | 3 | 2 |
 | 7 | **Artigo/plural com tempo** | *on **the** Saturday* (2× — não vê o "the" ao corrigir) · *every single day**s*** | 3 | 2 |
 | 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 7 | 2 |
-| 11 | **Verbo depois de *to* / *did* fora da forma base** | *how to **drove*** · *forgot to **paid*** · *forgot **payment*** | 4 | 2 |
 | 12 | **Não sabe o passado do irregular** (chuta outra família ou deixa no presente) | *take → **taught*** · *wake → **wook*** · *This morning I **take** a shower* | 4 | 2 |
 
 ## Candidatos a padrão (#novo)
