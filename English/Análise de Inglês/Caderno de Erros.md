@@ -22,7 +22,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-01 | present-past (parou na 3) | 2 | 2 |
 | 2026-12-01 | have-to-must (parou na 1) | 0 | 1 |
 | 2026-12-02 | nivel (Present) | 3 | 9 |
-| 2026-12-02 | unit 1 (be-have) (parou na 1) | 1 | 2 |
+| 2026-12-02 | unit 1 (be-have) | 6 | 8 |
 
 ## Erros para revisar
 
@@ -76,6 +76,8 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p11 · does · **do-does-did** — ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p10 · every · **continuous** — ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p11 · will · **future** — ❌ I will going → ✅ I will go — 💡 depois de will, forma base (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #novo · live · **be-have** — ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p8 · a · **articles** — ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) · caixa 1 · revisar 2026-12-03
 
 ## Pronúncia
 

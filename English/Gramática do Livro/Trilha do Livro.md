@@ -10,7 +10,7 @@ tags:
 Mantida pela skill `/english-drill` (seção 7). Livro que a professora passou: 115 unidades, do A1 ao B1. Sumário original em [[conteudo-gramatica-ingles]].
 Voltar para [[Mapa - Inglês]] · Erros em [[Caderno de Erros]] · Padrões em [[Perfil de Erros]]
 
-Unidade atual: Unit 1 — am/is/are (🎯)
+Unidade atual: Unit 4 — are you doing? (present continuous questions) (🎯)
 Nivelamento: feito Present (1-9) em 2026-12-02 · próxima: Past (10-14)
 
 | Status | Significa |
@@ -33,7 +33,7 @@ Nivelamento: feito Present (1-9) em 2026-12-02 · próxima: Past (10-14)
 
 | Unit | Tema | Tópico | Status | Última vez | Nota |
 |---|---|---|---|---|---|
-| 1 | am/is/are | be-have | 🎯 | 2026-12-02 | nivel ✘ |
+| 1 | am/is/are | be-have | ✅ | 2026-12-02 | 80% (4/5) |
 | 2 | am/is/are (questions) | be-have | 🔎 | 2026-12-02 | nivel ✔ |
 | 3 | I am doing (present continuous) | continuous | 🔎 | 2026-12-02 | nivel ✔ |
 | 4 | are you doing? (present continuous questions) | continuous | 🎯 | 2026-12-02 | nivel ✘ |

@@ -10,7 +10,7 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
 | # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |
 |---|---|---|---|---|
-| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 13 | 8 |
+| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 14 | 9 |
 | 1 | **Volta pro presente no 2º verbo** depois de *and / but / so* | *paid the bill and **leave** home* · *found a blueprint and **building*** · *A player **shoot** me and **get** my loot* (sabia "shot" no teste!) | 13 | 7 |
 | 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** | 9 | 6 |
 | 11 | **Verbo depois de *to* / *did* fora da forma base** | *how to **drove*** · *forgot to **paid*** · *Does your brother **lives**…?* | 9 | 6 |
@@ -31,6 +31,7 @@ Erros que ainda não se encaixam numa linha acima. Quando uma mesma ideia somar 
 |---|---|---|
 | *a/an* com plural (*an American players*) | an | 1 |
 | Usa *do* em pergunta de present continuous (*What do you cooking?*) | do | 1 |
+| *am/is/are* junto com verbo de ação (*I'm live in Pinhais*) | live | 1 |
 
 ## Verbos irregulares que o aluno já errou
 

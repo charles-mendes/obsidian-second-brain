@@ -19,7 +19,7 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 <!-- resumo -->
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
-| [[#Padrão 8 — Calcos do português]] | 8 | 0 | 13 |
+| [[#Padrão 8 — Calcos do português]] | 9 | 0 | 14 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 13 |
 | [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 6 | 0 | 9 |
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 6 | 0 | 9 |
@@ -29,9 +29,9 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 5 — Palavras parecidas]] | 4 | 0 | 6 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 6 |
 | [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 4 |
-| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
-| [[#Candidatos a padrão (#novo)]] | 2 | 0 | 2 |
+| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
+| [[#Candidatos a padrão (#novo)]] | 3 | 0 | 3 |
 <!-- /resumo -->
 
 ---
@@ -237,6 +237,7 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · caixa 1
 - 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · caixa 1
 - 🔄 ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 · *be-have* · desde 2026-12-02 · caixa 1
+- 🔄 ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") · *articles* · desde 2026-12-02 · caixa 1
 <!-- /erros:p8 -->
 
 ---
@@ -355,4 +356,5 @@ Erros que ainda não se encaixam num padrão acima. Quando uma mesma ideia apare
 <!-- erros:novo -->
 - 🔄 ❌ an American players → ✅ an American player — 💡 a/an só com singular · *articles* · desde 2026-11-29 · caixa 2
 - 🔄 ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do · *continuous* · desde 2026-12-02 · caixa 1
+- 🔄 ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) · *be-have* · desde 2026-12-02 · caixa 1
 <!-- /erros:novo -->

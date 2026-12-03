@@ -21,6 +21,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
 - [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 1 · revisar 2026-12-02
 - [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 1 · revisar 2026-12-03
+- [ ] service (SÂR-vis) = culto (de igreja), também serviço · ⚠️ cult = seita · ex.: The service is at 7. · aprendida 2026-12-02 · caixa 1 · revisar 2026-12-03
 
 ## Conhecidas
 
