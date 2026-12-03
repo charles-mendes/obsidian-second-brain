@@ -2,6 +2,7 @@
 
 Mantido pela skill /english-drill. Ela **lê** este arquivo no início de cada sessão e **atualiza** no fim.
 As contagens são recalculadas a partir das tags (#p1, #p2…) do [[Caderno de Erros]].
+Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
 Última atualização: 2026-12-02
 

@@ -1,0 +1,71 @@
+#!/usr/bin/perl
+# Atualiza "Padrões de Erro.md" a partir do "Caderno de Erros.md".
+# Reescreve SÓ o que está entre as marcações <!-- resumo --> e <!-- erros:pN --> / <!-- erros:novo -->.
+# As explicações de cada padrão ficam intactas.
+#
+# Uso:  perl padroes.pl ["<pasta Análise de Inglês>"]
+# Saída: uma linha de resumo; "SEM SEÇÃO: pN" se um padrão do caderno ainda não tem seção no arquivo.
+use strict;
+use warnings;
+use utf8;
+use open qw(:std :encoding(UTF-8));
+
+my $dir = $ARGV[0] // '/c/Users/Charles Mendes/Documents/English Obsidian/English/Análise de Inglês';
+my $caderno = "$dir/Caderno de Erros.md";
+my $padroes = "$dir/Padrões de Erro.md";
+
+sub slurp { my ($f) = @_; open(my $h, '<', $f) or die "Não abriu $f: $!\n"; local $/; my $t = <$h>; close $h; return $t; }
+
+# ---- 1. Ler os erros do caderno ----
+my (%itens, %vezes, %abertos, %dominados);
+for my $l (split /\r?\n/, slurp($caderno)) {
+    next unless $l =~ /^- \[( |x)\] ((?:#\w+ )+)· (\S+) · \*\*(.+?)\*\* — (.*?) \((\d{4}-\d\d-\d\d)\)( ×(\d+))?(.*)$/;
+    my ($check, $tags, $kw, $topico, $corpo, $data, $n, $resto) = ($1, $2, $3, $4, $5, $6, $8 // 1, $9);
+    my @tags = map { s/^#//r } split ' ', $tags;
+    my $dom = $check eq 'x';
+    my ($caixa) = $resto =~ /caixa (\d)/;
+    my ($quando) = $resto =~ /dominado (\d{4}-\d\d-\d\d)/;
+    for my $t (@tags) {
+        my @outros = map { s/^p/padrão /r } grep { $_ ne $t && $_ ne 'novo' } @tags;
+        my $txt = "- " . ($dom ? "✅" : "🔄") . " $corpo · *$topico* · desde $data" . ($n > 1 ? " ×$n" : '');
+        $txt .= $dom ? " · dominado " . ($quando // '') : (defined $caixa ? " · caixa $caixa" : '');
+        $txt .= " · também " . join(', ', @outros) if @outros;
+        push @{ $itens{$t} }, { txt => $txt, dom => $dom, n => $n };
+        $vezes{$t} += $n;
+        $dom ? $dominados{$t}++ : $abertos{$t}++;
+    }
+}
+
+# ---- 2. Reescrever os blocos ----
+my $doc = slurp($padroes);
+my %nome;
+while ($doc =~ /^## Padrão (\d+) — (.+?)\s*$/mg) { $nome{"p$1"} = "Padrão $1 — $2"; }
+
+my %tem_bloco;
+$doc =~ s{(<!-- erros:(\w+) -->)\n.*?(<!-- /erros:\2 -->)}{
+    my ($ini, $t, $fim) = ($1, $2, $3);
+    $tem_bloco{$t} = 1;
+    my @l = sort { $a->{dom} <=> $b->{dom} || $b->{n} <=> $a->{n} } @{ $itens{$t} // [] };
+    my $corpo = @l ? join("\n", map { $_->{txt} } @l) : '_Nenhum erro registrado._';
+    "$ini\n$corpo\n$fim";
+}gse;
+
+my @ps = sort { ($abertos{$b} // 0) <=> ($abertos{$a} // 0) || ($vezes{$b} // 0) <=> ($vezes{$a} // 0) }
+         grep { exists $nome{$_} } keys %nome;
+my $tab = "| Padrão | Abertos | Dominados | Vezes |\n|---|---|---|---|\n";
+for my $p (@ps) {
+    my $ab = $abertos{$p} // 0;
+    $tab .= sprintf "| [[#%s]] | %s | %d | %d |\n", $nome{$p}, ($ab ? $ab : '✅ 0'), $dominados{$p} // 0, $vezes{$p} // 0;
+}
+my $nv = $abertos{novo} // 0;
+$tab .= "| [[#Candidatos a padrão (#novo)]] | $nv | " . ($dominados{novo} // 0) . " | " . ($vezes{novo} // 0) . " |";
+$doc =~ s{(<!-- resumo -->)\n.*?(<!-- /resumo -->)}{$1\n$tab\n$2}s;
+
+open(my $o, '>', $padroes) or die "Não gravou $padroes: $!\n";
+print $o $doc;
+close $o;
+
+# ---- 3. Avisos ----
+my $total = 0; $total += $_ for values %abertos;
+print "Padrões de Erro.md atualizado: ", scalar(@ps), " padrões, $total itens abertos (contando cada tag).\n";
+for my $t (sort keys %itens) { print "SEM SEÇÃO: $t\n" unless $tem_bloco{$t}; }

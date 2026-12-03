@@ -57,6 +57,7 @@ Argumentos recebidos: `$ARGUMENTS`
 | Perfil de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
 | Caderno de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
 | Vocabulário | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
+| Padrões de Erro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
 | Trilha do Livro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
 | Apostilas | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Apostilas\` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 
@@ -329,6 +330,9 @@ Arquivo: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de
 5. **Padrão dominado**: se um padrão ficar com 0 abertos, mova a linha para o fim e escreva `✅ dominado` em "Abertos".
 6. **Verbos irregulares**: acrescente à lista os verbos irregulares novos que o aluno errou.
 7. Atualize a linha "Última atualização" com a data real.
+8. **Padrões de Erro.md**: rode `perl "C:/Users/Charles Mendes/Documents/English Obsidian/English/Skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão.
+   - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
+   - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
 
 No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
 
@@ -343,7 +347,7 @@ No fim, mostre:
 📒 Caderno: N erros abertos (−X dominados hoje, +Y novos) · ⬆️ Z subiram de caixa
 📘 Vocabulário: +N novas · M revisadas · K conhecidas
 📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
-📝 Erros salvos em: Análise de Inglês/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Vocabulário.md)
+📝 Erros salvos em: Análise de Inglês/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Vocabulário.md, explicação de cada padrão em Padrões de Erro.md)
 📖 Livro: Unit N ✅ concluída / 🟡 em treino · apostila em Gramática do Livro/Apostilas/… · 📗 no livro: faça os exercícios da Unit N e confira no Key (p. 283)   ← só nos modos do livro
 ➡️ Próximo passo sugerido: /english-drill <tópico>
 ```

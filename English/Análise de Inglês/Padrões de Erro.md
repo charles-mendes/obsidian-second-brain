@@ -1,0 +1,358 @@
+---
+tags:
+  - ingles
+  - erros
+---
+
+# Padrões de Erro — Inglês
+
+Cada padrão é um **tipo de erro que se repete** nas suas respostas. Aqui está a explicação de cada um (por que acontece e como consertar) e **todos os erros reais** que você cometeu nele.
+
+Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Erros]] · Contagens: [[Perfil de Erros]]
+
+> [!info] Como este arquivo funciona
+> - As explicações são fixas. As listas **"Meus erros"** e o **Resumo** são refeitos automaticamente a partir do [[Caderno de Erros]] no fim de cada sessão do `/english-drill`. Não edite as listas à mão: o que for escrito entre as marcações `<!-- erros:… -->` é sobrescrito.
+> - 🔄 = erro ainda em revisão · ✅ = dominado · `×N` = quantas vezes você errou · `caixa` = em que ponto da revisão espaçada ele está (1 a 4).
+
+## Resumo
+
+<!-- resumo -->
+| Padrão | Abertos | Dominados | Vezes |
+|---|---|---|---|
+| [[#Padrão 8 — Calcos do português]] | 8 | 0 | 13 |
+| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 13 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 6 | 0 | 9 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 6 | 0 | 9 |
+| [[#Padrão 4 — Preposição com lugar e movimento]] | 4 | 0 | 12 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 4 | 0 | 9 |
+| [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 8 |
+| [[#Padrão 5 — Palavras parecidas]] | 4 | 0 | 6 |
+| [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 6 |
+| [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 4 |
+| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
+| [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
+| [[#Candidatos a padrão (#novo)]] | 2 | 0 | 2 |
+<!-- /resumo -->
+
+---
+
+## Padrão 1 — Volta pro presente no 2º verbo
+
+> [!question] O que é
+> Você começa a frase no passado e, depois de *and / but / so*, o 2º verbo volta para o presente: *Yesterday I paid the bill and **leave** home.*
+
+**Por que acontece:** em português, o passado fica "colado" em cada verbo e você não precisa pensar nisso. Em inglês, o verbo regular muda com o -ed e o irregular muda de forma, e quem fala português relaxa no 2º verbo, porque a atenção ficou no 1º.
+
+**Como consertar:**
+- 🔢 **Conte os verbos** antes de enviar: quantos verbos tem a frase? Cada um precisa estar no passado.
+- A palavra de tempo (*yesterday, last week*) vale para **todos** os verbos da frase, não só para o primeiro.
+
+✅ *Yesterday I **paid** the bill **and left** home.* · *I found a blueprint **and crafted** a new shield.*
+
+Treinar: `/english-drill story`
+
+### Meus erros
+<!-- erros:p1 -->
+- 🔄 ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder · *present-past* · desde 2026-11-23 ×5 · caixa 2
+- 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · caixa 2
+- 🔄 ❌ so I pay with my credit card → ✅ so I paid with my credit card — 💡 pay → paid; "so" continua a mesma história no passado · *irregular* · desde 2026-11-24 ×2 · caixa 2
+- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · caixa 2 · também padrão 6
+- 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ my father taught me to drive, and the classes costs 500 reais → ✅ ...and the classes cost 500 reais — 💡 last year vale para os dois verbos; cost é igual nas 3 formas (cost/cost/cost), então "costs" é presente · *story* · desde 2026-12-01 · caixa 1
+<!-- /erros:p1 -->
+
+---
+
+## Padrão 2 — Regulariza verbo irregular com -ed
+
+> [!question] O que é
+> Você coloca **-ed** num verbo irregular: *thinked, teached, payed, costed*.
+
+**Por que acontece:** a regra do -ed funciona para a maioria dos verbos, e o cérebro aplica ela em todos. Isso é natural (crianças nativas fazem o mesmo), mas na escrita fica errado.
+
+**Como consertar:**
+- Verbo **muito comum** (*think, pay, go, get, take*) → desconfie: quase sempre é irregular.
+- Aprenda por **famílias**: *think/thought, teach/taught, buy/bought* · *pay/paid, say/said* · *cost/cost, put/put, cut/cut* (iguais nas 3 formas).
+
+✅ *My boss **thought** the project was ready.* · *We **paid** the bill.*
+
+Treinar: `/english-drill irregular`
+
+### Meus erros
+<!-- erros:p2 -->
+- 🔄 ❌ The keyboard costed 200 reais → ✅ The keyboard cost 200 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt) · *irregular* · desde 2026-11-23 ×2 · caixa 1
+- 🔄 ❌ We payed the bill → ✅ We paid the bill — 💡 pay → paid; verbo muito comum = desconfie do -ed; -ay → -aid (pay/paid, say/said) · *irregular* · desde 2026-11-23 ×2 · caixa 2
+- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · caixa 3 · também padrão 3
+- 🔄 ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught · *irregular* · desde 2026-11-23 · caixa 3
+<!-- /erros:p2 -->
+
+---
+
+## Padrão 3 — Confunde verbos irregulares parecidos
+
+> [!question] O que é
+> Você sabe que o verbo é irregular, mas usa o passado de **outro** verbo: *thought x took*, *got (recebi) x paid (paguei)*, *get (pegou) x took*.
+
+**Por que acontece:** os passados irregulares são curtos e parecidos (*took, thought, taught, got*), e alguns verbos têm sentidos que se misturam em português ("pegar" pode ser *take* ou *get*).
+
+**Como consertar:**
+- Ligue cada passado ao **sentido**, não só ao som: *took* = pegou/levou (*take*) · *got* = recebeu/conseguiu (*get*) · *paid* = pagou (*pay*).
+- Na dúvida, volte para a forma base e pergunte: "qual é o verbo no presente?"
+
+✅ *A player **took** my loot.* · *I **paid** the bill* (não *got*).
+
+Treinar: `/english-drill irregular`
+
+### Meus erros
+<!-- erros:p3 -->
+- 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 2 · também padrão 4
+- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · caixa 3 · também padrão 2
+- 🔄 ❌ I got the bill (querendo dizer "paguei") → ✅ I paid the bill — 💡 got = recebi; paid = paguei · *vocabulário* · desde 2026-11-23 · caixa 2
+- 🔄 ❌ (pegou meu loot) get my loot → ✅ took my loot — 💡 pegar de alguém = take → took; got = recebeu, conseguiu · *irregular* · desde 2026-11-29 · caixa 2
+<!-- /erros:p3 -->
+
+---
+
+## Padrão 4 — Preposição com lugar e movimento
+
+> [!question] O que é
+> Você usa *at* onde o inglês usa *to*, ou coloca preposição onde não tem: *went **at** office*, *left **at** house*, *went **to home***.
+
+**Por que acontece:** o português usa "em/a/para" de um jeito diferente do inglês ("fui **no** escritório", "saí **de** casa").
+
+**Como consertar:**
+- **Movimento** (*go, come*) → **to**: *go **to** the office*.
+- **Posição** (estar lá) → **at**: *I'm **at** work, **at** church*.
+- ***home*** **não leva preposição** com movimento: *go home, leave home, get home*.
+- ***leave*** **não leva preposição**: *I left the restaurant*.
+
+✅ *I **went to** the office.* · *He **left home** at 8.*
+
+Treinar: `/english-drill prepositions`
+
+### Meus erros
+<!-- erros:p4 -->
+- 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 2 · também padrão 3
+- 🔄 ❌ He left at house → ✅ He left home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house · *preposições* · desde 2026-11-23 ×3 · caixa 1
+- 🔄 ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×3 · caixa 1
+- 🔄 ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church · *preposições* · desde 2026-12-01 · caixa 1
+<!-- /erros:p4 -->
+
+---
+
+## Padrão 5 — Palavras parecidas
+
+> [!question] O que é
+> Você troca palavras que têm som ou escrita parecidos: *bill x build*, *meeting x met x meet*, *play x player*, *miss x mess*.
+
+**Por que acontece:** quando a palavra ainda é nova, o cérebro guarda só o "formato" dela, e palavras parecidas se misturam.
+
+**Como consertar:**
+- Aprenda as duas **juntas**, com um exemplo cada: *I paid the **bill*** (conta) x *They **build** houses* (construir).
+- Repare na **classe da palavra**: depois de *a/the* vem coisa (*the meeting, a player*); depois de *I/we* vem ação (*I meet, we play*).
+
+✅ *The **meeting** was at 10.* · *A **player** shot me.*
+
+Treinar: `/english-drill review` (e o [[Vocabulário]])
+
+### Meus erros
+<!-- erros:p5 -->
+- 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · caixa 2
+- 🔄 ❌ the met was at 10 AM → ✅ the meeting was at 10 AM — 💡 meeting = reunião; met = passado de meet; meet = encontrar · *vocabulário* · desde 2026-11-24 ×2 · caixa 2
+- 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ meet = reunião → ✅ meet = encontrar, conhecer; reunião = meeting — 💡 a/the + meeting (coisa); I/we + meet (ação) · *vocabulário* · desde 2026-11-29 · caixa 2
+<!-- /erros:p5 -->
+
+---
+
+## Padrão 6 — she e he para coisas
+
+> [!question] O que é
+> Você usa *she/he* para coisas: *the meeting… **she** began*.
+
+**Por que acontece:** no português, toda coisa tem gênero (a reunião → **ela**). No inglês, coisa não tem gênero: é sempre **it**.
+
+**Como consertar:** se não é pessoa (nem animal de estimação), é **it** (sujeito e objeto) e **its** (dono).
+
+✅ *The meeting began at 10. **It** was long.* · *The app has **its** own login.*
+
+Treinar: `/english-drill pronouns`
+
+### Meus erros
+<!-- erros:p6 -->
+- 🔄 ❌ the meeting... she began → ✅ it began — 💡 she/he só para pessoas; coisas = it; 2026-11-30: the class… she began · *gramática* · desde 2026-11-24 ×2 · caixa 2
+- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · caixa 2 · também padrão 1
+<!-- /erros:p6 -->
+
+---
+
+## Padrão 7 — Artigo e plural com tempo
+
+> [!question] O que é
+> Você coloca *the* ou plural em expressões de tempo: *on **the** Saturday*, *every single day**s***.
+
+**Por que acontece:** o português diz "**no** sábado" (em + **o**) e "todos os dia**s**". O inglês não usa artigo com os dias da semana e usa singular depois de *every*.
+
+**Como consertar:**
+- Dia da semana: ***on Saturday*** (sem *the*).
+- ***every*** + **singular**: *every day, every week*.
+
+✅ *I go to church **on Saturday**.* · *I study **every day**.*
+
+Treinar: `/english-drill articles`
+
+### Meus erros
+<!-- erros:p7 -->
+- 🔄 ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir · *articles* · desde 2026-11-23 ×2 · caixa 2
+- 🔄 ❌ every single days → ✅ every single day — 💡 depois de every, substantivo no singular · *gramática* · desde 2026-11-23 · caixa 2
+<!-- /erros:p7 -->
+
+---
+
+## Padrão 8 — Calcos do português
+
+> [!question] O que é
+> Você traduz **palavra por palavra** do português, e a frase sai com a estrutura do português: *bill of light* (conta de luz), *a shield **new*** (um escudo novo), *I **have** 35 years* (tenho 35 anos), *today early* (hoje cedo).
+
+**Por que acontece:** é o caminho mais natural para quem pensa em português e depois traduz. A gramática de cada palavra até está certa, mas a **montagem** é do português.
+
+**Como consertar:**
+- **Adjetivo antes do substantivo**: *a **new** shield*, *a **quick** shower*.
+- **Tipo de conta antes**: *water **bill***, *electricity **bill***, *phone **bill***.
+- **Idade e sensações com *be***: *I'm 35* · *I'm hungry*.
+- Aprenda **blocos prontos** (chunks): *this morning* (hoje de manhã), *tonight*, *go to church*, *shoot someone*.
+
+✅ *I**'m** 35.* · *I paid the **water bill**.* · *I bought a **new shield**.*
+
+Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill diary`
+
+### Meus erros
+<!-- erros:p8 -->
+- 🔄 ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water · *vocabulário* · desde 2026-11-23 ×4 · caixa 1
+- 🔄 ❌ I visited my church → ✅ I went to church — 💡 para quem frequenta: go to church, sem my/the/a · *naturalidade* · desde 2026-11-23 ×2 · caixa 2
+- 🔄 ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight · *naturalidade* · desde 2026-11-30 ×2 · caixa 1
+- 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · caixa 1
+- 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · caixa 1
+- 🔄 ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 · *be-have* · desde 2026-12-02 · caixa 1
+<!-- /erros:p8 -->
+
+---
+
+## Padrão 9 — -s da 3ª pessoa
+
+> [!question] O que é
+> Você esquece o **-s** com *he/she/it* no presente (*she usually **order***) ou coloca o -s com *I* (*I usually **plays***).
+
+**Por que acontece:** no português, todas as pessoas mudam o verbo ("eu trabalho, ele trabalha"). No inglês, só a 3ª pessoa muda, e a mudança é um -s pequeno, fácil de esquecer.
+
+**Como consertar:**
+- *he / she / it* (ou *my boss, my sister, the app*) no presente → **-s**: *she work**s***.
+- *I / you / we / they* → **sem -s**: *I work*.
+- Com *don't / doesn't*, o -s vai para o auxiliar e o verbo fica sem: *she **doesn't** work*.
+
+✅ *My boss **drives** to work.* · *I usually **take** the bus.*
+
+Treinar: `/english-drill present-past`, `/english-drill do-does-did`
+
+### Meus erros
+<!-- erros:p9 -->
+- 🔄 ❌ she usually order pizza → ✅ she usually orders pizza on Fridays — 💡 presente com he/she/it leva só -s (2026-12-01: orderer); hábito = on Fridays · *present-past* · desde 2026-11-27 ×4 · caixa 1
+- 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 2
+- 🔄 ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives · *present-past* · desde 2026-12-02 · caixa 1 · também padrão 10
+- 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 · caixa 1 · também padrão 11
+<!-- /erros:p9 -->
+
+---
+
+## Padrão 10 — Tempo verbal não segue a palavra de tempo
+
+> [!question] O que é
+> A frase tem uma palavra de tempo, mas o verbo está em outro tempo: *Last Sunday we **goes***, *usually he **bought***, *I'm going to church every Sunday*.
+
+**Por que acontece:** você escolhe o tempo do verbo "no automático", sem olhar para a palavra que já diz qual é o tempo.
+
+**Como consertar:** procure **primeiro** a palavra de tempo, e só depois escreva o verbo:
+
+| Palavra | Tempo |
+|---|---|
+| *usually, always, every day, on Sundays* | presente simples (*I go*) |
+| *yesterday, last week, ago, in 2020* | passado (*I went*) |
+| *now, right now, today, this week* | *am/is/are + -ing* (*I'm going*) |
+
+✅ *Last week she **cooked** lasagna, but she usually **makes** rice and beans.*
+
+Treinar: `/english-drill present-past`, `/english-drill continuous`
+
+### Meus erros
+<!-- erros:p10 -->
+- 🔄 ❌ Yesterday he brought..., but he usually brought → ✅ ...but he usually brings — 💡 cada verbo segue a SUA palavra de tempo: usually = presente · *present-past* · desde 2026-11-23 ×3 · caixa 2
+- 🔄 ❌ but last Friday she order pizza → ✅ but last Friday she ordered pizza — 💡 last Friday = passado → ordered (2026-12-01: orderer); cada verbo segue a SUA palavra de tempo (usually orders / last Friday ordered) · *present-past* · desde 2026-11-30 ×2 · caixa 1
+- 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · caixa 2
+- 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · caixa 1
+- 🔄 ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives · *present-past* · desde 2026-12-02 · caixa 1 · também padrão 9
+- 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · caixa 1
+<!-- /erros:p10 -->
+
+---
+
+## Padrão 11 — Verbo depois de to, do, did, will fora da forma base
+
+> [!question] O que é
+> Depois de uma palavra que "carrega" o tempo ou a pessoa (*to, do, does, did, will, can, has to*), você também muda o verbo principal: *forgot to **paid***, *Does he **lives**?*, *don't **works***, *will **going***.
+
+**Por que acontece:** em português, os dois verbos podem mudar ("esqueci de **pagar**" até fica na base, mas "ela **vai** **trabalhar**" usa 2 verbos com papéis diferentes). Em inglês existe uma regra fixa: **o tempo/a pessoa aparece uma vez só**.
+
+**Como consertar:**
+- Depois de ***to, do/does/did, don't/doesn't/didn't, will, can, must*** → **forma base**, sempre.
+- 🔑 O passado ou o -s aparece **uma vez só** na frase: *I **forgot** to pay* · *Does she **work**?* · *She **has** to work*.
+
+✅ *I forgot **to pay** the bill.* · *My sister **doesn't work** on Saturdays.*
+
+Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
+
+### Meus erros
+<!-- erros:p11 -->
+- 🔄 ❌ I forgot to paid / I forgot payment → ✅ I forgot to pay — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) · *gramática* · desde 2026-11-29 ×4 · caixa 1
+- 🔄 ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go · *irregular* · desde 2026-11-27 · caixa 2
+- 🔄 ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") · *have-to-must* · desde 2026-12-01 · caixa 1
+- 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 · caixa 1 · também padrão 9
+- 🔄 ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem · *do-does-did* · desde 2026-12-02 · caixa 1
+- 🔄 ❌ I will going → ✅ I will go — 💡 depois de will, forma base · *future* · desde 2026-12-02 · caixa 1
+<!-- /erros:p11 -->
+
+---
+
+## Padrão 12 — Não sabe o passado do irregular
+
+> [!question] O que é
+> Você não lembra o passado do verbo e chuta outra família (*take → **taught***, *wake → **wook***) ou deixa no presente (*This morning I **take** a shower*).
+
+**Por que acontece:** é um verbo que você ainda não decorou. O chute segue uma família parecida (*bought → taught*), o que mostra que você está tentando usar as regras, e isso é um bom sinal.
+
+**Como consertar:**
+- Estude os irregulares **por família**: *take/took, shake/shook* · *wake/woke, break/broke, speak/spoke*.
+- Os 20 mais usados primeiro (*go, get, take, make, see, come, know, think, leave, pay*…).
+
+✅ *This morning I **woke** up early and **took** a shower.*
+
+Treinar: `/english-drill irregular`
+
+### Meus erros
+<!-- erros:p12 -->
+- 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower → ✅ ...took a quick shower — 💡 não sabia o passado e aplicou a família -ought (bought); take → took, família shake/shook; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×2 · caixa 2
+- 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · caixa 1
+<!-- /erros:p12 -->
+
+---
+
+## Candidatos a padrão (#novo)
+
+Erros que ainda não se encaixam num padrão acima. Quando uma mesma ideia aparecer **3 vezes**, ela vira um padrão novo, com explicação própria.
+
+<!-- erros:novo -->
+- 🔄 ❌ an American players → ✅ an American player — 💡 a/an só com singular · *articles* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do · *continuous* · desde 2026-12-02 · caixa 1
+<!-- /erros:novo -->

@@ -14,6 +14,7 @@ Skills/
 ├── README.md
 ├── english-drill/
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
+│   ├── scripts/padroes.pl       # gera as listas do "Padrões de Erro.md" a partir do Caderno
 │   └── references/
 │       ├── falsos-cognatos.md    # tabela de falsos cognatos para brasileiro
 │       ├── livro.md              # mapa das 115 unidades do livro da professora → tópico
@@ -38,6 +39,7 @@ Dados do aluno (fora da skill, em `Análise de Inglês/`):
 |---|---|
 | `Caderno de Erros.md` | Histórico de sessões e cada erro com tag (`#p1`…), palavra-chave, caixa e data de revisão. Itens dominados vão para `## Dominados` |
 | `Perfil de Erros.md` | Padrões de erro do aluno, contagens recalculadas a partir do caderno e candidatos a padrão novo |
+| `Padrões de Erro.md` | Explicação de cada padrão (o que é, por que acontece, como consertar) e todos os erros do aluno em cada um. Listas geradas por `scripts/padroes.pl` a partir do Caderno |
 
 ## english-drill
 
