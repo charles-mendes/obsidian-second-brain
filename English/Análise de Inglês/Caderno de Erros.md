@@ -23,6 +23,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-01 | have-to-must (parou na 1) | 0 | 1 |
 | 2026-12-02 | nivel (Present) | 3 | 9 |
 | 2026-12-02 | unit 1 (be-have) | 6 | 8 |
+| 2026-12-02 | deck (todos) (parou na 2) | 0 | 1 |
 
 ## Erros para revisar
 
@@ -78,6 +79,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p11 · will · **future** — ❌ I will going → ✅ I will go — 💡 depois de will, forma base (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #novo · live · **be-have** — ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p8 · a · **articles** — ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p9 #p11 · become · **verb-patterns** — ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) (2026-12-02) · caixa 1 · revisar 2026-12-03
 
 ## Pronúncia
 

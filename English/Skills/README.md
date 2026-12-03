@@ -15,9 +15,11 @@ Skills/
 ├── english-drill/
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
 │   ├── scripts/padroes.pl       # gera as listas do "Padrões de Erro.md" a partir do Caderno
+│   ├── scripts/decks.mjs        # lê os decks do Anki (Decks/*.apkg), revisa em lotes e gera references/decks/
 │   └── references/
 │       ├── falsos-cognatos.md    # tabela de falsos cognatos para brasileiro
 │       ├── livro.md              # mapa das 115 unidades do livro da professora → tópico
+│       ├── decks/               # material dos decks do Anki, já revisado (frases por tópico, palavras.tsv, dificeis.md, correcoes.md)
 │       ├── pronuncia.md          # pronúncia "como brasileiro lê"
 │       └── topicos/              # um arquivo por tópico (regra, erros típicos, exemplos)
 │           ├── present-past.md  irregular.md  story.md  do-does-did.md  articles.md
@@ -44,7 +46,7 @@ Dados do aluno (fora da skill, em `Análise de Inglês/`):
 ## english-drill
 
 Tópicos: `present-past`, `irregular`, `story`, `do-does-did`, `articles`, `be-have`, `plurals`, `prepositions`, `phrasal`, `continuous`, `future`, `past-continuous`, `questions`, `comparatives`, `pronouns`, `present-perfect`, `verb-patterns`, `modals`, `there-it`, `auxiliaries`, `do-make`, `determiners`, `adverbs`, `clauses`, `passive`, `reported`.
-Modos: `mix`, `review`, `diary` e os do livro da professora: `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`.
+Modos: `mix`, `review`, `diary` e os do livro da professora: `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`. E `deck [nome]` para treinar com as cartas difíceis dos decks do Anki.
 
 ```
 /english-drill irregular 10

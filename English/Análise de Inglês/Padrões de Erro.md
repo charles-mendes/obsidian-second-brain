@@ -21,10 +21,10 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 9 | 0 | 14 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 13 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 6 | 0 | 9 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 7 | 0 | 10 |
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 6 | 0 | 9 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 5 | 0 | 10 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 4 | 0 | 12 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 4 | 0 | 9 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 8 |
 | [[#Padrão 5 — Palavras parecidas]] | 4 | 0 | 6 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 6 |
@@ -264,6 +264,7 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 2
 - 🔄 ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives · *present-past* · desde 2026-12-02 · caixa 1 · também padrão 10
 - 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 · caixa 1 · também padrão 11
+- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · caixa 1 · também padrão 11
 <!-- /erros:p9 -->
 
 ---
@@ -322,6 +323,7 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 - 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 · caixa 1 · também padrão 9
 - 🔄 ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem · *do-does-did* · desde 2026-12-02 · caixa 1
 - 🔄 ❌ I will going → ✅ I will go — 💡 depois de will, forma base · *future* · desde 2026-12-02 · caixa 1
+- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · caixa 1 · também padrão 9
 <!-- /erros:p11 -->
 
 ---

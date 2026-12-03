@@ -1,8 +1,8 @@
 ---
 name: english-drill
-description: Treino interativo de gramática inglesa para brasileiro (A1-A2), uma questão por vez, com correção explicada em português, revisão espaçada dos erros do próprio aluno, caderno de erros e vocabulário no Obsidian, checagem das palavras novas e pronúncia aproximada "como brasileiro lê". Use quando o aluno pedir treino de inglês, drill, exercício, prática, quiz, revisão de erros, aquecimento, diário em inglês ("diary"), ou citar um tópico (passado, verbos irregulares, do/does/did, artigos, verbo to be, plural, preposições, phrasal verbs, present continuous, futuro will/going to, past continuous, perguntas wh-, comparativos, pronomes, present perfect, voz passiva, modais can/must/should, there is/are, respostas curtas e so/neither, discurso indireto, -ing x to, do x make, some/any/much/many, advérbios e ordem das palavras, if/when/who/which). Também segue a trilha do livro da professora (Essential Grammar in Use, 115 unidades): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila da unit N", "meu progresso no livro", "corrigir meus exercícios do livro". Também quando disser "quero praticar inglês", "me testa", "revisar meus erros", "revisar vocabulário", "palavras novas", "pronúncia" ou "english practice/exercise/review". Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
+description: Treino interativo de gramática inglesa para brasileiro (A1-A2), uma questão por vez, com correção explicada em português, revisão espaçada dos erros do próprio aluno, caderno de erros e vocabulário no Obsidian, checagem das palavras novas e pronúncia aproximada "como brasileiro lê". Use quando o aluno pedir treino de inglês, drill, exercício, prática, quiz, revisão de erros, aquecimento, diário em inglês ("diary"), ou citar um tópico (passado, verbos irregulares, do/does/did, artigos, verbo to be, plural, preposições, phrasal verbs, present continuous, futuro will/going to, past continuous, perguntas wh-, comparativos, pronomes, present perfect, voz passiva, modais can/must/should, there is/are, respostas curtas e so/neither, discurso indireto, -ing x to, do x make, some/any/much/many, advérbios e ordem das palavras, if/when/who/which). Também segue a trilha do livro da professora (Essential Grammar in Use, 115 unidades): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila da unit N", "meu progresso no livro", "corrigir meus exercícios do livro". Também treina com os decks do Anki do aluno: "deck", "meus decks", "anki", "deck de phrasal verbs", "cartas difíceis do anki". Também quando disser "quero praticar inglês", "me testa", "revisar meus erros", "revisar vocabulário", "palavras novas", "pronúncia" ou "english practice/exercise/review". Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | mix | review | diary] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
+argument-hint: "[tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | deck [nome] | mix | review | diary] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
@@ -47,6 +47,7 @@ Modos especiais:
 - **apostila N** — só gera a apostila da unidade N no Obsidian, sem aula (seção 7)
 - **progresso** — mostra a trilha do livro: concluídas, em treino, prioridades e a próxima (seção 7)
 - **corrigir** — o aluno cola exercícios que fez (do livro ou de outro lugar) com as respostas dele, e a skill corrige tudo (seção 7)
+- **deck [nome]** — questões feitas a partir das cartas difíceis de um deck do Anki do aluno (ou de todos, sem nome) (seção 8)
 
 Argumentos recebidos: `$ARGUMENTS`
 
@@ -60,6 +61,7 @@ Argumentos recebidos: `$ARGUMENTS`
 | Padrões de Erro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
 | Trilha do Livro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
 | Apostilas | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Apostilas\` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
+| Decks do Anki | `references/decks/` (nesta skill) | Material tirado dos 7 decks do Anki do aluno, já revisado: `indice.md` (resumo), `frases/<tópico>.md` (até 40 frases por tópico, com tradução), `palavras.tsv` (palavras e expressões com tradução, difíceis primeiro), `dificeis.md` (as 100 cartas que ele mais errou no Anki), `correcoes.md` e `revisao.tsv` (erros encontrados nos decks). Gerado por `scripts/decks.mjs` (seção 8). **Nunca carregue tudo**: leia só o necessário (seção 4) |
 
 **Antes da 1ª questão**, leia os três arquivos da análise e o `references/pronuncia.md` (seção 4). Nos modos do livro (e no `mix`), leia também a Trilha. Use o perfil em todas as sessões, não só no `review`:
 - Dê mais peso aos padrões com mais erros **abertos** e aos verbos da lista "Verbos irregulares que o aluno já errou".
@@ -70,7 +72,7 @@ Argumentos recebidos: `$ARGUMENTS`
 
 ## 1. Resolver a sessão
 
-- **Tópico** (1º argumento): um dos 26 acima, `mix`, `review`, `diary` ou um modo do livro (`unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir` — esses seguem a seção 7). Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "present perfect", "infinitivo x gerúndio", "modais", "there is", "respostas curtas", "do ou make", "some e any", "advérbios", "ordem das palavras", "if", "condicional", "voz passiva", "discurso indireto", "revisão", "diário", "livro", "unidade 15", "próxima aula", "nivelamento").
+- **Tópico** (1º argumento): um dos 26 acima, `mix`, `review`, `diary`, `deck [nome]` (seção 8) ou um modo do livro (`unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir` — esses seguem a seção 7). Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "present perfect", "infinitivo x gerúndio", "modais", "there is", "respostas curtas", "do ou make", "some e any", "advérbios", "ordem das palavras", "if", "condicional", "voz passiva", "discurso indireto", "revisão", "diário", "livro", "unidade 15", "próxima aula", "nivelamento").
 - **`unit N` sem número de questões**: o padrão é 10 (8 da unidade + 2 de espiral, seção 7). Um tópico 16-26 pedido direto (`/english-drill modals`) funciona como qualquer tópico: mini-resumo e questões, sem mexer na trilha.
 - **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`. Se a `Trilha do Livro.md` tiver unidades ✅ concluídas, inclua também 1 questão de uma delas (a concluída há mais tempo), para o livro não ser esquecido.
 - **Itens vencidos**: são as linhas `- [ ]` do caderno com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
@@ -112,6 +114,8 @@ Varie os tipos de questão ao longo da sessão:
 
 Use frases do dia a dia de um adulto brasileiro: trabalho, família, igreja, programação, negócios, comida, viagens. Mostre o número da questão: `Questão 3/10`.
 
+**Frases dos decks do Anki** (em qualquer tópico, inclusive nos modos do livro e no `mix`): cerca de **3 em cada 10 questões** partem de uma frase de `references/decks/frases/<tópico>.md`, dando preferência às marcadas com 🔥 (o aluno já errou no Anki). **Sempre reescreva** a frase: troque o sujeito, o tempo, o lugar ou a situação, mantendo o mesmo ponto de gramática e, se possível, o mesmo phrasal verb ou expressão. **Nunca use a carta igual**, para não virar decoreba do Anki. Ex.: carta *She's called off the wedding.* → questão *"Eles cancelaram a reunião de ontem." (use call off)*. Se o tópico não tiver arquivo de frases ou ele estiver vazio, siga sem.
+
 ## 2b. Modo `diary`
 
 1. Pergunte em uma linha: `✍️ Escreva de 3 a 5 frases em inglês sobre ontem ou o seu fim de semana.` (sem mini-resumo e sem aquecimento). Se o aluno travar, dê 3 perguntas-guia: *Where did you go? What did you eat? Who did you meet?*
@@ -139,7 +143,7 @@ O aluno **não** sabe muitas palavras que parecem fáceis, e erra por isso. Nunc
    - **não** são básicas de A1 (*go, eat, work, house, car, day, good*…);
    - **não** estão em "Conhecidas" no Vocabulário.
 
-   Dê preferência às palavras de "Aprendendo" que vão aparecer. Se nenhuma palavra servir, pule a checagem.
+   Dê preferência às palavras de "Aprendendo" que vão aparecer. Depois delas, prefira as palavras do `references/decks/palavras.tsv` que vão aparecer nas questões, primeiro as marcadas como difíceis (`dificil = sim`, mais `errei` primeiro). Busque só as palavras que você planejou usar, com `grep -i` no arquivo (seção 4), e use a tradução de lá. Se nenhuma palavra servir, pule a checagem.
 2. **Pergunte todas de uma vez**, uma por linha:
    ```
    📘 Palavras do dia — você sabe o que é...?
@@ -217,6 +221,12 @@ Pasta: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills\englis
 - **`pronuncia.md`** → leia em **toda** sessão, no início.
 - **`topicos/irregular.md`** → leia também em `story` e `mix`, por causa da Tabela do dia.
 - Se o arquivo de um tópico não existir, avise em uma linha e siga com o conhecimento geral, sem criar arquivo.
+
+**Decks do Anki (`references/decks/`)** — os arquivos são grandes; nunca carregue um deles inteiro sem necessidade:
+- Em cada sessão, leia **só** o `frases/<tópico>.md` dos tópicos da sessão (cada um tem até 40 frases). No `mix`, só os dos tópicos sorteados.
+- **`palavras.tsv`** (mais de mil linhas): nunca leia inteiro. Busque só as palavras que vai usar, com `grep -i -w "<palavra>" references/decks/palavras.tsv`. Para pegar as difíceis: `grep -P "\tsim\t" references/decks/palavras.tsv | head -20`.
+- **`dificeis.md`**: só no modo `deck` (seção 8), e lendo só a parte do deck pedido (`grep "<nome do deck>"`).
+- **`correcoes.md` e `revisao.tsv`**: só quando for registrar um erro novo de uma carta (seção 8).
 
 ## 5. Caderno de erros e Vocabulário (Obsidian)
 
@@ -420,6 +430,29 @@ Pedido avulso (`apostila N`, "gera a apostila da unit 31"): crie o arquivo **sem
 
 - **`progresso`**: leia a Trilha e mostre, sem dar aula: `📖 Livro: ✅ N · 🟡 N · 🎯 N · 🔎 N · ⬜ N (de 115)`, a unidade atual, as próximas 3, as seções do nivelamento que faltam e a porcentagem por seção do livro (Present, Past…).
 - **`corrigir`**: o aluno cola exercícios que fez (do livro, da professora ou de outro lugar), com as respostas dele. Corrija **item por item**, no formato curto da seção 3 e com o padrão do Perfil quando houver; não reescreva o enunciado inteiro, só o necessário. Grave os erros no Caderno (e no "Meus erros" da apostila, se a unidade for informada). Nota no Histórico como `corrigir (Unit N)`. Se o aluno não disser a unidade, pergunte em uma linha.
+
+## 8. Decks do Anki do aluno
+
+O aluno estuda 7 decks no Anki (pasta `English\Decks\`). O script `scripts/decks.mjs` (Node 22.15+, sem instalar nada) lê os `.apkg` sem alterá-los e gera o material de `references/decks/`. As cartas foram **revisadas uma a uma**: as que tinham erro (inglês, tradução ou naturalidade) entram **já corrigidas**, e as duvidosas ficaram de fora.
+
+### 8a. Modo `deck [nome]`
+
+- **Nome**: parte do nome do deck, sem diferenciar maiúsculas (`phrasal`, `gpt`, `developers`, `collocations`, `girias`, `basic`, `vocabulary`). Sem nome = todos os decks. Se o nome não bater com nenhum deck do `indice.md`, mostre a lista em uma linha e pergunte.
+- **Material**: as cartas do deck em `dificeis.md` (busque pelo nome do deck), da mais errada para a menos. Se o deck tiver menos de 10 difíceis (ex.: GPT Cards e Girias não têm nenhuma), complete com frases desse deck nos `frases/*.md` (`grep -l "<nome do deck>" references/decks/frases/*.md`) e com palavras dele no `palavras.tsv`.
+- **Fluxo**: aquecimento e Palavras do dia como na seção 2. Depois, em vez do mini-resumo, uma linha: `🃏 Deck: <nome> · N cartas difíceis`. Padrão de **10 questões**, uma por vez, com a dificuldade adaptativa da seção 2.
+- **Cada questão** parte de uma carta, mas **sempre reescrita** (a mesma regra da seção 2: nunca a carta igual). Use o ponto de gramática que a carta testa (o tópico entre `{}` e o padrão `#pN` do grupo onde ela está no `dificeis.md`) para escolher o tipo de questão. Carta que é palavra ou expressão (sem frase) → questão de tradução ou de completar, usando a palavra num contexto novo.
+- **Correção**: igual à seção 3. Se a carta estiver ligada a um padrão do Perfil, diga o número (`💡 Padrão #11`).
+- **Gravar**: Caderno, Vocabulário e Perfil como sempre (seções 5 e 5b), com o **tópico** de cada erro (o tópico da carta, ou o que melhor descrever o erro). No Histórico: `deck (<nome>)`.
+- **Resumo final**: igual à seção 6, com a linha `🃏 Cartas do deck mais difíceis hoje: …` (2 ou 3), para o aluno dar atenção extra a elas no Anki.
+
+### 8b. Regras dos decks
+
+- **Não copie as palavras dos decks para o `Vocabulário.md`.** O Anki já cuida da revisão delas. Só entra no Vocabulário uma palavra que o aluno **errou ou não soube nesta sessão** (regras normais da seção 2c e da seção 3, "Erro de vocabulário").
+- **Erro novo numa carta**: se durante uma sessão você perceber que uma frase dos decks está errada (inglês, tradução ou naturalidade):
+  1. Acrescente a correção no `references/decks/revisao.tsv`, na linha da carta (troque o status para `corrigido`, preencha `en`, `pt` e `motivo`, e guarde o original em `orig`). Se a carta não estiver lá, acrescente uma linha nova no mesmo formato.
+  2. Rode `node --no-warnings "C:/Users/Charles Mendes/Documents/English Obsidian/English/Skills/english-drill/scripts/decks.mjs" gerar`. Ele refaz os `frases/*.md`, o `dificeis.md`, o `palavras.tsv` e o `correcoes.md` com a correção, e ela continua valendo se o script rodar de novo.
+  3. Avise em uma linha no resumo final: `🛠️ Corrigi uma carta do deck <nome>: ❌ … → ✅ …`. O aluno **não** corrige os decks no Anki: a fonte certa para os estudos é sempre a versão corrigida em `references/decks/`. Por isso, nunca use nas questões o texto original de uma carta que está em `correcoes.md`.
+- **Decks mudaram** (o aluno exportou de novo ou acrescentou um deck): rode o script com `lotes` para ver quantas cartas novas precisam de revisão. Revise em lotes de 50 (`lotes 1` mostra o lote; `aplicar 1 <arquivo>` grava, com linhas `id || ok|corrigido|duvidosa|fora || inglês || português || motivo`) e depois rode `gerar`. Cartas não revisadas ficam fora dos arquivos de treino.
 
 ## Regras gerais
 
