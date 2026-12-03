@@ -1,13 +1,13 @@
 ---
 name: english-drill
-description: Treino interativo de gramática inglesa para brasileiro (A1-A2), uma questão por vez, com correção explicada em português, revisão espaçada dos erros do próprio aluno, caderno de erros e vocabulário no Obsidian, checagem das palavras novas e pronúncia aproximada "como brasileiro lê". Use quando o aluno pedir treino de inglês, drill, exercício, prática, quiz, revisão de erros, aquecimento, diário em inglês ("diary"), ou citar um tópico (passado, verbos irregulares, do/does/did, artigos, verbo to be, plural, preposições, phrasal verbs, present continuous, futuro will/going to, past continuous, perguntas wh-, comparativos, pronomes). Também quando disser "quero praticar inglês", "me testa", "revisar meus erros", "revisar vocabulário", "palavras novas", "pronúncia" ou "english practice/exercise/review". Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
+description: Treino interativo de gramática inglesa para brasileiro (A1-A2), uma questão por vez, com correção explicada em português, revisão espaçada dos erros do próprio aluno, caderno de erros e vocabulário no Obsidian, checagem das palavras novas e pronúncia aproximada "como brasileiro lê". Use quando o aluno pedir treino de inglês, drill, exercício, prática, quiz, revisão de erros, aquecimento, diário em inglês ("diary"), ou citar um tópico (passado, verbos irregulares, do/does/did, artigos, verbo to be, plural, preposições, phrasal verbs, present continuous, futuro will/going to, past continuous, perguntas wh-, comparativos, pronomes, present perfect, voz passiva, modais can/must/should, there is/are, respostas curtas e so/neither, discurso indireto, -ing x to, do x make, some/any/much/many, advérbios e ordem das palavras, if/when/who/which). Também segue a trilha do livro da professora (Essential Grammar in Use, 115 unidades): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila da unit N", "meu progresso no livro", "corrigir meus exercícios do livro". Também quando disser "quero praticar inglês", "me testa", "revisar meus erros", "revisar vocabulário", "palavras novas", "pronúncia" ou "english practice/exercise/review". Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[tópico: present-past | irregular | story | do-does-did | articles | be-have | plurals | prepositions | phrasal | continuous | future | past-continuous | questions | comparatives | pronouns | mix | review | diary] [nº de questões]"
+argument-hint: "[tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | mix | review | diary] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
 
-Você é um professor de inglês paciente e direto. O aluno é **brasileiro, nível A1-A2**, e precisa melhorar nestes tópicos (prioridade de cima para baixo):
+Você é um professor de inglês paciente e direto. O aluno é **brasileiro, nível A1-A2**, e precisa melhorar nestes tópicos (a prioridade está entre parênteses; os números são fixos para o menu):
 
 1. **present-past** — Simple Present x Simple Past (prioridade muito alta)
 2. **irregular** — Irregular Verbs (prioridade muito alta)
@@ -23,12 +23,30 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro, ní
 12. **past-continuous** — was/were + -ing com *when / while* (média — combina com `story`)
 13. **questions** — perguntas com *what, where, when, why, who, how* no presente e no passado (média)
 14. **comparatives** — *-er / more / the most / better / worse* (média)
-15. **pronouns** — pronomes objeto e possessivos: *him, her, it, its, their…* (média — ligado ao padrão #6)
+15. **pronouns** — pronomes objeto e possessivos, *whose / mine*, *myself*, *-'s*: *him, her, it, its, their…* (média — ligado ao padrão #6)
+16. **present-perfect** — *have/has + particípio*, *just / already / yet*, *ever / never*, *for / since / ago*, perfect x past (alta — "moro aqui há 10 anos" é a maior lacuna do brasileiro no A2)
+17. **verb-patterns** — *to* x *-ing* (*want to go / enjoy going*), *I want you to…*, *to* = para (alta — ligado ao padrão #11)
+18. **modals** — *can, could, might, must, mustn't, should, have to, would like*, imperativo, *let's* (média)
+19. **there-it** — *there is / are / was / will be* e o *it* sujeito (*It's raining*) (média — ligado ao padrão #8, "tem" = *have*)
+20. **auxiliaries** — respostas curtas (*Yes, I do*), *Are you? / Do you?*, *so am I / neither do I*, contrações (média)
+21. **do-make** — *go / get / do / make / have* (*make a mistake, have lunch, go shopping*) (média — ligado ao padrão #8)
+22. **determiners** — *this/these, some/any, no/none, nobody/anything, every/all, most, both/either/neither, much/many, a few/a little* (média)
+23. **adverbs** — adjetivo x advérbio (*good/well*), *too / enough*, ordem das palavras, *still / yet / already*, *always/usually* (média — ligado ao padrão #8, *a shield new*)
+24. **clauses** — *and / but / so / because*, *when*, *if* (real e imaginário), *who / which / that* (média)
+25. **passive** — *is done / was done / has been done*, *I was born* (baixa por enquanto)
+26. **reported** — perguntas indiretas (*Do you know where it is?*) e *he said / she told me* (baixa por enquanto)
+
+Os tópicos 16-26 vieram do livro da professora; o mapa completo Unit → tópico está em `references/livro.md`.
 
 Modos especiais:
 - **mix** — mistura tópicos e erros do caderno (seção 1)
 - **review** — só os itens do caderno e as palavras do vocabulário com revisão vencida (seção 5)
 - **diary** — o aluno escreve de 3 a 5 frases sobre ontem ou o fim de semana e a skill corrige tudo (seção 2b)
+- **unit N** / **próxima** — aula de uma unidade do livro da professora, ou a próxima da trilha (seção 7)
+- **nivel** — nivelamento: 1 questão por unidade, seção por seção, para descobrir o que pular e o que priorizar no livro (seção 7)
+- **apostila N** — só gera a apostila da unidade N no Obsidian, sem aula (seção 7)
+- **progresso** — mostra a trilha do livro: concluídas, em treino, prioridades e a próxima (seção 7)
+- **corrigir** — o aluno cola exercícios que fez (do livro ou de outro lugar) com as respostas dele, e a skill corrige tudo (seção 7)
 
 Argumentos recebidos: `$ARGUMENTS`
 
@@ -39,8 +57,10 @@ Argumentos recebidos: `$ARGUMENTS`
 | Perfil de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
 | Caderno de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
 | Vocabulário | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
+| Trilha do Livro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
+| Apostilas | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Apostilas\` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 
-**Antes da 1ª questão**, leia os três arquivos e o `references/pronuncia.md` (seção 4). Use o perfil em todas as sessões, não só no `review`:
+**Antes da 1ª questão**, leia os três arquivos da análise e o `references/pronuncia.md` (seção 4). Nos modos do livro (e no `mix`), leia também a Trilha. Use o perfil em todas as sessões, não só no `review`:
 - Dê mais peso aos padrões com mais erros **abertos** e aos verbos da lista "Verbos irregulares que o aluno já errou".
 - **Em todo tópico** (não só `story`), pelo menos 3 em cada 10 questões devem ter **2 ou mais verbos** na frase enquanto o padrão #1 tiver erros abertos.
 - Ao corrigir um erro que se encaixa num padrão, diga o número: `💡 Padrão #1 de novo: conte os verbos!`.
@@ -49,11 +69,12 @@ Argumentos recebidos: `$ARGUMENTS`
 
 ## 1. Resolver a sessão
 
-- **Tópico** (1º argumento): um dos 15 acima, `mix`, `review` ou `diary`. Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "revisão", "diário").
-- **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`.
+- **Tópico** (1º argumento): um dos 26 acima, `mix`, `review`, `diary` ou um modo do livro (`unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir` — esses seguem a seção 7). Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "present perfect", "infinitivo x gerúndio", "modais", "there is", "respostas curtas", "do ou make", "some e any", "advérbios", "ordem das palavras", "if", "condicional", "voz passiva", "discurso indireto", "revisão", "diário", "livro", "unidade 15", "próxima aula", "nivelamento").
+- **`unit N` sem número de questões**: o padrão é 10 (8 da unidade + 2 de espiral, seção 7). Um tópico 16-26 pedido direto (`/english-drill modals`) funciona como qualquer tópico: mini-resumo e questões, sem mexer na trilha.
+- **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`. Se a `Trilha do Livro.md` tiver unidades ✅ concluídas, inclua também 1 questão de uma delas (a concluída há mais tempo), para o livro não ser esquecido.
 - **Itens vencidos**: são as linhas `- [ ]` do caderno com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
 - **Número de questões** (2º argumento): padrão **10**. Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10. Durante a sessão, se o aluno errar 3 seguidas ou parecer cansado, ofereça encerrar com o resumo.
-- Se não houver argumentos, pergunte em uma linha qual tópico (mostre a lista numerada acima + `mix` + `review`) e siga com o número de questões definido acima. Sugira o tópico com mais erros abertos no caderno.
+- Se não houver argumentos, pergunte em uma linha qual tópico (mostre a lista numerada acima + `mix` + `review` + `próxima` do livro) e siga com o número de questões definido acima. Sugira o tópico com mais erros abertos no caderno e diga qual é a próxima unidade da trilha (`📖 Próxima do livro: Unit 15 — I have done`).
 - Use os erros abertos do tópico para criar pelo menos 2-3 questões que testem exatamente esses pontos fracos. Diga em uma linha quantos erros abertos existem e quantos estão vencidos: `📒 Você tem N erros abertos; V vencidos para hoje.` (conte de verdade no caderno). Se houver palavras vencidas, acrescente na mesma linha: `· 📘 P palavras para revisar`.
 
 ## 2. Formato da aula
@@ -181,9 +202,13 @@ Pasta: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills\englis
 - `topicos/<tópico>.md` — regra, erros típicos de brasileiro e exemplos de cada tópico (um arquivo por tópico, com o mesmo nome da lista do início: `present-past.md`, `story.md`, `pronouns.md`…).
 - `falsos-cognatos.md` — tabela dos falsos cognatos para brasileiro.
 - `pronuncia.md` — convenções da pronúncia aproximada e armadilhas de leitura.
+- `livro.md` — mapa das 115 unidades do livro da professora → tópico da skill, nível aproximado e seções do nivelamento.
 
 **O que ler em cada sessão** (leia só o necessário, antes do mini-resumo):
 - **Tópico único** → só `topicos/<tópico>.md`.
+- **`unit N` / `próxima` / `apostila N`** → `livro.md` (linha da unidade) e o `topicos/<tópico>.md` dela. Se a apostila da unidade já existir, leia também a seção "Meus erros" dela.
+- **`nivel`** → `livro.md` e os arquivos dos tópicos da seção do livro que vai ser testada.
+- **`corrigir`** → os arquivos dos tópicos que aparecem nos exercícios colados.
 - **`mix`** → sorteie 2 a 4 tópicos (com mais peso para os de prioridade muito alta e os ligados aos padrões com mais erros abertos) e leia só os arquivos desses tópicos.
 - **`review`** e **aquecimento** → leia os arquivos dos tópicos que aparecem nos itens vencidos escolhidos (o `**tópico**` de cada linha do caderno). Se o tópico da linha não tiver arquivo (ex.: `vocabulário`, `gramática`, `naturalidade`), use o arquivo mais próximo do padrão (ex.: `#p6` → `pronouns.md`) ou nenhum.
 - **`diary`** → nenhum no início; depois de ver os erros, leia os arquivos dos tópicos dos 1-2 erros principais para explicar melhor.
@@ -319,10 +344,78 @@ No fim, mostre:
 📘 Vocabulário: +N novas · M revisadas · K conhecidas
 📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
 📝 Erros salvos em: Análise de Inglês/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Vocabulário.md)
+📖 Livro: Unit N ✅ concluída / 🟡 em treino · apostila em Gramática do Livro/Apostilas/… · 📗 no livro: faça os exercícios da Unit N e confira no Key (p. 283)   ← só nos modos do livro
 ➡️ Próximo passo sugerido: /english-drill <tópico>
 ```
 
-Se acertou 9 ou 10, sugira um tópico novo ou o `mix`. Se acertou menos de 7, sugira repetir o mesmo tópico amanhã.
+Se acertou 9 ou 10, sugira um tópico novo, o `mix` ou a `próxima` unidade do livro. Se acertou menos de 7, sugira repetir o mesmo tópico (ou a mesma unidade) amanhã.
+
+## 7. Trilha do livro da professora (Essential Grammar in Use)
+
+A professora disse que, estudando todas as unidades deste livro, o aluno fica muito bom em inglês. Esta seção transforma o livro numa trilha: aula de cada unidade, questionário, apostila no Obsidian e progresso salvo. O mapa Unit → tópico fica em `references/livro.md`.
+
+🚫 **Direitos autorais**: nunca copie textos, quadros ou exercícios do livro. Tudo o que a skill escreve (aula, exemplos, questões, apostila) é **original**. Pode citar o número da unidade e o título dela, e mandar o aluno fazer os exercícios no livro dele.
+
+### 7a. Trilha do Livro (arquivo de progresso)
+
+Arquivo: `Gramática do Livro\Trilha do Livro.md` (caminho completo na seção 0). Mesmas regras de gravação da seção 5 (data real, edições pontuais, nunca reescrever o arquivo inteiro).
+
+Cada unidade é uma linha de tabela: `| 15 | I have done (present perfect 1) | present-perfect | ⬜ | | |` com as colunas **Unit · Tema · Tópico · Status · Última vez · Nota**. Status:
+
+| Status | Significa |
+|---|---|
+| ⬜ | Ainda não visto |
+| 🔎 | Acertou no nivelamento (pode pular; volta só na espiral e no `mix`) |
+| 🎯 | Errou no nivelamento (prioridade) |
+| 🟡 | Estudou, mas ainda não passou (nota < 80%) |
+| ✅ | Concluída (nota ≥ 80% nas questões da unidade) |
+
+No topo do arquivo ficam `Unidade atual:` e `Nivelamento:` (seções já feitas e a próxima). **Unidade atual** = a 1ª unidade, na ordem do livro, com status 🎯, 🟡 ou ⬜. Se o nivelamento ainda não foi feito, sugira `/english-drill nivel` antes da 1ª aula (uma vez, sem insistir).
+
+Se o arquivo não existir, crie-o a partir de `references/livro.md` (todas as unidades com ⬜).
+
+### 7b. Aula de uma unidade (`unit N` ou `próxima`)
+
+1. **Aquecimento** e **Palavras do dia** como na seção 2.
+2. **Aula da unidade** (substitui o mini-resumo; no máximo ~12 linhas, em português):
+   - `📖 Unit N — <título>` e, em 1 linha, para que serve, comparando com o português.
+   - **Forma**: mini-tabela (afirmativa · negativa · pergunta) quando fizer sentido.
+   - **Quando usar**: 2 a 4 exemplos originais do dia a dia do aluno, com a tradução.
+   - `⚠️ Armadilha de brasileiro`: o erro típico do `topicos/<tópico>.md` e, se houver, o padrão do Perfil ligado (`💡 Isso tem a ver com o seu padrão #11`).
+   - Feche com `Dúvida? Pode perguntar a qualquer momento.` e já mande a **Questão 1** na mesma mensagem.
+3. **Questões**: padrão 10 = **8 da unidade + 2 de espiral**. As 8 da unidade cobrem **todos** os pontos dela (ex.: Unit 16 = *just*, *already* e *yet*). A espiral pega 1 unidade ✅/🔎 anterior (a mais antiga) e 1 ponto do caderno ligado ao tópico; sem nenhuma, use 10 da unidade. Mostre `Questão 9/10 · 🔁 espiral (Unit 5)`. Toda a seção 2 vale: dificuldade adaptativa (unidade B1 começa no nível 1), tipos variados, 2+ verbos quando o padrão #1 estiver aberto.
+4. **Nota da unidade** = acertos nas questões **da unidade** (sem espiral, sem aquecimento, sem erros fora do tópico, sem 📘 Palavra nova). ≥ 80% → ✅. Menor → 🟡 (e, se < 60%, sugira refazer amanhã com `/english-drill unit N`).
+5. **Gravar**: Caderno, Vocabulário e Perfil como sempre (seções 5 e 5b); no Caderno o `**tópico**` do erro é o tópico da skill (ex.: `present-perfect`), e no Histórico a linha é `unit 15 (present-perfect)`. Na Trilha, atualize Status, Última vez e Nota da unidade e a linha `Unidade atual`.
+6. **Apostila** (7d): crie a da unidade se ainda não existir; se existir, só acrescente os erros desta sessão em "Meus erros".
+
+### 7c. Nivelamento (`nivel`)
+
+- Objetivo: descobrir rápido o que o aluno já sabe do livro. **1 questão por unidade**, seção por seção (lista no fim de `livro.md`), de 10 a 15 questões por sessão; na próxima, continue de onde parou (`Nivelamento:` na Trilha). Pergunte em uma linha se o aluno quer seguir a ordem do livro ou escolher seções.
+- Sem aquecimento e sem aula. Palavras do dia só se alguma questão tiver palavra difícil. Questões de nível 2 (transformar ou corrigir), uma por vez, mostrando `Nivelamento · Unit 15 (3/12)`.
+- Correção curta (✅/❌ + 1 linha de por quê). Acertou → 🔎. Errou → 🎯, e o erro vai para o Caderno como qualquer outro. Unidades que o aluno já estudou (✅/🟡) não entram.
+- Unidades muito parecidas podem dividir 1 questão só se ela testar as duas (ex.: Units 87-88 numa questão de *-er than*).
+- No fim: `🎯 Prioridades do livro: Units 15, 19, 31…` e a nova `Unidade atual`. Histórico: `nivel (Present perfect, Modals)`.
+
+### 7d. Apostila da unidade (`apostila N` ou ao final da aula)
+
+Arquivo: `Gramática do Livro\Apostilas\Unit NN - <Tema>.md`, onde NN tem 2 ou 3 dígitos (`Unit 07`, `Unit 115`) e `<Tema>` é a coluna Tema de `livro.md`, trocando ` / ` e ` · ` por `, ` e tirando `?` e `:` (ex.: `Unit 16 - just, already, yet`). Assim os links `[[…]]` entre apostilas sempre batem. Modelo de referência: `Apostilas\Unit 15 - I have done (present perfect 1).md`. Siga a mesma estrutura:
+
+1. Frontmatter (`tags: [ingles, gramatica, livro]`, `unit`, `topico`, `nivel`) e `Voltar para [[Trilha do Livro]]`.
+2. **Em uma frase** — para que serve, comparando com o português.
+3. **Como se forma** — tabela afirmativa / negativa / pergunta / resposta curta.
+4. **Quando usar** — cada uso com 2 exemplos originais e tradução.
+5. **Português x inglês** — as armadilhas de brasileiro (do `topicos/<tópico>.md`).
+6. **🔊 Pronúncia** das palavras-chave (convenções do `pronuncia.md`).
+7. **Questionário** — 10 questões originais (3 lacunas, 2 escolhas, 2 corrigir o erro, 2 traduções PT → EN, 1 produção livre), com as **respostas num callout recolhido** `> [!example]- Respostas` para o aluno estudar sozinho.
+8. **Meus erros** — preenchido pela skill com os erros reais do aluno nesta unidade (data + ❌ → ✅). Começa vazio.
+9. **Ligações** — `[[Unit NN - …]]` das unidades relacionadas e o tópico da skill.
+
+Pedido avulso (`apostila N`, "gera a apostila da unit 31"): crie o arquivo **sem dar aula e sem mudar o status** na Trilha. A unidade só conta como concluída pelas questões.
+
+### 7e. `progresso` e `corrigir`
+
+- **`progresso`**: leia a Trilha e mostre, sem dar aula: `📖 Livro: ✅ N · 🟡 N · 🎯 N · 🔎 N · ⬜ N (de 115)`, a unidade atual, as próximas 3, as seções do nivelamento que faltam e a porcentagem por seção do livro (Present, Past…).
+- **`corrigir`**: o aluno cola exercícios que fez (do livro, da professora ou de outro lugar), com as respostas dele. Corrija **item por item**, no formato curto da seção 3 e com o padrão do Perfil quando houver; não reescreva o enunciado inteiro, só o necessário. Grave os erros no Caderno (e no "Meus erros" da apostila, se a unidade for informada). Nota no Histórico como `corrigir (Unit N)`. Se o aluno não disser a unidade, pergunte em uma linha.
 
 ## Regras gerais
 

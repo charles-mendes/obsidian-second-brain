@@ -43,3 +43,7 @@ O aluno erra quando **não conhece** o passado e chuta uma família (*take → t
 5. Se o aluno errar um verbo da tabela, diga na correção `🗓️ Estava na tabela do dia` e grave no Caderno normalmente. Na próxima sessão, ele já entra na lista do Perfil e passa a ser testado sem tabela.
 
 Esta é a **única exceção** à regra crítica da seção 2c, que proíbe mostrar a forma que é a resposta: os verbos da tabela podem aparecer com o passado, porque o passo 4 garante o intervalo.
+
+## Do livro
+
+- Unit 24 (regulares x irregulares) e Appendix 2-3 (lista e grupos). O Appendix 3 já organiza por **famílias** — use a mesma ideia. A 3ª coluna (particípio) entra em `present-perfect` e `passive`.

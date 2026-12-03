@@ -16,10 +16,14 @@ Skills/
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
 │   └── references/
 │       ├── falsos-cognatos.md    # tabela de falsos cognatos para brasileiro
+│       ├── livro.md              # mapa das 115 unidades do livro da professora → tópico
+│       ├── pronuncia.md          # pronúncia "como brasileiro lê"
 │       └── topicos/              # um arquivo por tópico (regra, erros típicos, exemplos)
 │           ├── present-past.md  irregular.md  story.md  do-does-did.md  articles.md
 │           ├── be-have.md  plurals.md  prepositions.md  phrasal.md
-│           └── continuous.md  future.md  past-continuous.md  questions.md  comparatives.md  pronouns.md
+│           ├── continuous.md  future.md  past-continuous.md  questions.md  comparatives.md  pronouns.md
+│           ├── present-perfect.md  verb-patterns.md  modals.md  there-it.md  auxiliaries.md  do-make.md
+│           └── determiners.md  adverbs.md  clauses.md  passive.md  reported.md
 └── lang-tutor/
     ├── SKILL.md                  # ajustada para usar só o guia de inglês
     ├── LICENSE.md                # MIT, autor original: samhamilton
@@ -37,14 +41,18 @@ Dados do aluno (fora da skill, em `Análise de Inglês/`):
 
 ## english-drill
 
-Tópicos: `present-past`, `irregular`, `story`, `do-does-did`, `articles`, `be-have`, `plurals`, `prepositions`, `phrasal`, `continuous`, `future`, `past-continuous`, `questions`, `comparatives`, `pronouns`.
-Modos: `mix`, `review`, `diary`.
+Tópicos: `present-past`, `irregular`, `story`, `do-does-did`, `articles`, `be-have`, `plurals`, `prepositions`, `phrasal`, `continuous`, `future`, `past-continuous`, `questions`, `comparatives`, `pronouns`, `present-perfect`, `verb-patterns`, `modals`, `there-it`, `auxiliaries`, `do-make`, `determiners`, `adverbs`, `clauses`, `passive`, `reported`.
+Modos: `mix`, `review`, `diary` e os do livro da professora: `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`.
 
 ```
 /english-drill irregular 10
 /english-drill mix
 /english-drill review      # só os erros com revisão vencida
 /english-drill diary       # escreva 3-5 frases sobre ontem e receba a correção completa
+/english-drill nivel       # nivelamento no livro da professora (1 questão por unidade)
+/english-drill próxima     # aula da próxima unidade do livro + questões + apostila
+/english-drill unit 31     # uma unidade específica do livro
+/english-drill progresso   # status das 115 unidades
 ```
 
 Como funciona:
@@ -53,6 +61,7 @@ Como funciona:
 - **Dificuldade adaptativa**: 3 acertos seguidos sobe o nível; 2 erros seguidos desce e reexplica.
 - **Alertas** em toda correção: tipo de verbo irregular (de família, só no passado, totalmente irregular) e falsos cognatos.
 - No fim, a skill atualiza o Caderno e o Perfil (nunca o próprio `SKILL.md`).
+- **Livro da professora** (*Essential Grammar in Use*, 115 unidades): mapa Unit → tópico em `references/livro.md`; progresso em `Gramática do Livro/Trilha do Livro.md`; uma apostila por unidade (com questionário e "Meus erros") em `Gramática do Livro/Apostilas/`. Todo o conteúdo é original, sem copiar o livro.
 
 ## lang-tutor
 

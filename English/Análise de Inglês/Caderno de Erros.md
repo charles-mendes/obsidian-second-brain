@@ -21,6 +21,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-01 | review (3ª) | 3 | 6 |
 | 2026-12-01 | present-past (parou na 3) | 2 | 2 |
 | 2026-12-01 | have-to-must (parou na 1) | 0 | 1 |
+| 2026-12-02 | nivel (Present) | 3 | 9 |
 
 ## Erros para revisar
 
@@ -67,6 +68,13 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p1 · cost · **story** — ❌ my father taught me to drive, and the classes costs 500 reais → ✅ ...and the classes cost 500 reais — 💡 last year vale para os dois verbos; cost é igual nas 3 formas (cost/cost/cost), então "costs" é presente (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p10 · arrive · **present-past** — ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p11 · work · **have-to-must** — ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") (2026-12-01) · caixa 1 · revisar 2026-12-02
+- [ ] #p8 · have · **be-have** — ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #novo · do · **continuous** — ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p10 #p9 · drive · **present-past** — ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p9 #p11 · doesn't · **do-does-did** — ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p11 · does · **do-does-did** — ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p10 · every · **continuous** — ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p11 · will · **future** — ❌ I will going → ✅ I will go — 💡 depois de will, forma base (2026-12-02) · caixa 1 · revisar 2026-12-03
 
 ## Pronúncia
 

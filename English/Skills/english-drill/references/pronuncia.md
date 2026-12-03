@@ -16,6 +16,7 @@ Lido pela skill /english-drill em **toda** sessão. Mostra a pronúncia com letr
 | Sílaba tônica | MAIÚSCULAS, só em palavras com 2+ sílabas | computer (kâm-PIU-târ) · meeting (MÍI-tin) |
 | Som fraco/abafado (schwa) | `â` | the (dhâ) · about (â-BÁUT) · problem (PRÓ-blâm) |
 | r | sempre r "caipira", nunca o r de "rato" | work (uârk) · car (kár) · read (ríid) |
+| h | `h` soprado (como rir sem voz), nunca mudo e nunca o r caipira | have (hév) · house (háus) · hello (hé-LÔU) |
 | th surdo | `th`: língua entre os dentes, só sopra | think (thínk) · thank (thénk) · three (thríi) |
 | th sonoro | `dh`: língua entre os dentes, vibra | the (dhâ) · this (dhís) · mother (MÂ-dhâr) |
 | i longo | `ii`: "i" esticado | leave (líiv) x live (lív) · sheep (xíip) x ship (xíp) · meet (míit) |

@@ -9,3 +9,4 @@ Lido pela skill /english-drill quando a sessão usa este tópico. Explicações 
 - *was* com I/he/she/it · *were* com you/we/they (padrão de *be*, ver `be-have`).
 - Combina com `story` e com o padrão #1: mini-histórias com uma ação de fundo + ações curtas. Ex.: *Yesterday I ___ (work) when the server ___ (crash), so I ___ (call) the team.*
 - Erros típicos de brasileiro: usar Simple Past para as duas ações (*I drove when he called*, que muda o sentido); esquecer o *was/were* (*I driving when…*); *when I was arrive*.
+- Unidades do livro: 13-14.

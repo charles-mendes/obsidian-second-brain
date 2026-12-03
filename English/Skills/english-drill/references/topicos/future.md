@@ -9,3 +9,6 @@ Lido pela skill /english-drill quando a sessão usa este tópico. Explicações 
 - Negativa: *won't* (= will not), *I'm not going to.* Pergunta: *Will you…?* / *Are you going to…?*
 - Erros típicos de brasileiro: esquecer o *be* (*I going to travel* → *I'm going to travel*); usar o presente para o futuro como em português (*Tomorrow I call you* → *I'll call you tomorrow*); *I will to go*.
 - Na fala, *going to* vira *gonna* — aceite na produção livre, mas mostre a forma escrita.
+- **What are you doing tomorrow?** (Unit 25): Present Continuous para **planos já combinados** com hora/pessoa: *I'm meeting Ana at 7* · *We're flying to Recife on Friday.* Horários fixos (trem, aula, culto) usam o Simple Present: *The flight **leaves** at 10.*
+- **shall** (Units 27-28) só em perguntas de oferta/sugestão com *I/we*: ***Shall I** open the window?* (quer que eu…?) · ***Shall we** go?* (vamos?). No resto, use *will*.
+- Unidades do livro: 25-28.
