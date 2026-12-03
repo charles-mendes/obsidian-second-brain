@@ -22,6 +22,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-01 | present-past (parou na 3) | 2 | 2 |
 | 2026-12-01 | have-to-must (parou na 1) | 0 | 1 |
 | 2026-12-02 | nivel (Present) | 3 | 9 |
+| 2026-12-02 | unit 1 (be-have) (parou na 1) | 1 | 2 |
 
 ## Erros para revisar
 
@@ -32,11 +33,11 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p5 · bill · **vocabulário** — ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir (2026-11-23) ×2 · caixa 2 · revisar 2026-12-03
 - [ ] #p4 · home · **preposições** — ❌ He left at house → ✅ He left home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
 - [ ] #p1 · leave · **present-past** — ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder (2026-11-23) ×5 · caixa 2 · revisar 2026-12-04
-- [ ] #p10 · usually · **present-past** — ❌ Yesterday he brought..., but he usually brought → ✅ ...but he usually brings — 💡 cada verbo segue a SUA palavra de tempo: usually = presente (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
+- [ ] #p10 · usually · **present-past** — ❌ Yesterday he brought..., but he usually brought → ✅ ...but he usually brings — 💡 cada verbo segue a SUA palavra de tempo: usually = presente (2026-11-23) ×3 · caixa 2 · revisar 2026-12-05
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 2 · revisar 2026-12-04
 - [ ] #p2 · teach · **irregular** — ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught (2026-11-23) · caixa 3 · revisar 2026-12-08
 - [ ] #p3 · get · **vocabulário** — ❌ I got the bill (querendo dizer "paguei") → ✅ I paid the bill — 💡 got = recebi; paid = paguei (2026-11-23) · caixa 2 · revisar 2026-12-02
-- [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
+- [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
 - [ ] #p7 · saturday · **articles** — ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir (2026-11-23) ×2 · caixa 2 · revisar 2026-12-03
 - [ ] #p7 · every · **gramática** — ❌ every single days → ✅ every single day — 💡 depois de every, substantivo no singular (2026-11-23) · caixa 2 · revisar 2026-12-03
 - [ ] #p4 · to · **preposições** — ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
@@ -59,7 +60,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p8 · me · **gramática** — ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my (2026-11-29) · caixa 2 · revisar 2026-12-04
 - [ ] #p5 · meet · **vocabulário** — ❌ meet = reunião → ✅ meet = encontrar, conhecer; reunião = meeting — 💡 a/the + meeting (coisa); I/we + meet (ação) (2026-11-29) · caixa 2 · revisar 2026-12-04
 - [ ] #novo · an · **articles** — ❌ an American players → ✅ an American player — 💡 a/an só com singular (2026-11-29) · caixa 2 · revisar 2026-12-04
-- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment → ✅ I forgot to pay — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×3 · caixa 1 · revisar 2026-12-02
+- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment → ✅ I forgot to pay — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×4 · caixa 1 · revisar 2026-12-03
 - [ ] #p10 · order · **present-past** — ❌ but last Friday she order pizza → ✅ but last Friday she ordered pizza — 💡 last Friday = passado → ordered (2026-12-01: orderer); cada verbo segue a SUA palavra de tempo (usually orders / last Friday ordered) (2026-11-30) ×2 · caixa 1 · revisar 2026-12-02
 - [ ] #p8 · morning · **naturalidade** — ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight (2026-11-30) ×2 · caixa 1 · revisar 2026-12-02
 - [ ] #p4 · work · **preposições** — ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church (2026-12-01) · caixa 1 · revisar 2026-12-02
