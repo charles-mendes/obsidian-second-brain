@@ -24,6 +24,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 | 2026-12-02 | nivel (Present) | 3 | 9 |
 | 2026-12-02 | unit 1 (be-have) | 6 | 8 |
 | 2026-12-02 | deck (todos) (parou na 2) | 0 | 1 |
+| 2026-12-03 | review (parou na 2) | 1 | 1 |
 
 ## Erros para revisar
 
@@ -41,7 +42,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
 - [ ] #p7 · saturday · **articles** — ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir (2026-11-23) ×2 · caixa 2 · revisar 2026-12-03
 - [ ] #p7 · every · **gramática** — ❌ every single days → ✅ every single day — 💡 depois de every, substantivo no singular (2026-11-23) · caixa 2 · revisar 2026-12-03
-- [ ] #p4 · to · **preposições** — ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
+- [ ] #p4 · to · **preposições** — ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×4 · caixa 1 · revisar 2026-12-04
 - [ ] #p8 · church · **naturalidade** — ❌ I visited my church → ✅ I went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×2 · caixa 2 · revisar 2026-12-04
 - [ ] #p1 · forget · **irregular** — ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) (2026-11-24) ×2 · caixa 2 · revisar 2026-12-02
 - [ ] #p1 #p6 · begin · **irregular** — ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) (2026-11-24) · caixa 2 · revisar 2026-12-03
@@ -49,7 +50,7 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM → ✅ the meeting was at 10 AM — 💡 meeting = reunião; met = passado de meet; meet = encontrar (2026-11-24) ×2 · caixa 2 · revisar 2026-12-03
 - [ ] #p6 · it · **gramática** — ❌ the meeting... she began → ✅ it began — 💡 she/he só para pessoas; coisas = it; 2026-11-30: the class… she began (2026-11-24) ×2 · caixa 2 · revisar 2026-12-04
 - [ ] #p11 · drive · **irregular** — ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go (2026-11-27) · caixa 2 · revisar 2026-12-03
-- [ ] #p9 · order · **present-past** — ❌ she usually order pizza → ✅ she usually orders pizza on Fridays — 💡 presente com he/she/it leva só -s (2026-12-01: orderer); hábito = on Fridays (2026-11-27) ×4 · caixa 1 · revisar 2026-12-02
+- [ ] #p9 · order · **present-past** — ❌ she usually order pizza → ✅ she usually orders pizza on Fridays — 💡 presente com he/she/it leva só -s (2026-12-01: orderer); hábito = on Fridays (2026-11-27) ×4 · caixa 2 · revisar 2026-12-06
 - [ ] #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower → ✅ ...took a quick shower — 💡 não sabia o passado e aplicou a família -ought (bought); take → took, família shake/shook; take a shower = tomar banho (2026-11-27) ×2 · caixa 2 · revisar 2026-12-04
 - [ ] #p10 · go · **story** — ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we (2026-11-27) · caixa 2 · revisar 2026-12-03
 - [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · caixa 1 · revisar 2026-12-02
@@ -71,15 +72,34 @@ Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrõe
 - [ ] #p10 · arrive · **present-past** — ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p11 · work · **have-to-must** — ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") (2026-12-01) · caixa 1 · revisar 2026-12-02
 - [ ] #p8 · have · **be-have** — ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 (2026-12-02) · caixa 1 · revisar 2026-12-03
-- [ ] #novo · do · **continuous** — ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p13 · do · **continuous** — ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p10 #p9 · drive · **present-past** — ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives (2026-12-02) · caixa 1 · revisar 2026-12-03
-- [ ] #p9 #p11 · doesn't · **do-does-did** — ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p9 #p11 · doesn't · **do-does-did** — ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base (2026-12-02) ×2 · caixa 1 · revisar 2026-12-04
 - [ ] #p11 · does · **do-does-did** — ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p10 · every · **continuous** — ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing (2026-12-02) · caixa 1 · revisar 2026-12-03
 - [ ] #p11 · will · **future** — ❌ I will going → ✅ I will go — 💡 depois de will, forma base (2026-12-02) · caixa 1 · revisar 2026-12-03
-- [ ] #novo · live · **be-have** — ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) (2026-12-02) · caixa 1 · revisar 2026-12-03
-- [ ] #p8 · a · **articles** — ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p13 · live · **be-have** — ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p8 · a · **articles** — ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×2 · caixa 1 · revisar 2026-12-04
 - [ ] #p9 #p11 · become · **verb-patterns** — ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) (2026-12-02) · caixa 1 · revisar 2026-12-03
+- [ ] #p13 · going · **continuous** — ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go (2026-06-23) · caixa 1 · revisar 2026-12-04
+- [ ] #p9 · work · **present-past** — ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p9 · need · **present-past** — ❌ She need to take → ✅ She needs to take — 💡 she → needs; o -s vai no 1º verbo, depois de to fica a base (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #novo · people · **be-have** — ❌ People is very difficult → ✅ People are very difficult — 💡 people = plural (pessoas) → are; o singular é person (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p4 · on · **prepositions** — ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora (2026-06-23) · caixa 1 · revisar 2026-12-04
+- [ ] #p4 · there · **prepositions** — ❌ they want go to there → ✅ they want to go there — 💡 there (lá) e home não levam to: go there, go home (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p11 · want · **verb-patterns** — ❌ they want go → ✅ they want to go — 💡 want/need/would like + to + verbo base (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning → ✅ I can train / Anyone can learn — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×2 · caixa 1 · revisar 2026-12-04
+- [ ] #p11 · would · **modals** — ❌ I would to go Canada → ✅ I would like to go to Canada — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p5 · feel · **vocabulário** — ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p5 · hurt · **vocabulário** — ❌ I'm heart myself / She was hurts → ✅ I hurt myself / She was hurt — 💡 hurt (hârt) = machucar; heart (hárt) = coração; hurt é igual nas 3 formas (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #novo · exciting · **gramática** — ❌ The concert was excited → ✅ The concert was exciting — 💡 -ing = a coisa que causa (exciting, boring); -ed = como a pessoa se sente (I'm excited, I'm bored) (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · by · **prepositions** — ❌ I'm surprised your action → ✅ I'm surprised by your action — 💡 surprised/shocked by, annoyed with, afraid of: a emoção pede preposição (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · very · **adverbs** — ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) (2026-06-23) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · money · **determiners** — ❌ I want many money → ✅ I want a lot of money — 💡 money é incontável: a lot of / much money; many só com plural (many friends) (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #novo · her · **pronouns** — ❌ some of hers friends → ✅ some of her friends — 💡 antes do substantivo = her; sozinho = hers (It's hers) (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · birthday · **pronouns** — ❌ my father birthday / Mother days → ✅ my father's birthday / Mother's Day — 💡 "de alguém" = 's: my father's car, Mother's Day (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · vacation · **prepositions** — ❌ I was a vacation → ✅ I was on vacation — 💡 estar de férias = be on vacation (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
+- [ ] #p8 · anything · **determiners** — ❌ I don't know nothing → ✅ I don't know anything (ou I know nothing) — 💡 inglês não usa duas negações: don't + anything, ou nothing sozinho (visto em aula) (2026-12-03) · caixa 1 · revisar 2026-12-04
 
 ## Pronúncia
 

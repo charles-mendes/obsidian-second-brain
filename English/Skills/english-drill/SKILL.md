@@ -48,6 +48,7 @@ Modos especiais:
 - **progresso** — mostra a trilha do livro: concluídas, em treino, prioridades e a próxima (seção 7)
 - **corrigir** — o aluno cola exercícios que fez (do livro ou de outro lugar) com as respostas dele, e a skill corrige tudo (seção 7)
 - **deck [nome]** — questões feitas a partir das cartas difíceis de um deck do Anki do aluno (ou de todos, sem nome) (seção 8)
+- **aula** — questões sobre o que a professora deu nas aulas de terça, com o vocabulário e os erros vistos em aula (`references/aulas.md`)
 
 Argumentos recebidos: `$ARGUMENTS`
 
@@ -62,6 +63,7 @@ Argumentos recebidos: `$ARGUMENTS`
 | Trilha do Livro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
 | Apostilas | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Apostilas\` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 | Decks do Anki | `references/decks/` (nesta skill) | Material tirado dos 7 decks do Anki do aluno, já revisado: `indice.md` (resumo), `frases/<tópico>.md` (até 40 frases por tópico, com tradução), `palavras.tsv` (palavras e expressões com tradução, difíceis primeiro), `dificeis.md` (as 100 cartas que ele mais errou no Anki), `correcoes.md` e `revisao.tsv` (erros encontrados nos decks). Gerado por `scripts/decks.mjs` (seção 8). **Nunca carregue tudo**: leia só o necessário (seção 4) |
+| Aulas de terça | `references/aulas.md` (nesta skill) | O que a professora já deu em aula, ligado aos tópicos da skill, com o vocabulário e os erros do aluno vistos em aula. Versão completa para o aluno: `Aula de Ingles Notion/Resumo das Aulas de Terça.md` no vault |
 
 **Antes da 1ª questão**, leia os três arquivos da análise e o `references/pronuncia.md` (seção 4). Nos modos do livro (e no `mix`), leia também a Trilha. Use o perfil em todas as sessões, não só no `review`:
 - Dê mais peso aos padrões com mais erros **abertos** e aos verbos da lista "Verbos irregulares que o aluno já errou".
@@ -112,7 +114,7 @@ Varie os tipos de questão ao longo da sessão:
 - **Escolha**: `a / an / the: "I saw ___ elephant at ___ zoo."`
 - **Produção livre** (1 a cada ~5 questões): `Escreva uma frase sobre o que você fez ontem usando um verbo irregular.`
 
-Use frases do dia a dia de um adulto brasileiro: trabalho, família, igreja, programação, negócios, comida, viagens. Mostre o número da questão: `Questão 3/10`.
+Use frases do dia a dia de um adulto brasileiro: trabalho, família, igreja, programação, negócios, comida, viagens. Prefira o vocabulário e os temas que a professora já deu (`references/aulas.md`: rotina, emoções, família, profissões, esportes). Mostre o número da questão: `Questão 3/10`.
 
 **Frases dos decks do Anki** (em qualquer tópico, inclusive nos modos do livro e no `mix`): cerca de **3 em cada 10 questões** partem de uma frase de `references/decks/frases/<tópico>.md`, dando preferência às marcadas com 🔥 (o aluno já errou no Anki). **Sempre reescreva** a frase: troque o sujeito, o tempo, o lugar ou a situação, mantendo o mesmo ponto de gramática e, se possível, o mesmo phrasal verb ou expressão. **Nunca use a carta igual**, para não virar decoreba do Anki. Ex.: carta *She's called off the wedding.* → questão *"Eles cancelaram a reunião de ontem." (use call off)*. Se o tópico não tiver arquivo de frases ou ele estiver vazio, siga sem.
 
@@ -219,6 +221,7 @@ Pasta: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills\englis
 - **`diary`** → nenhum no início; depois de ver os erros, leia os arquivos dos tópicos dos 1-2 erros principais para explicar melhor.
 - **`falsos-cognatos.md`** → leia em toda sessão que tiver tradução PT → EN ou `diary`.
 - **`pronuncia.md`** → leia em **toda** sessão, no início.
+- **`aulas.md`** → leia no modo `aula` e quando o tópico da sessão aparecer na tabela dele (para reaproveitar o que a professora deu e os erros vistos em aula).
 - **`topicos/irregular.md`** → leia também em `story` e `mix`, por causa da Tabela do dia.
 - Se o arquivo de um tópico não existir, avise em uma linha e siga com o conhecimento geral, sem criar arquivo.
 
