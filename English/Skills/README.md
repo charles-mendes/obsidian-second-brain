@@ -39,7 +39,7 @@ Dados do aluno (fora da skill, em `Análise de Inglês/`):
 
 | Arquivo | O que guarda |
 |---|---|
-| `Caderno de Erros.md` | Histórico de sessões e cada erro com tag (`#p1`…), palavra-chave, caixa e data de revisão. Itens dominados vão para `## Dominados` |
+| `Caderno de Erros.md` | Histórico de sessões e cada erro com tag (`#p1`…), palavra-chave, caixa e data de revisão. Só 20 itens ficam ativos; o resto espera em `## Fila de espera`. Itens dominados vão para `## Dominados` |
 | `Perfil de Erros.md` | Padrões de erro do aluno, contagens recalculadas a partir do caderno e candidatos a padrão novo |
 | `Padrões de Erro.md` | Explicação de cada padrão (o que é, por que acontece, como consertar) e todos os erros do aluno em cada um. Listas geradas por `scripts/padroes.pl` a partir do Caderno |
 
@@ -61,7 +61,8 @@ Modos: `mix`, `review`, `diary` e os do livro da professora: `unit N`, `próxima
 
 Como funciona:
 - **Aquecimento**: toda sessão começa com até 2 erros vencidos do caderno.
-- **Revisão espaçada em caixas**: acertou um item vencido → sobe de caixa (revisa em 1, 3, 7, 14 dias); depois da caixa 4 → dominado. Errou → volta para a caixa 1.
+- **Revisão espaçada em caixas**: acertou um item vencido → sobe de caixa (revisa em 1, 3, 7 dias); depois da caixa 3 → dominado. Errou → volta para a caixa 1. Revisão agrupada por padrão.
+- **Sessão do dia** (`/english-drill` sem argumento): 7 questões curtas (3 do caderno + 3 do tópico da semana + 1 frase livre), já começando pela 1ª questão.
 - **Dificuldade adaptativa**: 3 acertos seguidos sobe o nível; 2 erros seguidos desce e reexplica.
 - **Alertas** em toda correção: tipo de verbo irregular (de família, só no passado, totalmente irregular) e falsos cognatos.
 - No fim, a skill atualiza o Caderno e o Perfil (nunca o próprio `SKILL.md`).
