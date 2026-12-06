@@ -28,7 +28,7 @@ for my $l (split /\r?\n/, slurp($caderno)) {
     for my $t (@tags) {
         my @outros = map { s/^p/padrão /r } grep { $_ ne $t && $_ ne 'novo' } @tags;
         my $txt = "- " . ($dom ? "✅" : "🔄") . " $corpo · *$topico* · desde $data" . ($n > 1 ? " ×$n" : '');
-        $txt .= $dom ? " · dominado " . ($quando // '') : (defined $caixa ? " · caixa $caixa" : '');
+        $txt .= $dom ? " · dominado " . ($quando // '') : (defined $caixa ? " · caixa $caixa" : ($resto =~ /· fila/ ? " · na fila" : ''));
         $txt .= " · também " . join(', ', @outros) if @outros;
         push @{ $itens{$t} }, { txt => $txt, dom => $dom, n => $n };
         $vezes{$t} += $n;

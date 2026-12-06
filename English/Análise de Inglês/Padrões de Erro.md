@@ -20,16 +20,16 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 15 | 0 | 21 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 10 | 0 | 15 |
-| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 13 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 7 | 0 | 13 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 9 | 0 | 15 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 7 | 0 | 19 |
+| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 6 | 0 | 15 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 6 | 0 | 9 |
-| [[#Padrão 5 — Palavras parecidas]] | 6 | 0 | 8 |
-| [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 8 |
-| [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 6 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 13 |
+| [[#Padrão 5 — Palavras parecidas]] | 5 | 0 | 8 |
+| [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
+| [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
-| [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 4 |
+| [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 5 |
 | [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 4 | 0 | 4 |
@@ -55,12 +55,12 @@ Treinar: `/english-drill story`
 ### Meus erros
 <!-- erros:p1 -->
 - 🔄 ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder · *present-past* · desde 2026-11-23 ×5 · caixa 2
+- 🔄 ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado · *irregular* · desde 2026-11-23 ×4 · caixa 2 · também padrão 2
+- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 1 · também padrão 2
 - 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · caixa 2
-- 🔄 ❌ so I pay with my credit card → ✅ so I paid with my credit card — 💡 pay → paid; "so" continua a mesma história no passado · *irregular* · desde 2026-11-24 ×2 · caixa 2
-- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · caixa 2 · também padrão 6
-- 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ my father taught me to drive, and the classes costs 500 reais → ✅ ...and the classes cost 500 reais — 💡 last year vale para os dois verbos; cost é igual nas 3 formas (cost/cost/cost), então "costs" é presente · *story* · desde 2026-12-01 · caixa 1
+- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 6
+- 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · na fila
+- 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · na fila
 <!-- /erros:p1 -->
 
 ---
@@ -82,10 +82,10 @@ Treinar: `/english-drill irregular`
 
 ### Meus erros
 <!-- erros:p2 -->
-- 🔄 ❌ The keyboard costed 200 reais → ✅ The keyboard cost 200 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt) · *irregular* · desde 2026-11-23 ×2 · caixa 1
-- 🔄 ❌ We payed the bill → ✅ We paid the bill — 💡 pay → paid; verbo muito comum = desconfie do -ed; -ay → -aid (pay/paid, say/said) · *irregular* · desde 2026-11-23 ×2 · caixa 2
-- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · caixa 3 · também padrão 3
-- 🔄 ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught · *irregular* · desde 2026-11-23 · caixa 3
+- 🔄 ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado · *irregular* · desde 2026-11-23 ×4 · caixa 2 · também padrão 1
+- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 1 · também padrão 1
+- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · na fila · também padrão 3
+- 🔄 ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught · *irregular* · desde 2026-11-23 · na fila
 <!-- /erros:p2 -->
 
 ---
@@ -108,9 +108,9 @@ Treinar: `/english-drill irregular`
 ### Meus erros
 <!-- erros:p3 -->
 - 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 2 · também padrão 4
-- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · caixa 3 · também padrão 2
-- 🔄 ❌ I got the bill (querendo dizer "paguei") → ✅ I paid the bill — 💡 got = recebi; paid = paguei · *vocabulário* · desde 2026-11-23 · caixa 2
-- 🔄 ❌ (pegou meu loot) get my loot → ✅ took my loot — 💡 pegar de alguém = take → took; got = recebeu, conseguiu · *irregular* · desde 2026-11-29 · caixa 2
+- 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×3 · caixa 2 · também padrão 12
+- 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · na fila · também padrão 2
+- 🔄 ❌ I got the bill (querendo dizer "paguei") → ✅ I paid the bill — 💡 got = recebi; paid = paguei · *vocabulário* · desde 2026-11-23 · na fila
 <!-- /erros:p3 -->
 
 ---
@@ -137,9 +137,9 @@ Treinar: `/english-drill prepositions`
 - 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 2 · também padrão 3
 - 🔄 ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×4 · caixa 1
 - 🔄 ❌ He left at house → ✅ He left home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house · *preposições* · desde 2026-11-23 ×3 · caixa 1
-- 🔄 ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church · *preposições* · desde 2026-12-01 · caixa 1
-- 🔄 ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora · *prepositions* · desde 2026-06-23 · caixa 1
-- 🔄 ❌ they want go to there → ✅ they want to go there — 💡 there (lá) e home não levam to: go there, go home (visto em aula) · *prepositions* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora · *prepositions* · desde 2026-06-23 · na fila
+- 🔄 ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church · *preposições* · desde 2026-12-01 · na fila
+- 🔄 ❌ they want go to there → ✅ they want to go there — 💡 there (lá) e home não levam to: go there, go home (visto em aula) · *prepositions* · desde 2026-12-03 · na fila
 <!-- /erros:p4 -->
 
 ---
@@ -161,12 +161,11 @@ Treinar: `/english-drill review` (e o [[Vocabulário]])
 
 ### Meus erros
 <!-- erros:p5 -->
-- 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · caixa 2
-- 🔄 ❌ the met was at 10 AM → ✅ the meeting was at 10 AM — 💡 meeting = reunião; met = passado de meet; meet = encontrar · *vocabulário* · desde 2026-11-24 ×2 · caixa 2
-- 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ meet = reunião → ✅ meet = encontrar, conhecer; reunião = meeting — 💡 a/the + meeting (coisa); I/we + meet (ação) · *vocabulário* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) · *vocabulário* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ I'm heart myself / She was hurts → ✅ I hurt myself / She was hurt — 💡 hurt (hârt) = machucar; heart (hárt) = coração; hurt é igual nas 3 formas (visto em aula) · *vocabulário* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ the met was at 10 AM / meet = reunião → ✅ the meeting was at 10 AM — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×3 · caixa 2
+- 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · na fila
+- 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · na fila
+- 🔄 ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
+- 🔄 ❌ I'm heart myself / She was hurts → ✅ I hurt myself / She was hurt — 💡 hurt (hârt) = machucar; heart (hárt) = coração; hurt é igual nas 3 formas (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
 <!-- /erros:p5 -->
 
 ---
@@ -187,7 +186,7 @@ Treinar: `/english-drill pronouns`
 ### Meus erros
 <!-- erros:p6 -->
 - 🔄 ❌ the meeting... she began → ✅ it began — 💡 she/he só para pessoas; coisas = it; 2026-11-30: the class… she began · *gramática* · desde 2026-11-24 ×2 · caixa 2
-- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · caixa 2 · também padrão 1
+- 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 1
 <!-- /erros:p6 -->
 
 ---
@@ -210,7 +209,7 @@ Treinar: `/english-drill articles`
 ### Meus erros
 <!-- erros:p7 -->
 - 🔄 ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir · *articles* · desde 2026-11-23 ×2 · caixa 2
-- 🔄 ❌ every single days → ✅ every single day — 💡 depois de every, substantivo no singular · *gramática* · desde 2026-11-23 · caixa 2
+- 🔄 ❌ every single days → ✅ every single day — 💡 depois de every, substantivo no singular · *gramática* · desde 2026-11-23 · na fila
 <!-- /erros:p7 -->
 
 ---
@@ -235,20 +234,20 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 ### Meus erros
 <!-- erros:p8 -->
 - 🔄 ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water · *vocabulário* · desde 2026-11-23 ×4 · caixa 1
-- 🔄 ❌ I visited my church → ✅ I went to church — 💡 para quem frequenta: go to church, sem my/the/a · *naturalidade* · desde 2026-11-23 ×2 · caixa 2
-- 🔄 ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight · *naturalidade* · desde 2026-11-30 ×2 · caixa 1
 - 🔄 ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") · *articles* · desde 2026-12-02 ×2 · caixa 1
-- 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · caixa 1
-- 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · caixa 1
-- 🔄 ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 · *be-have* · desde 2026-12-02 · caixa 1
-- 🔄 ❌ I'm surprised your action → ✅ I'm surprised by your action — 💡 surprised/shocked by, annoyed with, afraid of: a emoção pede preposição (visto em aula) · *prepositions* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · caixa 1
-- 🔄 ❌ I want many money → ✅ I want a lot of money — 💡 money é incontável: a lot of / much money; many só com plural (many friends) (visto em aula) · *determiners* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ my father birthday / Mother days → ✅ my father's birthday / Mother's Day — 💡 "de alguém" = 's: my father's car, Mother's Day (visto em aula) · *pronouns* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ I was a vacation → ✅ I was on vacation — 💡 estar de férias = be on vacation (visto em aula) · *prepositions* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ I don't know nothing → ✅ I don't know anything (ou I know nothing) — 💡 inglês não usa duas negações: don't + anything, ou nothing sozinho (visto em aula) · *determiners* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ I visited my church → ✅ I went to church — 💡 para quem frequenta: go to church, sem my/the/a · *naturalidade* · desde 2026-11-23 ×2 · na fila
+- 🔄 ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight · *naturalidade* · desde 2026-11-30 ×2 · na fila
+- 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · na fila
+- 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · na fila
+- 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · na fila
+- 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · na fila
+- 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · na fila
+- 🔄 ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 · *be-have* · desde 2026-12-02 · na fila
+- 🔄 ❌ I'm surprised your action → ✅ I'm surprised by your action — 💡 surprised/shocked by, annoyed with, afraid of: a emoção pede preposição (visto em aula) · *prepositions* · desde 2026-12-03 · na fila
+- 🔄 ❌ I want many money → ✅ I want a lot of money — 💡 money é incontável: a lot of / much money; many só com plural (many friends) (visto em aula) · *determiners* · desde 2026-12-03 · na fila
+- 🔄 ❌ my father birthday / Mother days → ✅ my father's birthday / Mother's Day — 💡 "de alguém" = 's: my father's car, Mother's Day (visto em aula) · *pronouns* · desde 2026-12-03 · na fila
+- 🔄 ❌ I was a vacation → ✅ I was on vacation — 💡 estar de férias = be on vacation (visto em aula) · *prepositions* · desde 2026-12-03 · na fila
+- 🔄 ❌ I don't know nothing → ✅ I don't know anything (ou I know nothing) — 💡 inglês não usa duas negações: don't + anything, ou nothing sozinho (visto em aula) · *determiners* · desde 2026-12-03 · na fila
 <!-- /erros:p8 -->
 
 ---
@@ -271,13 +270,13 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 
 ### Meus erros
 <!-- erros:p9 -->
-- 🔄 ❌ she usually order pizza → ✅ she usually orders pizza on Fridays — 💡 presente com he/she/it leva só -s (2026-12-01: orderer); hábito = on Fridays · *present-past* · desde 2026-11-27 ×4 · caixa 2
+- 🔄 ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01: orderer) · *present-past* · desde 2026-11-27 ×6 · caixa 1 · também padrão 10
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×4 · caixa 1 · também padrão 10
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 2
-- 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×2 · caixa 1 · também padrão 11
-- 🔄 ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives · *present-past* · desde 2026-12-02 · caixa 1 · também padrão 10
-- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · caixa 1 · também padrão 11
-- 🔄 ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) · *present-past* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ She need to take → ✅ She needs to take — 💡 she → needs; o -s vai no 1º verbo, depois de to fica a base (visto em aula) · *present-past* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? → ✅ My sister doesn't work… / Does your brother live…? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×3 · caixa 1 · também padrão 11
+- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 11
+- 🔄 ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) · *present-past* · desde 2026-12-03 · na fila
+- 🔄 ❌ She need to take → ✅ She needs to take — 💡 she → needs; o -s vai no 1º verbo, depois de to fica a base (visto em aula) · *present-past* · desde 2026-12-03 · na fila
 <!-- /erros:p9 -->
 
 ---
@@ -303,12 +302,11 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 
 ### Meus erros
 <!-- erros:p10 -->
-- 🔄 ❌ Yesterday he brought..., but he usually brought → ✅ ...but he usually brings — 💡 cada verbo segue a SUA palavra de tempo: usually = presente · *present-past* · desde 2026-11-23 ×3 · caixa 2
-- 🔄 ❌ but last Friday she order pizza → ✅ but last Friday she ordered pizza — 💡 last Friday = passado → ordered (2026-12-01: orderer); cada verbo segue a SUA palavra de tempo (usually orders / last Friday ordered) · *present-past* · desde 2026-11-30 ×2 · caixa 1
-- 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · caixa 2
-- 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · caixa 1
-- 🔄 ❌ My boss drove to work, but I usually took the bus → ✅ My boss drives to work, but I usually take the bus — 💡 usually = rotina = presente; boss = he → drives · *present-past* · desde 2026-12-02 · caixa 1 · também padrão 9
-- 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · caixa 1
+- 🔄 ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01: orderer) · *present-past* · desde 2026-11-27 ×6 · caixa 1 · também padrão 9
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×4 · caixa 1 · também padrão 9
+- 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · na fila
+- 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · na fila
+- 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · na fila
 <!-- /erros:p10 -->
 
 ---
@@ -331,15 +329,14 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 ### Meus erros
 <!-- erros:p11 -->
 - 🔄 ❌ I forgot to paid / I forgot payment → ✅ I forgot to pay — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) · *gramática* · desde 2026-11-29 ×4 · caixa 1
-- 🔄 ❌ My sister don't works on Saturdays → ✅ My sister doesn't work on Saturdays — 💡 she → doesn't; o -s fica no does e o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×2 · caixa 1 · também padrão 9
+- 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? → ✅ My sister doesn't work… / Does your brother live…? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×3 · caixa 1 · também padrão 9
 - 🔄 ❌ I can training / Anyone can learning → ✅ I can train / Anyone can learn — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×2 · caixa 1
-- 🔄 ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go · *irregular* · desde 2026-11-27 · caixa 2
-- 🔄 ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") · *have-to-must* · desde 2026-12-01 · caixa 1
-- 🔄 ❌ Does your brother lives in São Paulo? → ✅ Does your brother live…? — 💡 o -s aparece uma vez só: se está no does, o verbo fica sem · *do-does-did* · desde 2026-12-02 · caixa 1
-- 🔄 ❌ I will going → ✅ I will go — 💡 depois de will, forma base · *future* · desde 2026-12-02 · caixa 1
-- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · caixa 1 · também padrão 9
-- 🔄 ❌ they want go → ✅ they want to go — 💡 want/need/would like + to + verbo base (visto em aula) · *verb-patterns* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ I would to go Canada → ✅ I would like to go to Canada — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go · *irregular* · desde 2026-11-27 · na fila
+- 🔄 ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") · *have-to-must* · desde 2026-12-01 · na fila
+- 🔄 ❌ I will going → ✅ I will go — 💡 depois de will, forma base · *future* · desde 2026-12-02 · na fila
+- 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 9
+- 🔄 ❌ they want go → ✅ they want to go — 💡 want/need/would like + to + verbo base (visto em aula) · *verb-patterns* · desde 2026-12-03 · na fila
+- 🔄 ❌ I would to go Canada → ✅ I would like to go to Canada — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 · na fila
 <!-- /erros:p11 -->
 
 ---
@@ -361,7 +358,7 @@ Treinar: `/english-drill irregular`
 
 ### Meus erros
 <!-- erros:p12 -->
-- 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower → ✅ ...took a quick shower — 💡 não sabia o passado e aplicou a família -ought (bought); take → took, família shake/shook; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×2 · caixa 2
+- 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×3 · caixa 2 · também padrão 3
 - 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · caixa 1
 <!-- /erros:p12 -->
 
@@ -386,9 +383,9 @@ Treinar: `/english-drill continuous`
 
 ### Meus erros
 <!-- erros:p13 -->
-- 🔄 ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do · *continuous* · desde 2026-12-02 · caixa 1
-- 🔄 ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) · *be-have* · desde 2026-12-02 · caixa 1
-- 🔄 ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go · *continuous* · desde 2026-06-23 · caixa 1
+- 🔄 ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go · *continuous* · desde 2026-06-23 · na fila
+- 🔄 ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do · *continuous* · desde 2026-12-02 · na fila
+- 🔄 ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) · *be-have* · desde 2026-12-02 · na fila
 <!-- /erros:p13 -->
 
 ---
@@ -398,8 +395,8 @@ Treinar: `/english-drill continuous`
 Erros que ainda não se encaixam num padrão acima. Quando uma mesma ideia aparecer **3 vezes**, ela vira um padrão novo, com explicação própria.
 
 <!-- erros:novo -->
-- 🔄 ❌ an American players → ✅ an American player — 💡 a/an só com singular · *articles* · desde 2026-11-29 · caixa 2
-- 🔄 ❌ People is very difficult → ✅ People are very difficult — 💡 people = plural (pessoas) → are; o singular é person (visto em aula) · *be-have* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ The concert was excited → ✅ The concert was exciting — 💡 -ing = a coisa que causa (exciting, boring); -ed = como a pessoa se sente (I'm excited, I'm bored) (visto em aula) · *gramática* · desde 2026-12-03 · caixa 1
-- 🔄 ❌ some of hers friends → ✅ some of her friends — 💡 antes do substantivo = her; sozinho = hers (It's hers) (visto em aula) · *pronouns* · desde 2026-12-03 · caixa 1
+- 🔄 ❌ an American players → ✅ an American player — 💡 a/an só com singular · *articles* · desde 2026-11-29 · na fila
+- 🔄 ❌ People is very difficult → ✅ People are very difficult — 💡 people = plural (pessoas) → are; o singular é person (visto em aula) · *be-have* · desde 2026-12-03 · na fila
+- 🔄 ❌ The concert was excited → ✅ The concert was exciting — 💡 -ing = a coisa que causa (exciting, boring); -ed = como a pessoa se sente (I'm excited, I'm bored) (visto em aula) · *gramática* · desde 2026-12-03 · na fila
+- 🔄 ❌ some of hers friends → ✅ some of her friends — 💡 antes do substantivo = her; sozinho = hers (It's hers) (visto em aula) · *pronouns* · desde 2026-12-03 · na fila
 <!-- /erros:novo -->

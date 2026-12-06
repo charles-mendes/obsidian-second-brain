@@ -2,7 +2,7 @@
 name: english-drill
 description: Treino interativo de gramática inglesa para brasileiro (A1-A2), uma questão por vez, com correção explicada em português, revisão espaçada dos erros do próprio aluno, caderno de erros e vocabulário no Obsidian, checagem das palavras novas e pronúncia aproximada "como brasileiro lê". Use quando o aluno pedir treino de inglês, drill, exercício, prática, quiz, revisão de erros, aquecimento, diário em inglês ("diary"), ou citar um tópico (passado, verbos irregulares, do/does/did, artigos, verbo to be, plural, preposições, phrasal verbs, present continuous, futuro will/going to, past continuous, perguntas wh-, comparativos, pronomes, present perfect, voz passiva, modais can/must/should, there is/are, respostas curtas e so/neither, discurso indireto, -ing x to, do x make, some/any/much/many, advérbios e ordem das palavras, if/when/who/which). Também segue a trilha do livro da professora (Essential Grammar in Use, 115 unidades): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila da unit N", "meu progresso no livro", "corrigir meus exercícios do livro". Também treina com os decks do Anki do aluno: "deck", "meus decks", "anki", "deck de phrasal verbs", "cartas difíceis do anki". Também quando disser "quero praticar inglês", "me testa", "revisar meus erros", "revisar vocabulário", "palavras novas", "pronúncia" ou "english practice/exercise/review". Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | deck [nome] | mix | review | diary] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
+argument-hint: "[(vazio = sessão do dia) | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | deck [nome] | mix | review | diary] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
@@ -39,6 +39,8 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro, ní
 Os tópicos 16-26 vieram do livro da professora; o mapa completo Unit → tópico está em `references/livro.md`.
 
 Modos especiais:
+- **(sem argumento)** — **sessão do dia**: curta (7 questões, ~10 min), revisão do caderno por padrão + tópico da semana + 1 frase livre (seção 1b)
+- **semana <tópico>** — troca o tópico da semana (seção 1b)
 - **mix** — mistura tópicos e erros do caderno (seção 1)
 - **review** — só os itens do caderno e as palavras do vocabulário com revisão vencida (seção 5)
 - **diary** — o aluno escreve de 3 a 5 frases sobre ontem ou o fim de semana e a skill corrige tudo (seção 2b)
@@ -77,14 +79,29 @@ Argumentos recebidos: `$ARGUMENTS`
 - **Tópico** (1º argumento): um dos 26 acima, `mix`, `review`, `diary`, `deck [nome]` (seção 8) ou um modo do livro (`unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir` — esses seguem a seção 7). Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "present perfect", "infinitivo x gerúndio", "modais", "there is", "respostas curtas", "do ou make", "some e any", "advérbios", "ordem das palavras", "if", "condicional", "voz passiva", "discurso indireto", "revisão", "diário", "livro", "unidade 15", "próxima aula", "nivelamento").
 - **`unit N` sem número de questões**: o padrão é 10 (8 da unidade + 2 de espiral, seção 7). Um tópico 16-26 pedido direto (`/english-drill modals`) funciona como qualquer tópico: mini-resumo e questões, sem mexer na trilha.
 - **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`. Se a `Trilha do Livro.md` tiver unidades ✅ concluídas, inclua também 1 questão de uma delas (a concluída há mais tempo), para o livro não ser esquecido.
-- **Itens vencidos**: são as linhas `- [ ]` do caderno com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
+- **Itens vencidos**: são as linhas `- [ ]` da lista **ativa** do caderno (seção **Erros para revisar**; a **Fila de espera** não vence) com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
 - **Número de questões** (2º argumento): padrão **10**. Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10. Durante a sessão, se o aluno errar 3 seguidas ou parecer cansado, ofereça encerrar com o resumo.
-- Se não houver argumentos, pergunte em uma linha qual tópico (mostre a lista numerada acima + `mix` + `review` + `próxima` do livro) e siga com o número de questões definido acima. Sugira o tópico com mais erros abertos no caderno e diga qual é a próxima unidade da trilha (`📖 Próxima do livro: Unit 15 — I have done`).
-- Use os erros abertos do tópico para criar pelo menos 2-3 questões que testem exatamente esses pontos fracos. Diga em uma linha quantos erros abertos existem e quantos estão vencidos: `📒 Você tem N erros abertos; V vencidos para hoje.` (conte de verdade no caderno). Se houver palavras vencidas, acrescente na mesma linha: `· 📘 P palavras para revisar`.
+- **Sem argumentos** → **sessão do dia** (seção 1b). Não pergunte o tópico: comece. Se o aluno quiser outra coisa, ele diz (a lista de tópicos fica no fim do resumo final só quando ele pedir).
+- Use os erros abertos do tópico para criar pelo menos 2-3 questões que testem exatamente esses pontos fracos. Diga em uma linha quantos erros abertos existem e quantos estão vencidos: `📒 Ativos: A (V vencidos) · fila: F` (conte de verdade no caderno). Se houver palavras vencidas, acrescente na mesma linha: `· 📘 P palavras para revisar`.
+
+## 1b. Sessão do dia (padrão sem argumento)
+
+Objetivo: uma sessão curta que o aluno **termina** todo dia. Constância vale mais que volume.
+
+- **Tópico da semana**: fica no topo do Caderno, na linha `Tópico da semana: <tópico> (desde AAAA-MM-DD)`. Se a linha não existir ou tiver 7 dias ou mais, escolha um novo e grave a linha (edição pontual): primeiro o assunto da **aula de terça mais recente** (fim da tabela de `references/aulas.md`); se ele já foi tópico da semana nas últimas 3 semanas, o tópico ligado ao padrão com mais itens **ativos**. Avise em uma linha: `📅 Tópico da semana: modals (aula de terça + padrão #11)`. `/english-drill semana <tópico>` troca na hora.
+- **Estrutura** (7 questões, numeradas `Questão N/7`):
+  1. **3 do caderno** (questões 1-3): itens **vencidos** da lista ativa, **agrupados por padrão** como no `review` (seção 5). Sem vencidos, use os ativos de maior ×N (acerto não mexe na caixa, seção 5) ou passe para o tópico da semana.
+  2. **3 do tópico da semana** (questões 4-6), seguindo o `topicos/<tópico>.md` e a dificuldade adaptativa da seção 2. Pelo menos 1 com 2+ verbos.
+  3. **1 frase livre** (questão 7): uma ou duas frases sobre o dia do aluno usando o tópico da semana. Corrija tudo como no `diary`.
+- **Sem cerimônia**: a 1ª mensagem tem só uma linha de status (`📒 Ativos: 20 (12 vencidos) · fila: 45 · 📅 Semana: modals`) e já a **Questão 1/7**. Sem aquecimento separado, sem bloco de Palavras do dia e sem mini-resumo: a regra do tópico da semana entra em 2 linhas junto com a Questão 4, e palavra nova é ensinada na hora, antes da questão onde aparece (seção 2c, passo 5).
+- **Palavras vencidas**: no máximo **2 flashes**, junto com a mensagem da Questão 4 (não contam na nota, movem a caixa).
+- Gravação, nota e resumo como em qualquer sessão. No Histórico: `dia (<tópico da semana>)`.
 
 ## 2. Formato da aula
 
-1. **Aquecimento** (todo tópico, menos `review` e `diary`): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só, alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
+**Regra de ouro**: a **1ª mensagem de toda sessão termina com uma questão**. Aquecimento, palavras do dia e mini-resumo vão na mesma mensagem da 1ª questão, curtos, nunca em mensagens separadas esperando resposta.
+
+1. **Aquecimento** (todo tópico, menos `review`, `diary` e sessão do dia): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só, alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
    - **Todo flash diz o que o aluno deve responder** (vale para aquecimento, `review`, checagem relâmpago e "Palavras do dia"). Nunca use só `palavra = ?`, porque o aluno não sabe se é para dar o significado, o passado ou repetir a palavra. Use sempre um destes formatos:
      ```
      📘 Revisão de palavras: responda com o significado ou a tradução (não conta na nota)
@@ -249,12 +266,20 @@ Se o caderno não existir, crie com este cabeçalho:
 Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
+Tópico da semana: <tópico> (desde AAAA-MM-DD)
+
 ## Histórico de sessões
 
 | Data | Tópico | Acertos | Total |
 |---|---|---|---|
 
 ## Erros para revisar
+
+Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `review` e na sessão do dia.
+
+## Fila de espera
+
+Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
 
 ## Dominados
 
@@ -268,10 +293,21 @@ Itens que saíram da lista aberta (mantidos aqui como histórico).
 ```
 
 - A data entre parênteses é a do **primeiro** erro e nunca muda. O `×N` (opcional) fica logo depois dela. `caixa` e `revisar` ficam sempre no fim.
+- Na **Fila de espera**, o fim da linha é só `· fila` (sem caixa e sem revisar).
 
 - **#pN**: número do padrão no Perfil. Se o erro tiver dois padrões, use as duas tags (`#p1 #p6`). Se não se encaixar em nenhum, use `#novo`.
 - **Palavra-chave**: uma palavra em minúsculas que identifica o ponto exato: o verbo (*think, pay*), o substantivo (*bill, saturday*), a preposição ou conectivo (*to, home*).
-- **Mesmo erro** = mesmo padrão **e** mesma palavra-chave (ex.: `#p2 · think`). `#p2 · think` e `#p2 · teach` são erros diferentes; `#p2 · pay` e `#p1 · pay` também.
+- **Mesmo erro** = mesma palavra-chave **e** a mesma forma certa que o aluno errou, mesmo que o padrão seja outro. Ex.: *We payed the bill* (#p2) e *…so I pay with my card* (#p1) erram os dois o **paid** → é a mesma linha `#p1 #p2 · pay`. Já `#p11 · pay` (*forgot to paid*, a forma certa é *pay*) é outro erro, e `#p2 · think` x `#p2 · teach` também.
+- **Juntar**: ao achar o mesmo erro, junte as tags novas na linha existente, acrescente o novo exemplo depois de ` / ` no ❌ e no ✅, e aplique a regra de **erro** das caixas. Nunca crie uma segunda linha para o mesmo erro.
+
+### Lista ativa e fila de espera
+
+Revisar 70 itens não fecha a conta. Por isso só **20 itens** ficam ativos (com caixa); o resto espera na **Fila de espera**.
+
+- **Erro novo** (não existe em lugar nenhum): se a lista ativa tem menos de 20, entra nela com `caixa 1 · revisar <hoje + 1>`; senão, vai para o fim da fila com `· fila`.
+- **Erro repetido de um item da fila**: soma ×N e o item **sobe** para a lista ativa (`caixa 1 · revisar <hoje + 1>`), porque o erro voltou a aparecer. Se a ativa passar de 20, o item ativo de **menor ×N** (empate: o de caixa mais alta, depois o mais novo) desce para o **início** da fila com `· fila`.
+- **Vaga aberta** (item dominado): no fim da sessão, suba da fila o de **maior ×N** (empate: o mais antigo) com `caixa 1 · revisar <hoje + 1>`, até a ativa voltar a 20.
+- A fila conta como erro **aberto** no Perfil (seção 5b), mas não vence, não entra no aquecimento nem no `review`. Ela pode aparecer em questões de tópico (por exemplo, `#p11` na semana de `modals`): acerto não muda nada; erro conta como erro repetido (sobe para a ativa).
 
 ### Vocabulário
 
@@ -307,10 +343,10 @@ Formato de cada palavra (sempre na **forma base**, com a pronúncia de `referenc
 1. Adicione uma linha na tabela **Histórico de sessões**: data real, tópico (acrescente "parou na N" se o aluno parou antes), acertos e total **sem contar erros fora do tópico**.
 2. Para cada erro (inclusive os fora do tópico), procure no caderno uma linha com o **mesmo erro**:
    - existe → aplique a regra de **erro** das caixas abaixo (volta para caixa 1 e soma ×N), sem criar outra linha;
-   - não existe → acrescente uma linha nova no fim de **Erros para revisar**, com `· caixa 1 · revisar <hoje + 1 dia>`.
+   - não existe → siga a regra de **erro novo** da lista ativa e fila de espera (acima).
 3. Para cada item do caderno que foi testado na sessão (aquecimento, `review`, `mix` ou uma questão comum que caiu no mesmo ponto), aplique as regras das caixas. **Teste de carona**: quando uma questão comum testar sem querer um item do caderno (mesmo padrão + mesma palavra-chave), avise logo na correção: `⬆️ #p6 · it subiu para a caixa 2` (acerto de item vencido) ou `🔁 #p6 · it voltou para a caixa 1` (erro). Acerto de item ainda não vencido não gera aviso.
-4. Item dominado → marque `- [x]` e **mova a linha** de **Erros para revisar** para o fim de **Dominados**, trocando `· caixa 4 · revisar …` por `· dominado AAAA-MM-DD`. A lista aberta deve ficar só com itens `- [ ]`.
-5. **Vocabulário**: grave as palavras ensinadas (seção 2c), os `📘 Palavra nova` e os erros `#p5` (que também vão para o Caderno). Aplique as regras das caixas às palavras testadas no aquecimento, na checagem do dia e no `review`. A checagem relâmpago não move caixa. **Palavra ensinada nesta mesma sessão** (`aprendida` = hoje): se o aluno errar de novo, ela fica em `caixa 1 · revisar <hoje + 1>` **sem somar ×N**. Ensine de novo em uma linha, porque ainda não houve tempo de memorizar. Quando uma palavra vira conhecida, marque `- [x]` e mova-a para o fim de **Conhecidas**, trocando `· caixa 4 · revisar …` por `· conhecida AAAA-MM-DD`.
+4. Item dominado → marque `- [x]` e **mova a linha** de **Erros para revisar** para o fim de **Dominados**, trocando `· caixa 3 · revisar …` por `· dominado AAAA-MM-DD`. A lista aberta deve ficar só com itens `- [ ]`. Depois preencha a vaga com o 1º da fila.
+5. **Vocabulário**: grave as palavras ensinadas (seção 2c), os `📘 Palavra nova` e os erros `#p5` (que também vão para o Caderno). Aplique as regras das caixas às palavras testadas no aquecimento, na checagem do dia e no `review`. A checagem relâmpago não move caixa. **Palavra ensinada nesta mesma sessão** (`aprendida` = hoje): se o aluno errar de novo, ela fica em `caixa 1 · revisar <hoje + 1>` **sem somar ×N**. Ensine de novo em uma linha, porque ainda não houve tempo de memorizar. Quando uma palavra vira conhecida, marque `- [x]` e mova-a para o fim de **Conhecidas**, trocando `· caixa 3 · revisar …` por `· conhecida AAAA-MM-DD`.
 
 ### Revisão espaçada em caixas
 
@@ -321,15 +357,16 @@ Acertar uma vez não prova que aprendeu. Cada item fica numa caixa, e cada caixa
 | 1 | 1 dia |
 | 2 | 3 dias |
 | 3 | 7 dias |
-| 4 | 14 dias |
+
+São **3 caixas**: 3 acertos seguidos, com 1, 3 e 7 dias de intervalo, bastam para dominar. Assim os itens saem da lista e o aluno vê progresso.
 
 - **Acertou um item vencido** (revisar ≤ hoje) → sobe uma caixa e `revisar` = hoje + intervalo da **nova** caixa. Ex.: caixa 1 → `caixa 2 · revisar <hoje + 3>`.
-- **Acertou um item da caixa 4 vencido** → **dominado** (passo 4).
+- **Acertou um item da caixa 3 vencido** → **dominado** (passo 4).
 - **Acertou um item que ainda não venceu** → não mexa (acerto cedo demais não prova memória).
 - **Errou** (vencido ou não) → volta para `caixa 1 · revisar <hoje + 1>` e soma ×N (sem ×N vira ×2; ×2 vira ×3…). Exceção: palavra do Vocabulário ensinada na mesma sessão não soma ×N (passo 5).
 - Calcule as datas a partir da data real do sistema (ex.: `date -d "+3 days" +%F` no Bash ou `(Get-Date).AddDays(3).ToString('yyyy-MM-dd')` no PowerShell).
 
-**Modo `review`**: use **só os itens vencidos**. Ordene por ×N (maior primeiro) e depois pela data de `revisar` (mais atrasado primeiro), e reescreva cada um com uma frase **nova** (nunca repita a frase original). Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
+**Modo `review`**: use **só os itens vencidos da lista ativa**, **agrupados por padrão**: ordene os padrões pela soma dos ×N dos seus itens vencidos e, dentro de cada padrão, por ×N e depois pela data de `revisar` (mais atrasado primeiro). Cada questão testa **um padrão** com uma frase **nova** (nunca repita a frase original) e pode cobrir **até 2 itens** do mesmo padrão (ex.: #p1 com *pay* e *leave*: *"Ontem paguei a conta e saí de casa."*). Na correção, avalie cada item coberto separado e mova a caixa de cada um (`⬆️ #p1 · pay → caixa 2 · 🔁 #p1 · leave → caixa 1`). Padrão `review` = **7 questões**. Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
 
 ## 5b. Atualizar o Perfil de Erros
 
@@ -357,7 +394,7 @@ No fim, mostre:
 📊 Resultado: X/T (T = aquecimento + questões do tópico, sem erros fora do tópico e sem 📘 Palavra nova)
 💪 Pontos fortes: ...
 🎯 Para treinar: ... (os 2-3 erros mais importantes)
-📒 Caderno: N erros abertos (−X dominados hoje, +Y novos) · ⬆️ Z subiram de caixa
+📒 Caderno: A ativos + F na fila (−X dominados hoje, +Y novos, ↑S subiram da fila) · ⬆️ Z subiram de caixa
 📘 Vocabulário: +N novas · M revisadas · K conhecidas
 📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
 📝 Erros salvos em: Análise de Inglês/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Vocabulário.md, explicação de cada padrão em Padrões de Erro.md)
