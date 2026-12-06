@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa dos Meus Erros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study sheet, friendly and dense like good class notes
+   IDEA a landscape notebook page with a hand-drawn mind map and highlighter colours
+   PICTURE the map itself: a hub with 3 golden rules and 8 coloured branches drawn as marker strokes
+   COLOUR grid paper white, graphite ink, one highlighter per branch; red ✗ and green ✓
+   TYPE Caveat (handwriting) for titles + Nunito for the notes
+   LAYOUT 3x3 grid, hub in the middle, branches around; below 760px one column, no strokes */
+:root{color-scheme:light dark;--bg:light-dark(#fbfcfe,#16191d);--paper:light-dark(#ffffff,#1d2126);--ink:light-dark(#1f2328,#e8eaed);--soft:light-dark(#5b6370,#a9b0ba);--grid:light-dark(#e3eaf3,#262b32);--bad:light-dark(#c62828,#ff7b72);--good:light-dark(#1b7a3a,#5fd38a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 Nunito,system-ui,sans-serif;overflow-x:clip}
+.sheet{max-width:1240px;margin:0 auto;padding:20px max(2vw,16px) 24px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.map{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px}
+.map>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.card{position:relative;background:var(--paper);border:2px solid var(--c);border-radius:14px;padding:9px 12px 10px;box-shadow:3px 3px 0 color-mix(in srgb,var(--c) 35%,transparent)}
+.card h2{margin:0 0 5px;font:700 25px/1 Caveat,cursive;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.card h2 b{background:color-mix(in srgb,var(--c) 45%,transparent);padding:0 6px;border-radius:4px}
+.card h2 small{margin-left:auto;font:600 12px Nunito,sans-serif;color:var(--soft);white-space:nowrap}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:2px 0}
+.x{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
+.x::before{content:"✗ ";text-decoration:none;display:inline-block}
+.ok{color:var(--good);font-weight:800}
+.ok::before{content:"✓ "}
+.tip{margin-top:5px;padding:4px 8px;border-radius:6px;background:color-mix(in srgb,var(--c) 22%,transparent);font-weight:600}
+.tip::before{content:"Truque: ";font-weight:800}
+.hub{position:relative;align-self:center;text-align:center;border:3px solid var(--ink);border-radius:50% / 38%;padding:20px 22px;background:var(--paper);box-shadow:4px 4px 0 var(--grid)}
+.hub h1{margin:0;font:700 38px/1 Caveat,cursive;letter-spacing:-.01em}
+.hub p{margin:4px 0 8px;color:var(--soft);font-size:12.5px}
+.hub ol{margin:0;padding:0;list-style:none;text-align:left;display:grid;gap:5px}
+.hub li{font-weight:800;padding:4px 8px;border-radius:8px;background:color-mix(in srgb,#ffd400 40%,transparent)}
+.hub li span{font-weight:400;display:block;font-size:12.5px}
+.how{margin:14px 0 0;color:var(--soft);font-size:12.5px;text-align:center}
+.c1{--c:#f2b705}.c2{--c:#e8467c}.c3{--c:#2f9e44}.c4{--c:#1c7ed6}.c5{--c:#f76707}.c6{--c:#7048e8}.c7{--c:#0c9b9b}.c8{--c:#868e96}
+@media(max-width:760px){.map{grid-template-columns:minmax(0,1fr);gap:16px}.map>svg{display:none}.hub{order:-1;border-radius:18px}}
+@media print{
+  @page{size:A4 landscape;margin:6mm}
+  :root{color-scheme:light}
+  body{background:#fff;font-size:9.7pt;line-height:1.32;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{max-width:none;padding:0;background-image:none}
+  .map{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 30px}
+  .map>svg{display:block}
+  .card{padding:7px 10px 8px;box-shadow:none}
+  .card h2{font-size:20pt;margin-bottom:3px}
+  .card h2 small{font-size:8pt}
+  .card li{padding:1px 0}
+  .tip{margin-top:3px;padding:2px 6px}
+  .hub{order:0;border-radius:50% / 38%;padding:10px 14px;box-shadow:none}
+  .hub h1{font-size:30pt}
+  .hub p,.hub li span{font-size:8.6pt}
+  .how{margin-top:8px;font-size:8.6pt}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="map" id="map">
+    <svg id="lines" aria-hidden="true"></svg>
+
+    <section class="card c1">
+      <h2><b>1</b> A frase toda no passado <small>#1 #10 · 32×</small></h2>
+      <ul>
+        <li><span class="x">I paid the bill and leave home</span></li>
+        <li><span class="ok">I paid the bill and left home</span></li>
+        <li><b>yesterday / last / ago</b> = passado nos <b>dois</b> verbos</li>
+        <li><b>usually / every day</b> = presente</li>
+        <li><span class="ok">She usually orders pizza, but last Friday she ordered sushi.</span></li>
+      </ul>
+      <div class="tip">conte os verbos. Cada um segue a sua palavra de tempo.</div>
+    </section>
+
+    <section class="card c2">
+      <h2><b>2</b> Verbo puro depois de… <small>#11 · 24×</small></h2>
+      <ul>
+        <li><b>to · did · does · can · should · will · must</b></li>
+        <li><span class="x">can training · should to sleep · forgot to paid</span></li>
+        <li><span class="ok">can train · should sleep · forgot to pay</span></li>
+        <li><span class="x">doesn't works · will going</span> → <span class="ok">doesn't work · will go</span></li>
+        <li>Com <b>to</b>: <span class="ok">have to go · would like to go</span></li>
+      </ul>
+      <div class="tip">o passado e o -s aparecem uma vez só.</div>
+    </section>
+
+    <section class="card c3">
+      <h2><b>3</b> O -s do he / she / it <small>#9 · 22×</small></h2>
+      <ul>
+        <li><span class="ok">he works · she plays · it costs</span></li>
+        <li><span class="ok">I work · you play · we go</span> (sem -s)</li>
+        <li><span class="x">I usually plays · she usually order</span></li>
+        <li><span class="ok">I usually play · she usually orders</span></li>
+        <li><b>does</b> já tem o -s: <span class="ok">Does he live…?</span></li>
+      </ul>
+      <div class="tip">o -s é só para ele, ela e coisa.</div>
+    </section>
+
+    <section class="card c4">
+      <h2><b>4</b> Irregulares por família <small>#2 #3 #12 · 24×</small></h2>
+      <ul>
+        <li><b>-ought:</b> think→thought · teach→taught · buy→bought · bring→brought</li>
+        <li><b>-aid:</b> pay→paid · say→said</li>
+        <li><b>iguais:</b> cost · put · cut · hurt</li>
+        <li><b>o:</b> wake→woke · break→broke · take→took</li>
+        <li>get→got · forget→forgot · begin→began · leave→left</li>
+        <li><span class="x">thinked · payed · costed · wook</span></li>
+      </ul>
+      <div class="tip">aprenda a família, não o verbo sozinho.</div>
+    </section>
+
+    <div class="hub" id="hub">
+      <h1>Meus erros de inglês</h1>
+      <p>8 grupos tirados do meu Caderno de Erros · dez/2026</p>
+      <ol>
+        <li>1. Conte os verbos <span>yesterday vale para todos eles</span></li>
+        <li>2. Modal, to e did: verbo puro <span>can go · to pay · did see</span></li>
+        <li>3. Go to + lugar, mas go home <span>to the bank · to church · home</span></li>
+      </ol>
+    </div>
+
+    <section class="card c5">
+      <h2><b>5</b> Preposições de lugar <small>#4 · 22×</small></h2>
+      <ul>
+        <li>ir: <span class="ok">go to the bank / to work / to church</span></li>
+        <li><span class="x">went at the office · went the bank</span></li>
+        <li>casa: <span class="ok">go home · leave home · get home</span></li>
+        <li><span class="x">left at house · goes to home</span></li>
+        <li>sair: <span class="ok">left the restaurant · got out of the car</span></li>
+        <li><b>on</b> Monday · <b>in</b> May · <b>at</b> 9 AM</li>
+      </ul>
+    </section>
+
+    <section class="card c6">
+      <h2><b>6</b> Não traduza palavra por palavra <small>#8 · 25×</small></h2>
+      <ul>
+        <li><span class="x">bill of water</span> → <span class="ok">water bill</span></li>
+        <li><span class="x">a shield new</span> → <span class="ok">a new shield</span> (adjetivo antes)</li>
+        <li><span class="x">I'm developer</span> → <span class="ok">I'm a developer</span></li>
+        <li><span class="x">today early</span> → <span class="ok">this morning</span></li>
+        <li><span class="x">a lot cool</span> → <span class="ok">very cool</span> · <span class="ok">I like it a lot</span></li>
+      </ul>
+      <div class="tip">pergunte: um nativo diria assim?</div>
+    </section>
+
+    <section class="card c7">
+      <h2><b>7</b> Palavras parecidas <small>#5 · 10×</small></h2>
+      <ul>
+        <li><b>meeting</b> = reunião → <span class="ok">the meeting</span></li>
+        <li><b>meet</b> = encontrar → <span class="ok">I meet</span> · <b>met</b> = encontrei</li>
+        <li><span class="ok">The meeting was at 9, and I met my boss.</span></li>
+        <li><b>bill</b> = conta · <b>build</b> = construir</li>
+        <li><b>play</b> = jogar · <b>player</b> = jogador</li>
+      </ul>
+      <div class="tip">tem "the" antes? É a coisa: meeting.</div>
+    </section>
+
+    <section class="card c8">
+      <h2><b>8</b> Detalhes que escapam <small>#6 #7 #13 · 9×</small></h2>
+      <ul>
+        <li>coisa = <b>it</b>: <span class="x">the meeting… she began</span> → <span class="ok">it began</span></li>
+        <li><span class="x">on the Saturday</span> → <span class="ok">on Saturday</span></li>
+        <li><span class="x">every days</span> → <span class="ok">every day</span></li>
+        <li>-ing precisa de am/is/are: <span class="ok">I'm working</span></li>
+        <li>rotina sem -ing: <span class="ok">On Tuesdays I go to class.</span></li>
+      </ul>
+    </section>
+  </div>
+  <p class="how">Como estudar: cubra os ✓ com a mão, leia o ✗ e corrija em voz alta. Os números (24×) contam quantas vezes você errou cada grupo.</p>
+</main>
+<script>
+{
+  const map = document.getElementById('map');
+  const svg = document.getElementById('lines');
+  const hub = document.getElementById('hub');
+  const draw = () => {
+    const m = map.getBoundingClientRect();
+    const h = hub.getBoundingClientRect();
+    const hx = h.left + h.width / 2 - m.left, hy = h.top + h.height / 2 - m.top;
+    svg.innerHTML = [...map.querySelectorAll('.card')].map(c => {
+      const r = c.getBoundingClientRect();
+      const cx = r.left + r.width / 2 - m.left, cy = r.top + r.height / 2 - m.top;
+      const col = getComputedStyle(c).getPropertyValue('--c').trim();
+      const qx = (hx + cx) / 2 + (cy - hy) * 0.12, qy = (hy + cy) / 2 - (cx - hx) * 0.12;
+      return `<path d="M${hx} ${hy} Q${qx} ${qy} ${cx} ${cy}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" opacity=".75"/>`;
+    }).join('');
+  };
+  const ro = new ResizeObserver(draw);
+  ro.observe(map);
+  window.addEventListener('beforeprint', draw);
+  window.addEventListener('afterprint', draw);
+  if (document.fonts) document.fonts.ready.then(draw);
+}
+</script>
+</body>
+</html>
