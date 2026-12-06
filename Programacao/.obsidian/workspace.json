@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inteligência Artificial/AI Tooling/Spec-Driven Development.md",
+                "file": "Forward Deployed Engineer/Progresso.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Spec-Driven Development"
+              "title": "Progresso"
             }
           }
         ]
@@ -188,15 +188,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "d2fcbb9203381ff4",
+  "active": "2d31d4997807579d",
   "lastOpenFiles": [
+    "00 - Início.md",
     "Forward Deployed Engineer/Requisitos e Plano.md",
+    "Forward Deployed Engineer/Progresso.md",
+    "Forward Deployed Engineer/Caderno de Erros.md",
+    "Inteligência Artificial/AI Tooling/Spec-Driven Development.md",
     "Forward Deployed Engineer/Requisitos e Plano.md.tmp.28200.52d9c0e596a1",
     "00 - Início.md.tmp.28200.afa08b1bf905",
     "Forward Deployed Engineer/Mapa - Forward Deployed Engineer.md",
     "Forward Deployed Engineer/Requisitos e Plano de Estudos.md",
-    "Forward Deployed Engineer/Caderno de Erros.md",
-    "Forward Deployed Engineer/Progresso.md",
     "Forward Deployed Engineer/Resumos",
     "Forward Deployed Engineer/Casos",
     "Forward Deployed Engineer",
@@ -210,11 +212,9 @@
     "Inteligência Artificial/Fundamentos de LLM.md",
     "Inteligência Artificial/AI Tooling/Workflow Prático - API Spring Boot com IA.md",
     "Inteligência Artificial/AI Tooling/Testes e CI-CD com IA.md",
-    "Inteligência Artificial/AI Tooling/Spec-Driven Development.md",
     "Inteligência Artificial/AI Tooling",
     "Templates/Template - Resumo de Vídeo.md",
     "Templates/Template - Livro.md",
-    "00 - Início.md",
     "Anexos/Arquivos/Navigating the Jagged Technological Frontier (2023).pdf",
     "Inteligência Artificial/Referências/Vídeos de IA.md",
     "Welcome.md"
