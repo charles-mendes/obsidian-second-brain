@@ -32,16 +32,17 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-06 | prepositions (2ª, parou no aquecimento 1) | 0 | 1 |
 | 2026-12-06 | dia (modals) (2ª) | 2 | 7 |
 | 2026-12-06 | dia (modals) (3ª, parou na 4) | 1 | 4 |
+| 2026-12-06 | dia (modals) (4ª) | 4 | 7 |
 
 ## Erros para revisar
 
 Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `review` e na sessão do dia.
 
-- [ ] #p9 #p10 · order · **present-past** — ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) (2026-11-27) ×7 · caixa 1 · revisar 2026-12-07
+- [ ] #p9 #p10 · order · **present-past** — ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) (2026-11-27) ×8 · caixa 1 · revisar 2026-12-07
 - [ ] #p1 · leave · **present-past** — ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder (2026-11-23) ×5 · caixa 3 · revisar 2026-12-13
 - [ ] #p3 #p4 · leave · **irregular** — ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building (2026-11-23) ×5 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · pay · **irregular** — ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado (2026-11-23) ×4 · caixa 3 · revisar 2026-12-13
-- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent → ✅ I forgot to pay / Yesterday I forgot to pay the rent — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×5 · caixa 1 · revisar 2026-12-07
+- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×6 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank / I went the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×8 · caixa 1 · revisar 2026-12-07
 - [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×5 · caixa 1 · revisar 2026-12-07
@@ -52,7 +53,7 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×4 · caixa 1 · revisar 2026-12-07
 - [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×4 · caixa 1 · revisar 2026-12-07
 - [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · caixa 2 · revisar 2026-12-09
-- [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak → ✅ I can train / Anyone can learn / I can't go / My sister can speak — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×4 · caixa 1 · revisar 2026-12-07
+- [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher → ✅ I'm a software developer / My sister is a teacher — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p7 · saturday · **articles** — ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir (2026-11-23) ×2 · caixa 3 · revisar 2026-12-13
 - [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×3 · caixa 1 · revisar 2026-12-07
@@ -116,6 +117,9 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 
 - **thought** /θɔːt/ (língua entre os dentes) x **taught** /tɔːt/ (t normal) — vídeo: https://www.youtube.com/shorts/dlpK-eEpZls
 - [ ] #p11 · should · **modals** — ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to (2026-12-06) · fila
+- [ ] #p11 · work · **modals** — ❌ because I had to worked late → ✅ because I had to work late — 💡 had to = tive que; o passado fica no had, o verbo depois do to fica puro (2026-12-06) · fila
+- [ ] #p8 · was · **present-past** — ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went (2026-12-06) · fila
+- [ ] #p8 · last · **prepositions** — ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning (2026-12-06) · fila
 
 ## Dominados
 

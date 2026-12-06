@@ -10,13 +10,13 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
 | # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |
 |---|---|---|---|---|
-| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 25 | 16 |
-| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 24 | 11 |
+| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 27 | 18 |
+| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 27 | 12 |
 | 1 | **Volta pro presente no 2º verbo** depois de *and / but / so* | *paid the bill and **leave** home* · *found a blueprint and **building*** · *A player **shoot** me and **get** my loot* (sabia "shot" no teste!) | 17 | 7 |
-| 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 22 | 7 |
+| 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 23 | 7 |
 | 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 22 | 6 |
 | 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 10 | 6 |
-| 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** | 15 | 5 |
+| 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** | 16 | 5 |
 | 3 | **Confunde verbos irregulares parecidos** | *thought x took* · *got (recebi) x paid (paguei)* · *get (pegou) x took* | 10 | 4 |
 | 2 | **Regulariza verbo irregular** (-ed) | *thinked, teached, payed, costed* | 9 | 4 |
 | 13 | **Monta errado o -ing**: *am/is/are* sem -ing, -ing sem *am/is/are*, ou *do* com -ing | *I'**m live** in Pinhais* · *What **do** you cooking?* · *On Tuesdays I **going**…* | 3 | 3 |
