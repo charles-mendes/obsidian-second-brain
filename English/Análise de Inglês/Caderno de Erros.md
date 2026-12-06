@@ -28,6 +28,7 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-02 | deck (todos) (parou na 2) | 0 | 1 |
 | 2026-12-03 | review (parou na 2) | 1 | 1 |
 | 2026-12-06 | dia (modals) | 3 | 7 |
+| 2026-12-06 | prepositions | 3 | 8 |
 
 ## Erros para revisar
 
@@ -35,32 +36,33 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 
 - [ ] #p9 #p10 · order · **present-past** — ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) (2026-11-27) ×7 · caixa 1 · revisar 2026-12-07
 - [ ] #p1 · leave · **present-past** — ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder (2026-11-23) ×5 · caixa 3 · revisar 2026-12-13
-- [ ] #p3 #p4 · leave · **irregular** — ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building (2026-11-23) ×5 · caixa 2 · revisar 2026-12-04
+- [ ] #p3 #p4 · leave · **irregular** — ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building (2026-11-23) ×5 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · pay · **irregular** — ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado (2026-11-23) ×4 · caixa 3 · revisar 2026-12-13
-- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment → ✅ I forgot to pay — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×4 · caixa 1 · revisar 2026-12-03
+- [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent → ✅ I forgot to pay / Yesterday I forgot to pay the rent — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
-- [ ] #p4 · to · **preposições** — ❌ I went at office → ✅ I went to the office — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×5 · caixa 1 · revisar 2026-12-07
+- [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×7 · caixa 1 · revisar 2026-12-07
 - [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
-- [ ] #p4 · home · **preposições** — ❌ He left at house → ✅ He left home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×4 · caixa 1 · revisar 2026-12-07
+- [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 1 · revisar 2026-12-07
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 2 · revisar 2026-12-04
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião → ✅ the meeting was at 10 AM — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×3 · caixa 2 · revisar 2026-12-03
 - [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? → ✅ My sister doesn't work… / Does your brother live…? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×3 · caixa 1 · revisar 2026-12-03
 - [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · caixa 1 · revisar 2026-12-02
-- [ ] #p1 · forget · **irregular** — ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) (2026-11-24) ×2 · caixa 2 · revisar 2026-12-02
 - [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went → ✅ I can train / Anyone can learn / I can't go — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · a · **articles** — ❌ I'm software developer → ✅ I'm a software developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×2 · caixa 1 · revisar 2026-12-04
 - [ ] #p7 · saturday · **articles** — ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir (2026-11-23) ×2 · caixa 2 · revisar 2026-12-03
 - [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×3 · caixa 1 · revisar 2026-12-07
+- [ ] #p11 · will · **future** — ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base (2026-12-02) ×2 · caixa 1 · revisar 2026-12-07
 
 ## Fila de espera
 
 Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
 
+- [ ] #p1 · forget · **irregular** — ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) (2026-11-24) ×2 · fila
 - [ ] #p6 · it · **gramática** — ❌ the meeting... she began → ✅ it began — 💡 she/he só para pessoas; coisas = it; 2026-11-30: the class… she began (2026-11-24) ×2 · fila
 - [ ] #p5 · bill · **vocabulário** — ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir (2026-11-23) ×2 · fila
-- [ ] #p8 · church · **naturalidade** — ❌ I visited my church → ✅ I went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×2 · fila
+- [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church → ✅ I went to church / went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · morning · **naturalidade** — ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight (2026-11-30) ×2 · fila
 - [ ] #p13 · going · **continuous** — ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go (2026-06-23) · fila
 - [ ] #p4 · on · **prepositions** — ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora (2026-06-23) · fila
@@ -86,7 +88,6 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · have · **be-have** — ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 (2026-12-02) · fila
 - [ ] #p13 · do · **continuous** — ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do (2026-12-02) · fila
 - [ ] #p10 · every · **continuous** — ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing (2026-12-02) · fila
-- [ ] #p11 · will · **future** — ❌ I will going → ✅ I will go — 💡 depois de will, forma base (2026-12-02) · fila
 - [ ] #p13 · live · **be-have** — ❌ I'm live in Pinhais → ✅ I live in Pinhais — 💡 não junte am/is/are com verbo de ação: I live, I work (I'm só com idade, estado, lugar: I'm 28, I'm tired) (2026-12-02) · fila
 - [ ] #p9 #p11 · become · **verb-patterns** — ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) (2026-12-02) · fila
 - [ ] #p9 · work · **present-past** — ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) (2026-12-03) · fila
@@ -104,6 +105,7 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · vacation · **prepositions** — ❌ I was a vacation → ✅ I was on vacation — 💡 estar de férias = be on vacation (visto em aula) (2026-12-03) · fila
 - [ ] #p8 · anything · **determiners** — ❌ I don't know nothing → ✅ I don't know anything (ou I know nothing) — 💡 inglês não usa duas negações: don't + anything, ou nothing sozinho (visto em aula) (2026-12-03) · fila
 - [ ] #p5 · went · **vocabulário** — ❌ I want the office → ✅ I went to the office — 💡 want (querer, uónt) x went (passado de go, uént): palavras parecidas (2026-12-06) · fila
+- [ ] #novo · back · **story** — ❌ ...and back to home / ...and back → ✅ ...and got back home — 💡 back não é verbo: precisa de got back / came back / went back; depois de to vem a forma base e home fica sem to (2026-12-06) ×2 · fila
 
 ## Pronúncia
 
