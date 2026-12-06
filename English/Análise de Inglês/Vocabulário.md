@@ -27,6 +27,8 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] trip (tríp) = viagem (uma viagem específica) · travel = viajar (verbo) · ex.: Our first trip to the Caribbean. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] feel (fíil) = sentir · ≠ fill (fíl) = encher · ex.: I feel relaxed. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] hurt (hârt) = machucar, doer, magoado · ≠ heart (hárt) = coração · ex.: My back hurts. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
+- [ ] bread (bréd) = pão · ex.: I buy bread on Saturdays. · aprendida 2026-12-06 · caixa 1 · revisar 2026-12-07
+- [ ] cake (kêik) = bolo (≠ cook, kúk = cozinhar) · ex.: My wife makes a cake on Sundays. · aprendida 2026-12-06 · caixa 1 · revisar 2026-12-07
 
 ## Conhecidas
 

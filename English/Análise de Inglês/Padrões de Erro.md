@@ -21,11 +21,11 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 15 | 0 | 22 |
 | [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 9 | 0 | 20 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 7 | 0 | 20 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 7 | 0 | 21 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 6 | 0 | 21 |
 | [[#Padrão 5 — Palavras parecidas]] | 6 | 0 | 9 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 14 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 15 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
@@ -272,7 +272,7 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 ### Meus erros
 <!-- erros:p9 -->
 - 🔄 ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) · *present-past* · desde 2026-11-27 ×7 · caixa 1 · também padrão 10
-- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×4 · caixa 1 · também padrão 10
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×5 · caixa 1 · também padrão 10
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 3
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? → ✅ My sister doesn't work… / Does your brother live…? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×3 · caixa 1 · também padrão 11
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 11
@@ -304,7 +304,7 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 ### Meus erros
 <!-- erros:p10 -->
 - 🔄 ❌ she usually order pizza / but last Friday she order pizza → ✅ she usually orders pizza on Fridays, but last Friday she ordered… — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) · *present-past* · desde 2026-11-27 ×7 · caixa 1 · também padrão 9
-- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×4 · caixa 1 · também padrão 9
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×5 · caixa 1 · também padrão 9
 - 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · na fila
 - 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · na fila
 - 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · na fila

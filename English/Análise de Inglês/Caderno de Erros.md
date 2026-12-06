@@ -29,6 +29,7 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-03 | review (parou na 2) | 1 | 1 |
 | 2026-12-06 | dia (modals) | 3 | 7 |
 | 2026-12-06 | prepositions | 3 | 8 |
+| 2026-12-06 | prepositions (2ª, parou no aquecimento 1) | 0 | 1 |
 
 ## Erros para revisar
 
@@ -41,7 +42,7 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent → ✅ I forgot to pay / Yesterday I forgot to pay the rent — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water → ✅ electricity bill / water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
 - [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×7 · caixa 1 · revisar 2026-12-07
-- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus → ✅ …but he usually brings / My boss drives to work, but I usually take the bus — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×4 · caixa 1 · revisar 2026-12-03
+- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 1 · revisar 2026-12-07
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 1 · revisar 2026-12-02
