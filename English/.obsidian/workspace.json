@@ -11,10 +11,14 @@
             "id": "b96f73cd2ae48225",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Análise de Inglês/Caderno de Erros.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Caderno de Erros"
             }
           }
         ]
@@ -192,6 +196,7 @@
   },
   "active": "b96f73cd2ae48225",
   "lastOpenFiles": [
+    "Mapas Mentais/Mapa Mental dos Erros.pdf",
     "Skills/english-drill/references/omLcM9lX",
     "Análise de Inglês/jw2E0L48",
     "ySEK6GVn",
@@ -225,7 +230,6 @@
     "Skills/english-drill/references/decks/frases/be-have.md",
     "Mapa - Inglês.md",
     "Análise de Inglês/Perfil de Erros.md.tmp",
-    "Análise de Inglês/EP97NCRR",
     "Skills/english-drill/references/decks/indice.md",
     "Skills/english-drill/references/decks/frases/questions.md",
     "Skills/english-drill/references/decks/frases/past-continuous.md",
