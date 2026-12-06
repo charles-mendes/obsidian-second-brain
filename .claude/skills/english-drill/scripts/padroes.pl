@@ -9,8 +9,10 @@ use strict;
 use warnings;
 use utf8;
 use open qw(:std :encoding(UTF-8));
+use FindBin;
 
-my $dir = $ARGV[0] // '/c/Users/Charles Mendes/Documents/English Obsidian/English/Análise de Inglês';
+# Padrão: <raiz do repo>/English/Análise de Inglês (o script fica em <raiz>/.claude/skills/english-drill/scripts)
+my $dir = $ARGV[0] // "$FindBin::Bin/../../../../English/Análise de Inglês";
 my $caderno = "$dir/Caderno de Erros.md";
 my $padroes = "$dir/Padrões de Erro.md";
 
@@ -38,6 +40,11 @@ for my $l (split /\r?\n/, slurp($caderno)) {
 
 # ---- 2. Reescrever os blocos ----
 my $doc = slurp($padroes);
+my $crlf = ($doc =~ /
+/) ? 1 : 0;   # CRLF (Windows/Obsidian): normaliza e devolve igual
+$doc =~ s/
+/
+/g;
 my %nome;
 while ($doc =~ /^## Padrão (\d+) — (.+?)\s*$/mg) { $nome{"p$1"} = "Padrão $1 — $2"; }
 
@@ -62,6 +69,9 @@ $tab .= "| [[#Candidatos a padrão (#novo)]] | $nv | " . ($dominados{novo} // 0)
 $doc =~ s{(<!-- resumo -->)\n.*?(<!-- /resumo -->)}{$1\n$tab\n$2}s;
 
 open(my $o, '>', $padroes) or die "Não gravou $padroes: $!\n";
+$doc =~ s/
+/
+/g if $crlf;
 print $o $doc;
 close $o;
 

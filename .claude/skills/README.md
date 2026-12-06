@@ -10,7 +10,7 @@ Duas skills do Claude Code para estudar inglês (nível A1-A2, falante de portug
 ## Estrutura
 
 ```
-Skills/
+.claude/skills/        (raiz do repositório)
 ├── README.md
 ├── english-drill/
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
@@ -80,10 +80,10 @@ Original: <https://github.com/hamsamilton/lang-tutor> (só os arquivos de inglê
 
 ## Instalação
 
-O Claude Code lê as skills de `~/.claude/skills/`. Lá, `english-drill` e `lang-tutor` são **atalhos (junction)** para as pastas deste vault, então qualquer edição aqui vale na hora. Não renomeie nem mova esta pasta.
+O Claude Code lê as skills de `~/.claude/skills/`. As skills ficam **no repositório**, em `.claude/skills/` (raiz). Em sessões na nuvem ou em qualquer clone, o Claude Code as encontra sozinho. No Windows, `~/.claude/skills/english-drill` e `lang-tutor` são **atalhos (junction)** para estas pastas, então qualquer edição aqui vale na hora. Os dados do aluno ficam em `English/Análise de Inglês/` e os caminhos nas skills são relativos à raiz do repositório.
 
 Para recriar os atalhos numa máquina nova (no Claude Code, com `!` na frente):
 
 ```
-! powershell -NoProfile -Command '$v="C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills"; $s="$env:USERPROFILE\.claude\skills"; foreach($n in "english-drill","lang-tutor"){ if(Test-Path "$s\$n"){ Remove-Item -Recurse -Force "$s\$n" }; New-Item -ItemType Junction -Path "$s\$n" -Target "$v\$n" }'
+! powershell -NoProfile -Command '$v="C:\Users\Charles Mendes\Documents\English Obsidian\.claude\skills"; $s="$env:USERPROFILE\.claude\skills"; foreach($n in "english-drill","lang-tutor"){ if(Test-Path "$s\$n"){ Remove-Item -Recurse -Force "$s\$n" }; New-Item -ItemType Junction -Path "$s\$n" -Target "$v\$n" }'
 ```

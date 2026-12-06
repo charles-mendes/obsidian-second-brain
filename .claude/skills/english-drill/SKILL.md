@@ -56,14 +56,16 @@ Argumentos recebidos: `$ARGUMENTS`
 
 ## 0. Arquivos e perfil de erros
 
+📁 **Todos os caminhos abaixo são relativos à raiz do repositório** (a pasta que contém `.claude/` e `English/`; `git rev-parse --show-toplevel`). Rode `perl` e `node` a partir dela. A skill fica em `.claude/skills/english-drill/` e funciona igual no Windows e na nuvem.
+
 | Arquivo | Caminho | Uso |
 |---|---|---|
-| Perfil de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
-| Caderno de Erros | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
-| Vocabulário | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
-| Padrões de Erro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
-| Trilha do Livro | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
-| Apostilas | `C:\Users\Charles Mendes\Documents\English Obsidian\English\Gramática do Livro\Apostilas\` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
+| Perfil de Erros | `English/Análise de Inglês/Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
+| Caderno de Erros | `English/Análise de Inglês/Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
+| Vocabulário | `English/Análise de Inglês/Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
+| Padrões de Erro | `English/Análise de Inglês/Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
+| Trilha do Livro | `English/Gramática do Livro/Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
+| Apostilas | `English/Gramática do Livro/Apostilas/` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 | Decks do Anki | `references/decks/` (nesta skill) | Material tirado dos 7 decks do Anki do aluno, já revisado: `indice.md` (resumo), `frases/<tópico>.md` (até 40 frases por tópico, com tradução), `palavras.tsv` (palavras e expressões com tradução, difíceis primeiro), `dificeis.md` (as 100 cartas que ele mais errou no Anki), `correcoes.md` e `revisao.tsv` (erros encontrados nos decks). Gerado por `scripts/decks.mjs` (seção 8). **Nunca carregue tudo**: leia só o necessário (seção 4) |
 | Aulas de terça | `references/aulas.md` (nesta skill) | O que a professora já deu em aula, ligado aos tópicos da skill, com o vocabulário e os erros do aluno vistos em aula. Versão completa para o aluno: `Aula de Ingles Notion/Resumo das Aulas de Terça.md` no vault |
 
@@ -221,7 +223,7 @@ Correto: ...
 
 ## 4. Pontos de atenção por tópico (arquivos de referência)
 
-Pasta: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills\english-drill\references\`
+Pasta: `.claude/skills/english-drill/references/`
 
 - `topicos/<tópico>.md` — regra, erros típicos de brasileiro e exemplos de cada tópico (um arquivo por tópico, com o mesmo nome da lista do início: `present-past.md`, `story.md`, `pronouns.md`…).
 - `falsos-cognatos.md` — tabela dos falsos cognatos para brasileiro.
@@ -250,7 +252,7 @@ Pasta: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Skills\englis
 
 ## 5. Caderno de erros e Vocabulário (Obsidian)
 
-Arquivo: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Caderno de Erros.md`
+Arquivo: `English/Análise de Inglês/Caderno de Erros.md`
 
 ### Regras de gravação (valem para Caderno, Perfil e Vocabulário)
 
@@ -311,7 +313,7 @@ Revisar 70 itens não fecha a conta. Por isso só **20 itens** ficam ativos (com
 
 ### Vocabulário
 
-Arquivo: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Vocabulário.md`
+Arquivo: `English/Análise de Inglês/Vocabulário.md`
 
 Se o arquivo não existir, crie com este cabeçalho:
 
@@ -370,7 +372,7 @@ São **3 caixas**: 3 acertos seguidos, com 1, 3 e 7 dias de intervalo, bastam pa
 
 ## 5b. Atualizar o Perfil de Erros
 
-Arquivo: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de Inglês\Perfil de Erros.md` (nunca o `SKILL.md`).
+Arquivo: `English/Análise de Inglês/Perfil de Erros.md` (nunca o `SKILL.md`).
 
 **No fim de cada sessão**, depois de salvar o caderno, siga as regras de gravação e:
 1. **Recalcule as contagens** a partir do caderno (o Vocabulário não entra nas contagens; só os `#p5` que estão no Caderno), sem somar de cabeça: para cada padrão, "Quantas vezes" = soma de todas as linhas com a tag (abertas + dominadas; linha sem ×N vale 1, com ×N vale N). "Abertos" = número de linhas `- [ ]` com a tag.
@@ -380,7 +382,7 @@ Arquivo: `C:\Users\Charles Mendes\Documents\English Obsidian\English\Análise de
 5. **Padrão dominado**: se um padrão ficar com 0 abertos, mova a linha para o fim e escreva `✅ dominado` em "Abertos".
 6. **Verbos irregulares**: acrescente à lista os verbos irregulares novos que o aluno errou.
 7. Atualize a linha "Última atualização" com a data real.
-8. **Padrões de Erro.md**: rode `perl "C:/Users/Charles Mendes/Documents/English Obsidian/English/Skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão.
+8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão.
    - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
    - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
 
@@ -490,7 +492,7 @@ O aluno estuda 7 decks no Anki (pasta `English\Decks\`). O script `scripts/decks
 - **Não copie as palavras dos decks para o `Vocabulário.md`.** O Anki já cuida da revisão delas. Só entra no Vocabulário uma palavra que o aluno **errou ou não soube nesta sessão** (regras normais da seção 2c e da seção 3, "Erro de vocabulário").
 - **Erro novo numa carta**: se durante uma sessão você perceber que uma frase dos decks está errada (inglês, tradução ou naturalidade):
   1. Acrescente a correção no `references/decks/revisao.tsv`, na linha da carta (troque o status para `corrigido`, preencha `en`, `pt` e `motivo`, e guarde o original em `orig`). Se a carta não estiver lá, acrescente uma linha nova no mesmo formato.
-  2. Rode `node --no-warnings "C:/Users/Charles Mendes/Documents/English Obsidian/English/Skills/english-drill/scripts/decks.mjs" gerar`. Ele refaz os `frases/*.md`, o `dificeis.md`, o `palavras.tsv` e o `correcoes.md` com a correção, e ela continua valendo se o script rodar de novo.
+  2. Rode `node --no-warnings ".claude/skills/english-drill/scripts/decks.mjs" gerar`. Ele refaz os `frases/*.md`, o `dificeis.md`, o `palavras.tsv` e o `correcoes.md` com a correção, e ela continua valendo se o script rodar de novo.
   3. Avise em uma linha no resumo final: `🛠️ Corrigi uma carta do deck <nome>: ❌ … → ✅ …`. O aluno **não** corrige os decks no Anki: a fonte certa para os estudos é sempre a versão corrigida em `references/decks/`. Por isso, nunca use nas questões o texto original de uma carta que está em `correcoes.md`.
 - **Decks mudaram** (o aluno exportou de novo ou acrescentou um deck): rode o script com `lotes` para ver quantas cartas novas precisam de revisão. Revise em lotes de 50 (`lotes 1` mostra o lote; `aplicar 1 <arquivo>` grava, com linhas `id || ok|corrigido|duvidosa|fora || inglês || português || motivo`) e depois rode `gerar`. Cartas não revisadas ficam fora dos arquivos de treino.
 

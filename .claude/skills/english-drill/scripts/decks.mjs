@@ -20,7 +20,8 @@ import { fileURLToPath } from 'node:url';
 const args = process.argv.slice(2);
 const modo = args[0] || 'resumo';
 const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
-const DECKS = opt('--decks', 'C:/Users/Charles Mendes/Documents/English Obsidian/English/Decks');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..'); // raiz do repositório
+const DECKS = opt('--decks', path.join(ROOT, 'English', 'Decks'));
 
 // ---------------------------------------------------------------- limpeza
 const ENT = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', hellip: '…', ndash: '–', mdash: '—' };
@@ -223,8 +224,8 @@ export function lerTodos(pasta = DECKS) {
 // ---------------------------------------------------------------- seleção (o que entra nos arquivos gerados)
 const SKILL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(SKILL, 'references', 'decks');
-const VOCAB = opt('--vocab', 'C:/Users/Charles Mendes/Documents/English Obsidian/English/Análise de Inglês/Vocabulário.md');
-const PERFIL = opt('--perfil', 'C:/Users/Charles Mendes/Documents/English Obsidian/English/Análise de Inglês/Perfil de Erros.md');
+const VOCAB = opt('--vocab', path.join(ROOT, 'English', 'Análise de Inglês', 'Vocabulário.md'));
+const PERFIL = opt('--perfil', path.join(ROOT, 'English', 'Análise de Inglês', 'Perfil de Erros.md'));
 const REVISAO = path.join(OUT, 'revisao.tsv');
 export const TOPICOS = ['present-past', 'irregular', 'story', 'do-does-did', 'articles', 'be-have', 'plurals', 'prepositions', 'phrasal', 'continuous', 'future', 'past-continuous', 'questions', 'comparatives', 'pronouns', 'present-perfect', 'verb-patterns', 'modals', 'there-it', 'auxiliaries', 'do-make', 'determiners', 'adverbs', 'clauses', 'passive', 'reported'];
 const MAX_FRASES = 40, MAX_DIFICEIS = 100;
