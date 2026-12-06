@@ -20,18 +20,18 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 15 | 0 | 24 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 10 | 0 | 23 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 11 | 0 | 24 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 7 | 0 | 22 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
-| [[#Padrão 4 — Preposição com lugar e movimento]] | 6 | 0 | 21 |
-| [[#Padrão 5 — Palavras parecidas]] | 6 | 0 | 9 |
+| [[#Padrão 4 — Preposição com lugar e movimento]] | 6 | 0 | 22 |
+| [[#Padrão 5 — Palavras parecidas]] | 6 | 0 | 10 |
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 15 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
 | [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 5 |
-| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
+| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
 <!-- /resumo -->
 
@@ -56,7 +56,7 @@ Treinar: `/english-drill story`
 <!-- erros:p1 -->
 - 🔄 ❌ Yesterday I paid the bill and leave home → ✅ ...and left home — 💡 "yesterday" vale para os DOIS verbos da frase; depois de and/but/so continua no passado — CONTE OS VERBOS antes de responder · *present-past* · desde 2026-11-23 ×5 · caixa 3
 - 🔄 ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado · *irregular* · desde 2026-11-23 ×4 · caixa 3 · também padrão 2
-- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 1 · também padrão 2
+- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 2 · também padrão 2
 - 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · na fila
 - 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 6
 - 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · na fila
@@ -83,7 +83,7 @@ Treinar: `/english-drill irregular`
 ### Meus erros
 <!-- erros:p2 -->
 - 🔄 ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado · *irregular* · desde 2026-11-23 ×4 · caixa 3 · também padrão 1
-- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 1 · também padrão 1
+- 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 2 · também padrão 1
 - 🔄 ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) · *irregular* · desde 2026-11-23 · na fila · também padrão 3
 - 🔄 ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught · *irregular* · desde 2026-11-23 · na fila
 <!-- /erros:p2 -->
@@ -134,7 +134,7 @@ Treinar: `/english-drill prepositions`
 
 ### Meus erros
 <!-- erros:p4 -->
-- 🔄 ❌ I went at office / I went at the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×7 · caixa 1
+- 🔄 ❌ I went at office / I went at the bank / I went the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×8 · caixa 1
 - 🔄 ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house · *preposições* · desde 2026-11-23 ×6 · caixa 1
 - 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 3 · também padrão 3
 - 🔄 ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora · *prepositions* · desde 2026-06-23 · na fila
@@ -161,7 +161,7 @@ Treinar: `/english-drill review` (e o [[Vocabulário]])
 
 ### Meus erros
 <!-- erros:p5 -->
-- 🔄 ❌ the met was at 10 AM / meet = reunião → ✅ the meeting was at 10 AM — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×3 · caixa 2
+- 🔄 ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×4 · caixa 1
 - 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · na fila
 - 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · na fila
 - 🔄 ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
@@ -339,6 +339,7 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 9
 - 🔄 ❌ they want go → ✅ they want to go — 💡 want/need/would like + to + verbo base (visto em aula) · *verb-patterns* · desde 2026-12-03 · na fila
 - 🔄 ❌ You must studied more → ✅ You should study more — 💡 "deveria" (conselho) = should; must = obrigação forte; depois de modal, verbo base, nunca -ed · *modals* · desde 2026-12-06 · na fila
+- 🔄 ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to · *modals* · desde 2026-12-06 · na fila
 <!-- /erros:p11 -->
 
 ---
