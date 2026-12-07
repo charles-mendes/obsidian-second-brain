@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 570" width="520" role="img" aria-label="Octógono de habilidades de inglês" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="519" height="569" rx="12" fill="#ffffff" stroke="#d5dce4"/>
+<text x="24" y="38" font-size="18" font-weight="700" fill="#18212c">Octógono de Inglês</text>
+<text x="24" y="58" font-size="12" fill="#5b6776">Atualizado em 2026-12-06 · meta B2</text>
+<polygon points="260.0,253.0 282.6,262.4 292.0,285.0 282.6,307.6 260.0,317.0 237.4,307.6 228.0,285.0 237.4,262.4" fill="none" stroke="#d5dce4"/>
+<polygon points="260.0,221.0 305.3,239.7 324.0,285.0 305.3,330.3 260.0,349.0 214.7,330.3 196.0,285.0 214.7,239.7" fill="none" stroke="#d5dce4"/>
+<polygon points="260.0,189.0 327.9,217.1 356.0,285.0 327.9,352.9 260.0,381.0 192.1,352.9 164.0,285.0 192.1,217.1" fill="none" stroke="#d5dce4"/>
+<polygon points="260.0,157.0 350.5,194.5 388.0,285.0 350.5,375.5 260.0,413.0 169.5,375.5 132.0,285.0 169.5,194.5" fill="none" stroke="#d5dce4"/>
+<polygon points="260.0,125.0 373.1,171.9 420.0,285.0 373.1,398.1 260.0,445.0 146.9,398.1 100.0,285.0 146.9,171.9" fill="none" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="260.0" y2="125.0" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="373.1" y2="171.9" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="420.0" y2="285.0" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="373.1" y2="398.1" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="260.0" y2="445.0" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="146.9" y2="398.1" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="100.0" y2="285.0" stroke="#d5dce4"/>
+<line x1="260" y1="285" x2="146.9" y2="171.9" stroke="#d5dce4"/>
+<text x="264" y="264.0" font-size="10" fill="#5b6776">A1</text>
+<text x="264" y="232.0" font-size="10" fill="#5b6776">A2</text>
+<text x="264" y="200.0" font-size="10" fill="#5b6776">B1</text>
+<text x="264" y="168.0" font-size="10" fill="#5b6776">B2</text>
+<text x="264" y="136.0" font-size="10" fill="#5b6776">C1</text>
+<polygon points="260.0,157.0 350.5,194.5 388.0,285.0 350.5,375.5 260.0,413.0 169.5,375.5 132.0,285.0 169.5,194.5" fill="none" stroke="#c2570c" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="260.0,237.0 305.3,239.7 340.0,285.0 305.3,330.3 260.0,349.0 226.1,318.9 212.0,285.0 237.4,262.4" fill="rgba(11,114,133,0.2)" stroke="#0b7285" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="260.0" cy="237.0" r="4.5" fill="#0b7285"/>
+<text x="260.0" y="98.0" text-anchor="middle" font-size="13" font-weight="600" fill="#18212c">Gramática</text>
+<text x="260.0" y="113.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7285">A1+</text>
+<circle cx="305.3" cy="239.7" r="4.5" fill="#0b7285"/>
+<text x="391.5" y="152.5" text-anchor="start" font-size="13" font-weight="600" fill="#18212c">Vocabulário</text>
+<text x="391.5" y="167.5" text-anchor="start" font-size="12" font-weight="700" fill="#0b7285">A2</text>
+<circle cx="340.0" cy="285.0" r="4.5" fill="#0b7285"/>
+<text x="446.0" y="284.0" text-anchor="start" font-size="13" font-weight="600" fill="#18212c">Leitura *</text>
+<text x="446.0" y="299.0" text-anchor="start" font-size="12" font-weight="700" fill="#0b7285">A2+</text>
+<circle cx="305.3" cy="330.3" r="4.5" fill="#0b7285"/>
+<text x="391.5" y="415.5" text-anchor="start" font-size="13" font-weight="600" fill="#18212c">Escrita</text>
+<text x="391.5" y="430.5" text-anchor="start" font-size="12" font-weight="700" fill="#0b7285">A2</text>
+<circle cx="260.0" cy="349.0" r="4.5" fill="#0b7285"/>
+<text x="260.0" y="470.0" text-anchor="middle" font-size="13" font-weight="600" fill="#18212c">Escuta *</text>
+<text x="260.0" y="485.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7285">A2</text>
+<circle cx="226.1" cy="318.9" r="4.5" fill="#0b7285"/>
+<text x="128.5" y="415.5" text-anchor="end" font-size="13" font-weight="600" fill="#18212c">Fala *</text>
+<text x="128.5" y="430.5" text-anchor="end" font-size="12" font-weight="700" fill="#0b7285">A1+</text>
+<circle cx="212.0" cy="285.0" r="4.5" fill="#0b7285"/>
+<text x="74.0" y="284.0" text-anchor="end" font-size="13" font-weight="600" fill="#18212c">Pronúncia *</text>
+<text x="74.0" y="299.0" text-anchor="end" font-size="12" font-weight="700" fill="#0b7285">A1+</text>
+<circle cx="237.4" cy="262.4" r="4.5" fill="#0b7285"/>
+<text x="128.5" y="152.5" text-anchor="end" font-size="13" font-weight="600" fill="#18212c">Fluência *</text>
+<text x="128.5" y="167.5" text-anchor="end" font-size="12" font-weight="700" fill="#0b7285">A1</text>
+<line x1="24" y1="536" x2="46" y2="536" stroke="#0b7285" stroke-width="3"/><text x="52" y="540" font-size="12" fill="#5b6776">Seu nível</text>
+<line x1="132" y1="536" x2="154" y2="536" stroke="#c2570c" stroke-width="2" stroke-dasharray="6 5"/><text x="160" y="540" font-size="12" fill="#5b6776">Meta B2</text>
+<text x="236" y="540" font-size="12" fill="#5b6776">* estimado, ainda não medido</text>
+</svg>

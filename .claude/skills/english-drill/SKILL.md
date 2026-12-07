@@ -51,6 +51,7 @@ Modos especiais:
 - **corrigir** — o aluno cola exercícios que fez (do livro ou de outro lugar) com as respostas dele, e a skill corrige tudo (seção 7)
 - **deck [nome]** — questões feitas a partir das cartas difíceis de um deck do Anki do aluno (ou de todos, sem nome) (seção 8)
 - **aula** — questões sobre o que a professora deu nas aulas de terça, com o vocabulário e os erros vistos em aula (`references/aulas.md`)
+- **octogono** — mostra os níveis das 8 habilidades e atualiza o gráfico `Octógono de Inglês.svg` (seção 5b, passo 9), sem dar aula
 
 Argumentos recebidos: `$ARGUMENTS`
 
@@ -64,6 +65,7 @@ Argumentos recebidos: `$ARGUMENTS`
 | Caderno de Erros | `English/Análise de Inglês/Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
 | Vocabulário | `English/Análise de Inglês/Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
 | Padrões de Erro | `English/Análise de Inglês/Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
+| Habilidades | `English/Análise de Inglês/Habilidades.md` | Nível (1 a 5, escala CEFR) das 8 habilidades, com origem (medido/estimado), evidência e histórico. Gera o gráfico `Octógono de Inglês.svg`. **Só lido e atualizado no passo 9 da seção 5b** |
 | Trilha do Livro | `English/Gramática do Livro/Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
 | Apostilas | `English/Gramática do Livro/Apostilas/` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 | Decks do Anki | `references/decks/` (nesta skill) | Material tirado dos 7 decks do Anki do aluno, já revisado: `indice.md` (resumo), `frases/<tópico>.md` (até 40 frases por tópico, com tradução), `palavras.tsv` (palavras e expressões com tradução, difíceis primeiro), `dificeis.md` (as 100 cartas que ele mais errou no Anki), `correcoes.md` e `revisao.tsv` (erros encontrados nos decks). Gerado por `scripts/decks.mjs` (seção 8). **Nunca carregue tudo**: leia só o necessário (seção 4) |
@@ -385,6 +387,12 @@ Arquivo: `English/Análise de Inglês/Perfil de Erros.md` (nunca o `SKILL.md`).
 8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão.
    - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
    - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
+
+9. **Octógono de habilidades** (`English/Análise de Inglês/Habilidades.md`): reavalie as 8 habilidades **só quando houver evidência nova**. Nunca mude um nível de cabeça.
+   - **Regra de mudança**: no máximo **0,5 ponto por habilidade por vez**, e só depois de **3 sessões** (ou 1 teste/nivelamento) mostrando o mesmo sinal. Suba quando o acerto ligado à habilidade ficar acima de 80% nessas sessões e os padrões ligados a ela perderem itens abertos. Desça só com queda clara e repetida.
+   - **Mapa de evidências**: Gramática ← tópicos de gramática, `nivel`, unidades do livro e padrões abertos · Vocabulário ← flashes, palavras que viraram conhecidas e `deck` · Escrita ← `diary` e frases livres · Leitura ← unidades B1 e questões de leitura · **Escuta, Fala, Pronúncia e Fluência só mudam com um teste real** (ditado/escuta, conversa por voz) **ou quando o aluno informar o resultado de professora ou de um teste**, nunca por sessões escritas. Ao medir uma habilidade, troque a Origem de `estimado` para `medido`.
+   - **Ao mudar**: edite Nível e Evidência na tabela `## Níveis`, acrescente uma linha em `## Histórico de mudanças` (data real, habilidade, de, para, motivo), atualize `Última atualização` e rode `node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs` a partir da raiz. Escreva uma linha no resumo final: `🕸️ Octógono: Escrita A2 → A2+ (motivo curto).`
+   - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
 No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
 

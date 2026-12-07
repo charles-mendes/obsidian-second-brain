@@ -16,6 +16,7 @@ Duas skills do Claude Code para estudar inglês (nível A1-A2, falante de portug
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
 │   ├── scripts/padroes.pl       # gera as listas do "Padrões de Erro.md" a partir do Caderno
 │   ├── scripts/decks.mjs        # lê os decks do Anki (Decks/*.apkg), revisa em lotes e gera references/decks/
+│   ├── scripts/octogono.mjs    # gera o Octógono de Inglês.svg a partir de Análise de Inglês/Habilidades.md
 │   └── references/
 │       ├── falsos-cognatos.md    # tabela de falsos cognatos para brasileiro
 │       ├── livro.md              # mapa das 115 unidades do livro da professora → tópico
