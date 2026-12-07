@@ -5,7 +5,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 
 ## Aprendendo
 
-- [ ] bill (bíl) = conta (a pagar) · ex.: I paid the bill. · aprendida 2026-11-23 · caixa 2 · revisar 2026-12-02
+- [ ] bill (bíl) = conta (a pagar) · ex.: I paid the bill. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-14
 - [ ] build (bíld) = construir · ex.: They build houses. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-13
 - [ ] electricity bill (i-lék-TRÍ-sâ-ti bíl) = conta de luz · ex.: The electricity bill is high. · aprendida 2026-11-23 · caixa 2 · revisar 2026-12-02
 - [ ] get (guét) = receber, conseguir · ex.: I get a lot of emails. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
@@ -13,14 +13,14 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×3 · caixa 1 · revisar 2026-12-07
 - [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×4 · caixa 1 · revisar 2026-12-07
 - [ ] miss (mís) = perder (ônibus, voo, prazo), sentir falta · ex.: I always miss the bus. · aprendida 2026-11-27 ×2 · caixa 2 · revisar 2026-12-09
-- [ ] loot (lúut) = itens para pegar na partida; pegar itens · ex.: There is good loot here. · aprendida 2026-11-29 ×2 · caixa 2 · revisar 2026-12-04
+- [ ] loot (lúut) = itens para pegar na partida; pegar itens · ex.: There is good loot here. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-14
 - [ ] stash (stéx) = baú/armazém onde se guardam itens · ex.: My stash is full. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
 - [ ] shield (xíild) = escudo (≠ sword, sórd = espada; ≠ should, xúd = deveria) · ex.: I need a new shield. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-13
 - [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×4 · caixa 1 · revisar 2026-12-07
 - [ ] craft (kréft) = fabricar, criar (um item) (≠ build = construir) · ex.: I craft ammo in the workshop. · aprendida 2026-11-29 ×3 · caixa 2 · revisar 2026-12-06
 - [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
 - [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 1 · revisar 2026-12-02
-- [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 1 · revisar 2026-12-03
+- [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 2 · revisar 2026-12-10
 - [ ] service (SÂR-vis) = culto (de igreja), também serviço · ⚠️ cult = seita · ex.: The service is at 7. · aprendida 2026-12-02 · caixa 1 · revisar 2026-12-03
 - [ ] soda (SÔU-dâ) = refrigerante · ⚠️ refrigerator (ri-FRÍ-djâ-rêi-târ) = geladeira · ex.: A burger and a soda, please. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] spend (spénd) = gastar (dinheiro), passar (tempo) · ⚠️ não existe "expend" no dia a dia · ex.: I spend a lot on food. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
@@ -29,6 +29,11 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] hurt (hârt) = machucar, doer, magoado · ≠ heart (hárt) = coração · ex.: My back hurts. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] bread (bréd) = pão · ex.: I buy bread on Saturdays. · aprendida 2026-12-06 · caixa 1 · revisar 2026-12-07
 - [ ] cake (kêik) = bolo (≠ cook, kúk = cozinhar) · ex.: My wife makes a cake on Sundays. · aprendida 2026-12-06 · caixa 1 · revisar 2026-12-07
+- [ ] order (ÓR-dâr) = pedir (comida, bebida); também "pedido" · ex.: I order coffee every morning. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] hamburger (HÉM-bâr-gâr) = hambúrguer (também só burger) · ex.: I ordered a hamburger. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] pride (PRÁID) = orgulho · ex.: He has a lot of pride. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] doctor (DÓK-târ) = médico, médica (≠ medic = paramédico) · ex.: My daughter wants to be a doctor. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] wife (UÁIF) = esposa (≠ wifi, UÁI-fai = internet sem fio) · ex.: My wife can cook very well. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 
 ## Conhecidas
 

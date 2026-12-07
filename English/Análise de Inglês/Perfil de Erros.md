@@ -4,18 +4,18 @@ Mantido pela skill /english-drill. Ela **lê** este arquivo no início de cada s
 As contagens são recalculadas a partir das tags (#p1, #p2…) do [[Caderno de Erros]].
 Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
-Última atualização: 2026-12-06
+Última atualização: 2026-12-07
 
 ## Padrões
 
 | # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |
 |---|---|---|---|---|
-| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 27 | 18 |
-| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 27 | 12 |
+| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 30 | 21 |
+| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 29 | 13 |
 | 1 | **Volta pro presente no 2º verbo** depois de *and / but / so* | *paid the bill and **leave** home* · *found a blueprint and **building*** · *A player **shoot** me and **get** my loot* (sabia "shot" no teste!) | 17 | 7 |
-| 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 23 | 7 |
-| 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 22 | 6 |
-| 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 10 | 6 |
+| 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 26 | 9 |
+| 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 24 | 8 |
+| 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 11 | 7 |
 | 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** | 16 | 5 |
 | 3 | **Confunde verbos irregulares parecidos** | *thought x took* · *got (recebi) x paid (paguei)* · *get (pegou) x took* | 10 | 4 |
 | 2 | **Regulariza verbo irregular** (-ed) | *thinked, teached, payed, costed* | 9 | 4 |
@@ -37,4 +37,4 @@ Erros que ainda não se encaixam numa linha acima. Quando uma mesma ideia somar 
 
 ## Verbos irregulares que o aluno já errou
 
-Entram com mais frequência nas questões: *think, teach, pay, cost, leave, forget, begin, take, get, drive, go, wake, shoot*.
+Entram com mais frequência nas questões: *think, teach, pay, cost, leave, forget, begin, take, get, drive, go, wake, shoot, find*.
