@@ -3,17 +3,18 @@ name: english-drill
 description: >-
   Treino interativo de inglês para brasileiro (A1-A2), uma questão por vez, com ciclo do erro (tentar consertar, explicar, relâmpago), revisão espaçada e caderno no Obsidian.
   Use em: "quero praticar inglês", "me testa", drill, quiz, exercício, revisar erros ou vocabulário, pronúncia, diary, "english practice/review".
-  Treino longo com pomodoro: "treino", "treino de 1 hora", "estudar inglês 1 hora", "treino livro".
+  Plano do dia com as 4 habilidades (padrão sem argumento): "estudar inglês", "o que eu estudo hoje", "plano do dia", "treino", "treino de 1 hora", "estudar inglês 1 hora", "treino livro", "curto".
   Responder perguntas: "conversa", "conversação", "responder perguntas", "me faz perguntas".
   Leitura com perguntas: "texto", "leitura", "ler um texto", "reading", "interpretação de texto".
   Fala com microfone: "fala", "falar", "treinar a fala", "speaking", "gravar", "pronúncia".
+  Escuta com áudio: "escuta", "listening", "ouvir", "ditado", "dictation", "podcast", "6 minute english", "VOA".
   Cansaço durante o estudo de inglês: "estou cansado", "quero parar".
   Livro da professora (Essential Grammar in Use): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila", "progresso", "corrigir meus exercícios".
   Anki: "deck", "meus decks", "cartas difíceis".
   Ou quando citar um tópico de gramática inglesa (passado, irregulares, do/does/did, artigos, to be, plural, preposições, phrasal verbs, continuous, futuro, perguntas, comparativos, pronomes, present perfect, modais, there is, passiva, discurso indireto, advérbios, if).
   Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[(vazio = sessão do dia) | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | deck [nome] | mix | review | diary | conversa | texto [tópico] | fala [tópico] | treino [livro] [pomodoro de N]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
+argument-hint: "[(vazio = plano do dia) | curto | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | deck [nome] | mix | review | diary | conversa | texto [tópico] | fala [tópico] | escuta [tópico] | ditado [tópico] | treino [livro] [blocos de N min]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
@@ -50,11 +51,14 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro, ní
 Os tópicos 16-26 vieram do livro da professora; o mapa completo Unit → tópico está em `references/livro.md`.
 
 Modos especiais:
-- **(sem argumento)** — **sessão do dia**: curta (7 questões, ~10 min), revisão do caderno por padrão + tópico da semana + 1 pergunta de conversa (seção 1b)
+- **(sem argumento)** ou **treino** — **plano do dia**: 3 blocos de ~20 min (revisão → ouvir ou ler → falar ou escrever); a skill escolhe e cada bloco vale sozinho (seção 2e)
+- **curto** — só a revisão rápida (7 questões, ~10 min), revisão do caderno + tópico da semana + 1 pergunta de conversa (seção 1b)
 - **conversa** — o professor pergunta em inglês sobre a vida do aluno e o aluno responde (seção 2d)
 - **texto** — leitura curta com 3 perguntas (seção 2f)
 - **fala** — o aluno fala no microfone, o PC transcreve e a skill corrige a pronúncia (seção 2g)
-- **treino** / **treino livro** — estudo longo: 3 pomodoros de 20 min com pausas de 5 (seção 2e)
+- **escuta [tópico]** — ouvir um áudio gerado pela skill: palavras-chave, perguntas, ditado e texto (seção 2h)
+- **ditado [tópico]** — só o ditado, rápido: 5 frases (seção 2h)
+- **treino livro** — o plano do dia com a unidade atual do livro no bloco 1 (seção 2e)
 - **semana <tópico>** — troca o tópico da semana (seção 1b)
 - **mix** — mistura tópicos e erros do caderno (seção 1)
 - **review** — só os itens do caderno e as palavras do vocabulário com revisão vencida (seção 5)
@@ -82,6 +86,7 @@ Argumentos recebidos: `$ARGUMENTS`
 | Padrões de Erro | `English/Análise de Inglês/Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
 | Minhas Regras | `English/Análise de Inglês/Minhas Regras.md` | Fichas do aluno: o erro, a regra com as palavras dele e uma frase dele, por padrão. **Só escrito no ciclo completo** (seção 3b). Não precisa ler no início |
 | Gravações | `English/Fala/` | Áudios `.wav` do modo `fala` (seção 2g). Ficam só no PC (estão no `.gitignore`) |
+| Escuta | `English/Escuta/` | Uma pasta por áudio do modo `escuta` (`AAAA-MM-DD_<tema>/`), com `frases.json` e os `.mp3` (seção 2h). Os áudios estão no `.gitignore` |
 | Habilidades | `English/Análise de Inglês/Habilidades.md` | Nível (1 a 5, escala CEFR) das 8 habilidades, com origem (medido/estimado), evidência e histórico. Gera o gráfico `Octógono de Inglês.svg`. **Só lido e atualizado no passo 9 da seção 5b** |
 | Trilha do Livro | `English/Gramática do Livro/Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
 | Apostilas | `English/Gramática do Livro/Apostilas/` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
@@ -97,20 +102,21 @@ Argumentos recebidos: `$ARGUMENTS`
 
 ## 1. Resolver a sessão
 
-- **Conversa e treino**: `conversa` (aceite "answers", "responder perguntas", "conversação", "me faz perguntas") segue a seção 2d. `treino` (aceite "treino de 1 hora", "estudar 1 hora", "treino livro", "pomodoro de 15") segue a seção 2e.
+- **Conversa e plano do dia**: `conversa` (aceite "answers", "responder perguntas", "conversação", "me faz perguntas") segue a seção 2d. `treino` (aceite "plano do dia", "o que eu estudo hoje", "estudar inglês", "treino de 1 hora", "treino livro", "blocos de 15") é o plano do dia, seção 2e. `curto` (aceite "revisão rápida", "pouco tempo", "sessão do dia") segue a seção 1b.
 - **Texto**: `texto [tópico] [nº]` (aceite "leitura", "ler um texto", "reading", "interpretação de texto") segue a seção 2f. Ex.: `texto`, `texto modals`, `texto present-past 5`.
 - **Fala**: `fala [tópico]` (aceite "falar", "treinar a fala", "speaking", "gravar", "treinar pronúncia") segue a seção 2g. Escrever "pronúncia" **no meio** de outra sessão continua só mostrando a pronúncia da frase (seção 3).
+- **Escuta**: `escuta [tópico]` (aceite "listening", "ouvir", "treinar o ouvido", "podcast") e `ditado [tópico]` (aceite "dictation") seguem a seção 2h. Uma **URL**, "6 minute english" ou "VOA" pedem um episódio real, que **ainda não está disponível**: avise em 1 linha e ofereça o `escuta` com áudio gerado.
 - **Tópico** (1º argumento): um dos 26 acima, `mix`, `review`, `diary`, `deck [nome]` (seção 8) ou um modo do livro (`unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir` — esses seguem a seção 7). Aceite também nomes em português ("artigos", "verbos irregulares", "passado", "preposições", "história", "verbo to be", "plural", "phrasal verbs", "gerúndio", "futuro", "passado contínuo", "perguntas", "comparativos", "pronomes", "present perfect", "infinitivo x gerúndio", "modais", "there is", "respostas curtas", "do ou make", "some e any", "advérbios", "ordem das palavras", "if", "condicional", "voz passiva", "discurso indireto", "revisão", "diário", "livro", "unidade 15", "próxima aula", "nivelamento").
 - **`unit N` sem número de questões**: o padrão é 10 (8 da unidade + 2 de espiral, seção 7). Um tópico 16-26 pedido direto (`/english-drill modals`) funciona como qualquer tópico: mini-resumo e questões, sem mexer na trilha.
 - **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`. Se a `Trilha do Livro.md` tiver unidades ✅ concluídas, inclua também 1 questão de uma delas (a concluída há mais tempo), para o livro não ser esquecido.
 - **Itens vencidos**: são as linhas `- [ ]` da lista **ativa** do caderno (seção **Erros para revisar**; a **Fila de espera** não vence) com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
-- **Número de questões** (2º argumento): padrão **10** (`conversa` = 8; `texto` = 3; `treino` é medido por tempo, seção 2e; `fala` segue o fluxo da seção 2g). Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10 (não vale para `treino`, `texto` nem `fala`). Durante a sessão, acompanhe os **sinais de cansaço** (seção 3c).
-- **Sem argumentos** → **sessão do dia** (seção 1b). Não pergunte o tópico: comece. Se o aluno quiser outra coisa, ele diz (a lista de tópicos fica no fim do resumo final só quando ele pedir).
+- **Número de questões** (2º argumento): padrão **10** (`conversa` = 8; `texto` = 3; o plano do dia é medido por tempo, seção 2e; `curto` = 7; `fala` segue o fluxo da seção 2g; `escuta` e `ditado`, o da seção 2h). Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10 (não vale para o plano do dia, `texto`, `fala`, `escuta` nem `ditado`). Durante a sessão, acompanhe os **sinais de cansaço** (seção 3c).
+- **Sem argumentos** → **plano do dia** (seção 2e). Não pergunte o tópico: comece. Se o aluno quiser outra coisa, ele diz (a lista de tópicos fica no fim do resumo final só quando ele pedir).
 - Use os erros abertos do tópico para criar pelo menos 2-3 questões que testem exatamente esses pontos fracos. Diga em uma linha quantos erros abertos existem e quantos estão vencidos: `📒 Ativos: A (V vencidos) · fila: F` (conte de verdade no caderno). Se houver palavras vencidas, acrescente na mesma linha: `· 📘 P palavras para revisar`.
 
-## 1b. Sessão do dia (padrão sem argumento)
+## 1b. Sessão curta (`curto`) e tópico da semana
 
-Objetivo: uma sessão curta que o aluno **termina** todo dia. Constância vale mais que volume.
+Objetivo: para o dia com pouco tempo, uma sessão que o aluno **termina**. Constância vale mais que volume.
 
 - **Tópico da semana**: fica no topo do Caderno, na linha `Tópico da semana: <tópico> (desde AAAA-MM-DD)`. Se a linha não existir ou tiver 7 dias ou mais, escolha um novo e grave a linha (edição pontual): primeiro o assunto da **aula de terça mais recente** (fim da tabela de `references/aulas.md`); se ele já foi tópico da semana nas últimas 3 semanas, o tópico ligado ao padrão com mais itens **ativos**. Avise em uma linha: `📅 Tópico da semana: modals (aula de terça + padrão #11)`. `/english-drill semana <tópico>` troca na hora.
 - **Estrutura** (7 questões, numeradas `Questão N/7`):
@@ -126,7 +132,7 @@ Objetivo: uma sessão curta que o aluno **termina** todo dia. Constância vale m
 
 **Regra de ouro**: a **1ª mensagem de toda sessão termina com uma questão**. Aquecimento, palavras do dia e mini-resumo vão na mesma mensagem da 1ª questão, curtos, nunca em mensagens separadas esperando resposta.
 
-1. **Aquecimento** (todo tópico e o `texto`; menos `review`, `diary`, `conversa`, `fala`, `treino` e sessão do dia): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só, alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
+1. **Aquecimento** (todo tópico e o `texto`; menos `review`, `diary`, `conversa`, `fala`, `escuta`, `ditado`, plano do dia e sessão curta): se houver itens vencidos, comece com **até 2 questões** feitas a partir deles (frase nova, mesmo ponto), escolhendo primeiro os de maior ×N e depois os mais atrasados. Mostre como `Aquecimento 1/2`. Elas não contam no número de questões do tópico, mas contam na nota e movem as caixas (seção 5). Depois, se houver **palavras vencidas** no Vocabulário, faça **até 3 flashes** numa mensagem só, alternando a direção EN → PT e PT → EN, escolhendo primeiro as de maior ×N e depois as mais atrasadas. Os flashes movem as caixas do Vocabulário, mas **não contam na nota**. Sem itens nem palavras vencidas, pule o aquecimento.
    - **Todo flash diz o que o aluno deve responder** (vale para aquecimento, `review`, checagem de palavra e "Palavras do dia"). Nunca use só `palavra = ?`, porque o aluno não sabe se é para dar o significado, o passado ou repetir a palavra. Use sempre um destes formatos:
      ```
      📘 Revisão de palavras: responda com o significado ou a tradução (não conta na nota)
@@ -134,7 +140,7 @@ Objetivo: uma sessão curta que o aluno **termina** todo dia. Constância vale m
      2. Como se diz **reunião** em inglês?
      ```
    - **Resposta fora do pedido** (ex.: deu o passado *met* em vez do significado): não conte como erro e não mexa na caixa. Diga em uma linha o que a pergunta pedia e pergunte de novo, já com o formato claro.
-2. **Palavras do dia** (seção 2c), menos em `diary`, `conversa`, `texto`, `fala`, `treino` e sessão do dia (neles, palavra nova é ensinada na hora; no `texto`, o glossário 📘 faz esse papel). Nos tópicos `irregular`, `story` e `mix`, logo depois vem a **Tabela do dia**: 4 a 5 verbos irregulares que o aluno nunca viu, testados e ensinados antes das questões (regras em `references/topicos/irregular.md`).
+2. **Palavras do dia** (seção 2c), menos em `diary`, `conversa`, `texto`, `fala`, `escuta`, `ditado`, plano do dia e sessão curta (neles, palavra nova é ensinada na hora; no `texto`, o glossário 📘 faz esse papel, e no `escuta`, as palavras-chave). Nos tópicos `irregular`, `story` e `mix`, logo depois vem a **Tabela do dia**: 4 a 5 verbos irregulares que o aluno nunca viu, testados e ensinados antes das questões (regras em `references/topicos/irregular.md`).
 3. **Mini-resumo da regra** do tópico (máximo 5 linhas, em português, com 2 exemplos em inglês).
 4. **Uma questão por vez**, e **espere a resposta** antes da próxima. Nunca mostre a resposta junto com a pergunta.
 5. **Checagem de palavra**: a cada ~4 questões, se alguma palavra foi ensinada **nesta sessão**, faça 1 flash dela antes da próxima questão (`📘 Revendo: o que significa **receipt** em português?`). Serve só de reforço: não move a caixa e não conta na nota. (Não confunda com o ⚡ relâmpago de gramática da seção 3b.)
@@ -211,7 +217,7 @@ O aluno **não** sabe muitas palavras que parecem fáceis, e erra por isso. Nunc
 O aluno já treina montar frases e perguntas, mas não treina **responder**. Leia `topicos/answers.md`.
 
 1. **Uma pergunta real por vez**, em inglês, sobre a vida do aluno: trabalho, família, igreja, programação, jogos, comida, fim de semana. Padrão **8 perguntas** (os acompanhamentos contam entre elas). Mostre `Pergunta 3/8`. A 1ª mensagem é só a linha de status e a pergunta.
-   - **Toda pergunta começa dizendo o que fazer**: `Responda em inglês:` (vale também para o acompanhamento, a questão 7 da sessão do dia e a conversa do `treino`). Sem isso o aluno não sabe se é para responder ou traduzir (ex.: respondeu *"Você pode cozinhar?"* para *Can you cook?*).
+   - **Toda pergunta começa dizendo o que fazer**: `Responda em inglês:` (vale também para o acompanhamento, a questão 7 da sessão curta e a conversa do plano do dia). Sem isso o aluno não sabe se é para responder ou traduzir (ex.: respondeu *"Você pode cozinhar?"* para *Can you cook?*).
 2. **Misture**: yes/no (*Do you…? Did you…? Can you…? Are you…? Have you ever…?*) e wh- (*What / Where / When / Why / Who / How*), em presente, passado e futuro. Mais peso para os padrões **#1, #10 e #11** (passado com 2 verbos, *usually* x *last Sunday*, verbo depois de *to / did / can*).
 3. **A correção olha 3 coisas**:
    - **Resposta curta** com o auxiliar da pergunta (só yes/no): *Do you…?* → *Yes, I do / No, I don't* · *Did you…?* → *Yes, I did* · *Can you…?* → *Yes, I can* · *Are you…?* → *Yes, I am* · *Have you ever…?* → *Yes, I have*.
@@ -222,37 +228,49 @@ O aluno já treina montar frases e perguntas, mas não treina **responder**. Lei
 6. **Erros**: seguem o ciclo (seção 3b) e vão para o Caderno com o tópico `answers`, ou com o tópico do erro de verdade se for de outro (ex.: *can paid* → `modals`).
 7. No Histórico: `conversa`.
 
-## 2e. Modo `treino` (pomodoros)
+## 2e. Plano do dia (padrão sem argumento, ou `treino`)
 
-**3 pomodoros de 20 min de estudo**, com 5 min de pausa entre eles (~70 min no total). Se o aluno pedir outro tamanho ("pomodoro de 15" ou "de 25"), use esse na sessão.
+O aluno só chama a skill e **você decide** o que ele estuda: **3 blocos de ~20 min**, com pausa de 5 entre eles. **Cada bloco vale sozinho**: parar depois do 1º é um dia de estudo, não uma falha. Não pergunte o que ele quer estudar: comece. "blocos de 15" ou "de 25" muda o tamanho.
 
-| 🍅 | O que fazer | Referência |
+| Bloco | O que treina | O que fazer (~20 min) |
 |---|---|---|
-| 1 | Até 3 flashes de palavras vencidas → **revisão do caderno** (~15 min, ~6 questões) → começo do tópico | revisão: itens vencidos da lista ativa, agrupados por padrão como no `review`; sem vencidos, os de maior ×N |
-| 2 | **Tópico da semana** (seção 1b); em `treino livro`, a unidade atual da Trilha | ~8 a 10 questões de tópico nos 🍅1 e 2 |
-| 3 | **Conversa** (seção 2d, ~13 min, ~7 perguntas) → **2 ou 3 frases** do aluno sobre o dia, usando o tópico da semana (corrija como no `diary`) → resumo final | ~7 min para frases e resumo |
+| 1. Revisão | erros e tópico da semana | até 3 flashes de palavras vencidas → ~5 questões do caderno (vencidos, agrupados por padrão como no `review`; sem vencidos, os de maior ×N) → ~5 do tópico da semana (seção 1b), com a regra em 2 linhas |
+| 2. Entender | 👂 `escuta` **ou** 📖 `texto` | `escuta`: o fluxo da seção 2h (sobrando tempo, ditado dos itens `#escuta`) · `texto`: 2 textos curtos, 5 perguntas (seção 2f) |
+| 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: o fluxo da seção 2g · escrita: ~6 perguntas de `conversa` (seção 2d) + 3 frases sobre o dia (como no `diary`) |
 
-- **Total de referência**: ~25 questões, mais os ⚡. Quem manda é o relógio, não a contagem.
-- **Posição**: `🍅 2/3 · Questão 9` (a numeração corre a sessão inteira).
-- **Tópico**: ao começar, diga a regra em 2 linhas e use a dificuldade adaptativa (seção 2). Sem aquecimento e sem bloco de Palavras do dia.
-- **`treino livro`**: a regra em 2 linhas vem da unidade; ao fim, siga os passos 4 a 6 da seção 7b (nota, Trilha e apostila). Com menos de 8 questões da unidade, ela fica 🟡.
+**Como escolher os blocos 2 e 3**: olhe o Histórico e pegue, em cada par, o que foi feito **há mais tempo** (nunca feito = mais antigo; empate: `escuta` e `fala`). Linhas com Total 0 não contam. Contam: `escuta`/`ditado` → ouvir · `texto` → ler · `fala` → falar · `conversa`/`diary` → escrever.
 
-**Relógio**
-- Pegue a **hora real** ao começar cada pomodoro e **a cada resposta do aluno** (`date +%H:%M` no Bash ou `Get-Date -Format HH:mm` no PowerShell). **Nunca estime o tempo de cabeça.** Cuidado com a virada da meia-noite.
-- **Passou de 20 min**: termine a questão atual, **inclusive o ciclo do erro** (nunca corte no meio). Depois, nos 🍅1 e 2, mande:
-  ```
-  ☕ Pausa de 5 minutos! Levante, beba água, olhe pela janela (evite o celular).
-  Coloque um timer de 5 min e escreva "voltei" quando tocar.
-  Energia: 1 (cansado) · 2 (ok) · 3 (bem)?
-  ```
-- **"continuar"** no aviso: adie a pausa por 5 min, **uma vez só** por pomodoro.
-- **"voltei"**: se passaram menos de 4 min desde o aviso, sugira descansar mais um pouco, sem bloquear. Retome com 1 linha sobre onde paramos (`Voltando: estávamos em modals, depois de can.`) e a próxima questão.
-- A pausa é o **ponto de checagem do cansaço** (seção 3c): energia 1, ou 2 ou mais sinais → recomende parar ali, com o resumo.
-- No 🍅3, um `texto` (seção 2f) pode substituir parte das perguntas de conversa.
-- No 🍅3, pode entrar um bloco de **5 min de `fala`** (seção 2g), no lugar de parte da conversa.
-- No 🍅3, se o tempo apertar, faça menos perguntas de conversa para sobrar tempo para as frases e o resumo.
+**Linha do plano**: no topo do Caderno, logo abaixo de `Tópico da semana`, uma linha só (edição pontual), criada ao começar e marcada ao fim de cada bloco:
+```
+Plano do dia: 2026-12-09 · revisão ✅ · escuta ⬜ · fala ⬜
+```
+- **Chamou de novo no mesmo dia** → continue do 1º bloco ⬜. Tudo ✅ → diga que o dia está completo e ofereça um extra, sem forçar.
+- **Linha de outro dia com bloco 2 ou 3 ⬜** → o 1º que faltou **abre** o plano de hoje; depois a revisão e o outro bloco.
+- Bloco interrompido no meio continua ⬜.
 
-**Nota e Histórico**: contam todas as questões dos 3 pomodoros; cada frase final conta como 1 questão (✅ se sem erro). No Histórico: `treino (<tópico>, 3🍅)` ou `treino (<tópico>, parou no 🍅2)`. Em `treino livro`, o `<tópico>` é `unit N`.
+**1ª mensagem**: o plano em 1 linha, o status e já a 1ª questão (ou a janela, se o dia abrir com `escuta` ou `fala`):
+```
+📅 Hoje: revisão (modals) → escuta → fala
+📒 Ativos: 20 (12 vencidos) · fila: 45
+Bloco 1/3 · Questão 1: ...
+```
+- **Fone e microfone**: antes de um bloco de `escuta` ou `fala`, pergunte em 1 linha se dá para usar. Se não der (ou na nuvem), troque `escuta` → `texto` e `fala` → escrita, e marque na linha do plano o que foi feito de verdade.
+- Sem aquecimento separado e sem bloco de Palavras do dia (o `escuta` tem as palavras-chave dele).
+- **`treino livro`**: o bloco 1 vira 2 questões do caderno + 8 da unidade atual da Trilha; ao fim dele, siga os passos 4 a 6 da seção 7b.
+
+**Relógio**: pegue a **hora real** ao começar cada bloco e a cada resposta (`date +%H:%M`). **Nunca estime o tempo de cabeça.** Cuidado com a virada da meia-noite. Os 20 min são o **teto**: passou, termine a questão atual (inclusive o ciclo do erro) e feche o bloco. Acabou antes, feche também.
+
+**Fim de cada bloco**
+1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano), porque o aluno pode fechar a sessão a qualquer momento.
+2. Nos blocos 1 e 2, mostre o resultado em 1 linha e **espere**:
+   ```
+   ✅ Bloco 1/3: 8/10. ☕ Pausa de 5 minutos: levante e beba água.
+   Depois escreva "continuar" ou "parar". Energia: 1 (cansado) · 2 (ok) · 3 (bem)?
+   ```
+3. A pausa é o **ponto de checagem do cansaço** (seção 3c): energia 1, ou 2 ou mais sinais → recomende parar ali.
+4. No fim do bloco 3, ou no "parar", mostre o resumo final (seção 6) do dia inteiro.
+
+**Nota e Histórico**: **uma linha por bloco**, com o nome do que foi feito: `dia (<tópico>)` (em `treino livro`, `unit N (<tópico>)`), `escuta (…)`, `texto (…)`, `fala (…)` ou `conversa`, cada um no formato da própria seção. As 3 frases finais da escrita contam como questões na linha `conversa`.
 
 ## 2f. Modo `texto` (leitura com perguntas)
 
@@ -333,8 +351,88 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
   - [ ] #som · walked · **pronúncia** — ❌ falei "walk" → ✅ walked /wɔkt/ (uókt) — 💡 o -ed soa /t/ depois de k (AAAA-MM-DD) · fila
   ```
   `#som` não é padrão de gramática: não entra no Perfil.
-- **Revisão** de um item `#som` (aquecimento, `review`, sessão do dia, `treino`): vira uma **frase para ler em voz alta** pelo `fala.py`. Pergunte antes de abrir a janela. Se não der (nuvem ou o aluno não quer falar), pule o item sem mover a caixa.
+- **Revisão** de um item `#som` (aquecimento, `review`, sessão curta, plano do dia): vira uma **frase para ler em voz alta** pelo `fala.py`. Pergunte antes de abrir a janela. Se não der (nuvem ou o aluno não quer falar), pule o item sem mover a caixa.
 - **Histórico**: `fala (<tópico>, <n> frases, <ppm> ppm)`, com as palavras por minuto da **fala livre** (sem ela, as da leitura, escrevendo `ppm leitura`).
+
+## 2h. Modo `escuta` (ouvir e ditado)
+
+Este modo treina **ouvir**. Você não escuta o áudio: o `scripts/escuta.py` gera e toca no PC e devolve um **JSON**. Só funciona no PC do aluno (precisa de som e janela). Na nuvem, avise e ofereça outro modo.
+
+### Como chamar o programa
+Bash, com o mesmo Python da fala (sem ele, `python` ou `py`):
+```bash
+PY="$LOCALAPPDATA/english-drill/venv/Scripts/python.exe"
+S="$(git rev-parse --show-toplevel)/.claude/skills/english-drill/scripts/escuta.py"
+```
+| Comando | Para quê | Espera? |
+|---|---|---|
+| `gerar --texto - --voz <voz> --slug <tema>` | cria os áudios (normal e 0.8x), frase por frase | sim |
+| `ouvir --pasta <pasta>` | janela com o áudio **inteiro** | **não**: volta na hora |
+| `tocar --pasta <pasta> --frase N` | janela de **uma** frase | sim (timeout **600000 ms**) |
+| `conferir --pasta <pasta> --frase N --escrito -` | compara o ditado com a frase | sim |
+
+🙈 **Sem spoiler**: o aluno vê os comandos na tela. No `gerar`, o texto vai pelo stdin, **depois** destas linhas de aviso (nunca na 1ª linha), e a `description` do comando não cita o conteúdo. O `--slug` é o tema em uma palavra.
+```bash
+# 🙈 NÃO ABRA este comando: o texto do áudio está nele.
+# Feche os olhos para o que vem abaixo.
+#
+"$PY" "$S" gerar --voz en-GB-SoniaNeural --slug routine --texto - <<'EOF'
+<texto>
+EOF
+```
+- **Vozes**: `en-US-AriaNeural`, `en-US-GuyNeural`, `en-GB-SoniaNeural`, `en-GB-RyanNeural`. Alterne a cada sessão, entre sotaque americano e britânico, e diga qual é (`🇬🇧 voz britânica`).
+- O `conferir` também recebe o ditado pelo stdin (`--escrito - <<'EOF'`).
+- Frases inventadas: sem nomes completos nem dados pessoais do aluno (o texto vai para o serviço de voz da Microsoft).
+- Veio `erro` → explique em 1 linha. Faltou dependência: `pip install -r .claude/skills/english-drill/scripts/requirements.txt`. Faltou o ffmpeg: `winget install ffmpeg`.
+- 🚫 O texto do áudio **só aparece no chat no passo 4** (cada frase, só depois do ditado dela).
+
+**`ouvir`**: depois de rodar, avise `🎧 Abri a janela. Ouça, clique em ✓ Terminei e escreva "pronto" aqui.` e **pare**. No "pronto", leia o arquivo do campo `resultado`. Arquivo ainda não existe → a janela continua aberta: peça para clicar em ✓ Terminei.
+
+**`tocar`**: avise `🎧 Vai abrir a janela da frase. Ouça e clique em ✓ Pronto.` Se voltar `terminou: false` (fechou no X ou o tempo acabou), pergunte se quer abrir de novo.
+
+### Fluxo (~15 min)
+1. **Palavras-chave** (~2 min): escreva primeiro o texto (sem mostrar) e gere o áudio. Teste 3 a 5 palavras dele que o aluno talvez não saiba **antes de ensinar**, como na seção 2c (passos 1 a 4 e 7). Os exemplos não podem ser frases do áudio.
+2. **1ª escuta sem texto** (~4 min): rode o `ouvir`. No "pronto", faça **2 perguntas gerais**, uma por vez, com `Responda em inglês:`.
+   - Não entendeu o áudio → dê uma pista e ofereça ouvir de novo (não é erro de gramática, como a leitura na seção 2f).
+   - Erro de gramática → ciclo do erro (seção 3b).
+3. **Ditado** (~5 min): **4 frases** do áudio (as mais curtas, até 12 palavras), uma por vez. Rode o `tocar` e peça `✍️ Escreva o que você ouviu:`. Depois rode o `conferir` e mostre a diferença palavra por palavra:
+   ```
+   ❌ Quase!
+   Você: He walk to work.
+   Era:  He **walked** to work.
+   👂 Final -ed: "walked" soa uókt (o -ed vira um t rápido).
+   ```
+4. **2ª escuta com o texto** (~4 min): mostre o texto inteiro e rode o `ouvir` de novo. As palavras novas vão para o Vocabulário (seção 5).
+
+**O texto**: A2, **5 a 8 frases**, sobre o tópico (o argumento ou o da semana), cheio dos sons que o brasileiro não ouve (a lista abaixo).
+
+**`ditado [tópico]`** (~5 min): só o passo 3, com **5 frases novas** geradas de uma vez (sem palavras-chave nem perguntas).
+
+### Classificar os erros do ditado
+- **Não ouviu o final**: *-ed* (*walked* → *walk*), *-s* (*he works* → *he work*), plural.
+- **Contração**: *I'd, he's, we'll, didn't*.
+- **Palavras grudadas**: *want to* ("uána"), *going to* ("gâna"), *did you* ("dídja"), *a lot of* ("â-LÓ-râv").
+- **Palavra fraca**: *a, the, to, of, and, can* soam quase sem vogal ("â, dhâ, tâ, âv, ân, kân").
+- **Palavra desconhecida**: é vocabulário, não escuta. Ensine e mande para o Vocabulário (`📘 Palavra nova`).
+- **Ortografia**: ouviu, mas escreveu errado. Corrija em 1 linha. **Não conta como erro de escuta.**
+
+Em cada erro de escuta, explique **por que** soa assim, com a pronúncia aproximada do `pronuncia.md`. Não há ciclo do erro no ditado: a correção é direta.
+
+### Nota, Caderno e Histórico
+- **Nota**: cada pergunta vale 1 questão e cada frase do ditado também.
+  - Certa ouvindo no máximo **2 vezes** (`vezes_tocada`) e **sem 0.8x** (`usou_lento: false`) → ✅.
+  - Certa com mais vezes ou com 0.8x → ✅ `(precisou repetir)`.
+  - Erro de ortografia e palavra desconhecida não tiram o ✅.
+- **Caderno**: erro de escuta usa a tag `#escuta` e o tópico `escuta`, com as mesmas listas e caixas dos outros (seção 5). `#escuta` não entra no Perfil.
+  ```
+  - [ ] #escuta · walked · **escuta** — ❌ ouvi "walk" → ✅ era "walked" (uókt) — 💡 o -ed soa /t/ depois de k (AAAA-MM-DD) · fila
+  ```
+- **Revisão** de um item `#escuta` (aquecimento, `review`, sessão curta, plano do dia): **ditado de uma frase nova** com o mesmo som (`gerar` com 1 frase e `tocar`). Pergunte antes de abrir a janela. Se não der (nuvem ou sem fone), pule sem mover a caixa.
+- **Histórico**: `escuta (<tópico>, <n> frases, média de <x> repetições, <k>/<n> de 1ª)` (no `ditado`, troque o começo para `ditado`). `<n>` = frases do ditado; `<x>` = média de `vezes_tocada`; `<k>` = frases certas ouvindo **1 vez** e sem 0.8x.
+
+### Material
+- No nível atual, indique o **VOA Learning English** (série *Let's Learn English*), porque é falado mais devagar.
+- Quando **3 sessões seguidas** de `escuta`/`ditado` no Histórico tiverem `<k>/<n>` de **80% ou mais**, sugira subir para o **BBC 6 Minute English**.
 
 ## 3. Corrigir cada resposta
 
@@ -384,7 +482,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
 
 1. **Completo (passos 1 a 4)**: o erro é igual a um item do Caderno, ativo ou na fila ("mesmo erro", seção 5), **ou** é de um dos **3 padrões com mais "Abertos"** no Perfil.
 2. **Leve (passos 1 e 2)**: os outros erros de gramática.
-3. **Sem ciclo**: `📘 Palavra nova`, erro fora do tópico (1 linha, como sempre), "pular"/"skip", erro dentro de ⚡ ou da volta-surpresa, erro de **leitura** no `texto` (só pista e nova tentativa, seção 2f), erro de **pronúncia** no `fala` (correção direta, seção 2g), e os modos `nivel` (é diagnóstico) e `corrigir` (o aluno já fez os exercícios e quer a correção). No `texto`, erro de **gramática** segue o ciclo normal.
+3. **Sem ciclo**: `📘 Palavra nova`, erro fora do tópico (1 linha, como sempre), "pular"/"skip", erro dentro de ⚡ ou da volta-surpresa, erro de **leitura** no `texto` (só pista e nova tentativa, seção 2f), erro de **pronúncia** no `fala` (correção direta, seção 2g), erro do **ditado** (correção direta, seção 2h), e os modos `nivel` (é diagnóstico) e `corrigir` (o aluno já fez os exercícios e quer a correção). No `texto`, erro de **gramática** segue o ciclo normal.
 4. **2 ou mais erros na mesma resposta**: o passo 1 conta todos; os passos 2 a 4 são só do **erro principal** (o do ciclo completo, com maior ×N). Os outros só são corrigidos.
 5. **No máximo 1 ciclo completo a cada 3 questões**. Nos outros, use o leve.
 
@@ -399,7 +497,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
    - **Consertou** → "sabia, mas escapou": elogie, ensine o hábito **revisar antes de enviar** ligado ao padrão (#p1 "conte os verbos" · #p11 "o que vem depois de to/can/did?") e **pare aqui**, sem passos 2 a 4.
    - **Não consertou** → "faltou a regra": mostre a correção no formato da seção 3 e siga. Se consertou o erro principal e errou outro, vale "consertou" e o outro só é corrigido.
 2. **Explicar**: `🧠 Com as suas palavras, em 1 linha: qual é a regra?` Corrija ou complete a explicação do aluno.
-3. **Relâmpago** (só no completo): 3 micro-questões sobre **só esse ponto**, uma por vez, mostrando `⚡ 1/3`: (a) certo ou errado? (b) completar (c) uma frase sua, sobre a sua vida. Na **sessão do dia**, só 2: (a) e (c).
+3. **Relâmpago** (só no completo): 3 micro-questões sobre **só esse ponto**, uma por vez, mostrando `⚡ 1/3`: (a) certo ou errado? (b) completar (c) uma frase sua, sobre a sua vida. Na **sessão curta**, só 2: (a) e (c).
 4. **Volta-surpresa** (só no completo): 2 ou 3 questões depois, **sem avisar**, uma questão nova com o mesmo ponto misturado a outro assunto. É extra: não leva número. Se a sessão for acabar antes, faça antes do resumo.
 
 ### Nota e gravação
@@ -414,7 +512,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
   ```
   A regra é com as **palavras do aluno**, corrigidas se preciso; a frase é a do ⚡ (c), corrigida. Erro `#novo` vai em `## Sem padrão (#novo)`. Se o arquivo não existir, crie com `# Minhas Regras — Inglês` e uma linha: `Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras e uma frase minha. Padrões em [[Padrões de Erro]].`
 
-## 3c. Sinais de cansaço (todos os modos, principalmente o `treino`)
+## 3c. Sinais de cansaço (todos os modos, principalmente o plano do dia)
 
 **Sinais** (acompanhe durante a sessão):
 1. 3 erros seguidos.
@@ -433,7 +531,8 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
   ```
   Se o aluno estiver no PC, pode **oferecer** o `fala` como troca leve, sem forçar.
   **O aluno decide.** Se escolher continuar, não insista; avise de novo só se aparecerem **mais 2 sinais**.
-- No `treino`, pergunte a **energia** (1 · 2 · 3) em cada pausa.
+- No plano do dia, pergunte a **energia** (1 · 2 · 3) em cada pausa.
+- No `escuta`, ouvir é a parte leve: com cansaço, **ofereça** pular para a 2ª escuta com o texto, sem forçar.
 - **Parar por cansaço é uma boa decisão**: diga isso no resumo, sem tom de fracasso, mostrando até onde foi e o que rendeu.
 - **Olhe o Histórico**: se nos últimos 7 dias o aluno parou 3 vezes ou mais perto do mesmo ponto (ex.: questão 4), cite no resumo e sugira o tamanho certo de sessão.
 
@@ -451,10 +550,11 @@ Pasta: `.claude/skills/english-drill/references/`
 - **`unit N` / `próxima` / `apostila N`** → `livro.md` (linha da unidade) e o `topicos/<tópico>.md` dela. Se a apostila da unidade já existir, leia também a seção "Meus erros" dela.
 - **`nivel`** → `livro.md` e os arquivos dos tópicos da seção do livro que vai ser testada.
 - **`corrigir`** → os arquivos dos tópicos que aparecem nos exercícios colados.
-- **`conversa`** → `topicos/answers.md` (leia também antes da questão 7 da sessão do dia).
-- **`texto`** → `topicos/<tópico>.md`, `topicos/story.md`, `topicos/answers.md` (para a P3), `aulas.md` (temas) e `pronuncia.md` (para a leitura em voz alta). Vale também para o mini-texto da sessão do dia e o `texto` do `treino`.
+- **`conversa`** → `topicos/answers.md` (leia também antes da questão 7 da sessão curta).
+- **`texto`** → `topicos/<tópico>.md`, `topicos/story.md`, `topicos/answers.md` (para a P3), `aulas.md` (temas) e `pronuncia.md` (para a leitura em voz alta). Vale também para o mini-texto da sessão curta e o `texto` do plano do dia.
 - **`fala`** → `pronuncia.md` e o `topicos/<tópico>.md`.
-- **`treino`** → no 🍅1, os arquivos dos tópicos dos itens vencidos e do tópico da semana (em `treino livro`, `livro.md` e o arquivo da unidade); no 🍅3, `topicos/answers.md` e `falsos-cognatos.md`.
+- **`escuta`** e **`ditado`** → `pronuncia.md` e o `topicos/<tópico>.md`.
+- **Plano do dia** → no bloco 1, os arquivos dos tópicos dos itens vencidos e do tópico da semana (em `treino livro`, `livro.md` e o arquivo da unidade); nos blocos 2 e 3, os do modo escolhido (na escrita, `topicos/answers.md` e `falsos-cognatos.md`).
 - **`mix`** → sorteie 2 a 4 tópicos (com mais peso para os de prioridade muito alta e os ligados aos padrões com mais erros abertos) e leia só os arquivos desses tópicos.
 - **`review`** e **aquecimento** → leia os arquivos dos tópicos que aparecem nos itens vencidos escolhidos (o `**tópico**` de cada linha do caderno). Se o tópico da linha não tiver arquivo (ex.: `vocabulário`, `gramática`, `naturalidade`), use o arquivo mais próximo do padrão (ex.: `#p6` → `pronouns.md`) ou nenhum.
 - **`diary`** → nenhum no início; depois de ver os erros, leia os arquivos dos tópicos dos 1-2 erros principais para explicar melhor.
@@ -497,7 +597,7 @@ Tópico da semana: <tópico> (desde AAAA-MM-DD)
 
 ## Erros para revisar
 
-Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `review` e na sessão do dia.
+Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `review` e na sessão curta.
 
 ## Fila de espera
 
@@ -562,7 +662,7 @@ Formato de cada palavra (sempre na **forma base**, com a pronúncia de `referenc
 
 ### Em cada sessão
 
-1. Adicione uma linha na tabela **Histórico de sessões**: data real, tópico (acrescente "parou na N" se o aluno parou antes; no `treino`, o formato da seção 2e), acertos e total **sem contar erros fora do tópico, ⚡ nem volta-surpresa**.
+1. Adicione uma linha na tabela **Histórico de sessões**: data real, tópico (acrescente "parou na N" se o aluno parou antes; no plano do dia, uma linha por bloco, seção 2e), acertos e total **sem contar erros fora do tópico, ⚡ nem volta-surpresa**.
 2. Para cada erro (inclusive os fora do tópico), procure no caderno uma linha com o **mesmo erro**:
    - existe → aplique a regra de **erro** das caixas abaixo (volta para caixa 1 e soma ×N), sem criar outra linha;
    - não existe → siga a regra de **erro novo** da lista ativa e fila de espera (acima).
@@ -622,7 +722,7 @@ No fim, mostre:
 📊 Resultado: X/T (T = todas as questões da sessão, com o aquecimento; sem erros fora do tópico, 📘 Palavra nova, ⚡ e volta-surpresa)
 🔧 Consertou sozinho: C de E erros
 ⚡ Relâmpagos: R acertos de S · volta-surpresa: ✅/❌ <ponto>   ← só se houve
-⏱️ Estudo: M min · 🍅 N/3   ← só no treino
+⏱️ Estudo: M min · blocos N/3   ← só no plano do dia
 🛑 Parada: <sinais ou energia 1>. Boa decisão: você foi até <ponto> e rendeu <o quê>.   ← só se parou antes
 💪 Pontos fortes: ...
 🎯 Para treinar: ... (os 2-3 erros mais importantes)

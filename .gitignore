@@ -3,3 +3,8 @@ English/Decks/
 
 # Gravações do modo fala (/english-drill fala)
 English/Fala/*.wav
+
+# Áudios do modo escuta (/english-drill escuta): episódios baixados são só para estudo pessoal
+English/Escuta/**/*.mp3
+English/Escuta/**/*.wav
+English/Escuta/**/*.m4a

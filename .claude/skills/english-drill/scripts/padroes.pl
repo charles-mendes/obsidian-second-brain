@@ -78,5 +78,5 @@ close $o;
 # ---- 3. Avisos ----
 my $total = 0; $total += $_ for values %abertos;
 print "Padrões de Erro.md atualizado: ", scalar(@ps), " padrões, $total itens abertos (contando cada tag).\n";
-# #som (pronúncia, modo fala) não é padrão de gramática: não tem seção
-for my $t (sort keys %itens) { print "SEM SEÇÃO: $t\n" unless $tem_bloco{$t} || $t eq 'som'; }
+# #som (modo fala) e #escuta (modo escuta) não são padrões de gramática: não têm seção
+for my $t (sort keys %itens) { print "SEM SEÇÃO: $t\n" unless $tem_bloco{$t} || $t eq 'som' || $t eq 'escuta'; }

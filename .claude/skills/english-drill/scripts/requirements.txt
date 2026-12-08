@@ -1,3 +1,6 @@
+edge-tts
 sounddevice
 numpy
+soundfile
 faster-whisper
+yt-dlp
