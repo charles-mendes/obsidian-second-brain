@@ -19,19 +19,19 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 <!-- resumo -->
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
-| [[#Padrão 8 — Calcos do português]] | 20 | 0 | 30 |
+| [[#Padrão 8 — Calcos do português]] | 22 | 0 | 32 |
 | [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 31 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 27 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 28 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 8 | 0 | 24 |
 | [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 12 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 17 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 18 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
 | [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 5 |
-| [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
+| [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
 <!-- /resumo -->
 
@@ -258,6 +258,8 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ cook very good → ✅ cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) · *adverbs* · desde 2026-12-07 · na fila
 - 🔄 ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went · *present-past* · desde 2026-12-06 · na fila
 - 🔄 ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning · *prepositions* · desde 2026-12-06 · na fila
+- 🔄 ❌ I studied bible → ✅ I study the Bible — 💡 a Bíblia = the Bible, sempre com the e letra maiúscula · *articles* · desde 2026-12-07 · na fila
+- 🔄 ❌ I watch on channel of my church → ✅ I watch my church's channel — 💡 watch vem direto, sem on; "o canal da minha igreja" = my church's channel · *naturalidade* · desde 2026-12-07 · na fila
 <!-- /erros:p8 -->
 
 ---
@@ -281,7 +283,7 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 ### Meus erros
 <!-- erros:p9 -->
 - 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) · *present-past* · desde 2026-11-27 ×8 · caixa 2 · também padrão 10
-- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×6 · caixa 1 · também padrão 10
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×7 · caixa 1 · também padrão 10
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 11
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 3
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 11
@@ -315,7 +317,7 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 ### Meus erros
 <!-- erros:p10 -->
 - 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) · *present-past* · desde 2026-11-27 ×8 · caixa 2 · também padrão 9
-- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×6 · caixa 1 · também padrão 9
+- 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×7 · caixa 1 · também padrão 9
 - 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · na fila
 - 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · na fila
 - 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · na fila

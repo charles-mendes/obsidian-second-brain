@@ -35,6 +35,7 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-06 | dia (modals) (4ª) | 4 | 7 |
 | 2026-12-07 | deck (todos) | 6 | 12 |
 | 2026-12-07 | dia (modals) (parou na 3 + conversa) | 1 | 4 |
+| 2026-12-07 | conversa (parou na 2) | 1 | 2 |
 
 ## Erros para revisar
 
@@ -47,7 +48,7 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×7 · caixa 1 · revisar 2026-12-08
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×5 · caixa 2 · revisar 2026-12-10
 - [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank / I went the bank → ✅ I went to the office / I went to the bank — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×8 · caixa 2 · revisar 2026-12-10
-- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×6 · caixa 1 · revisar 2026-12-08
+- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×7 · caixa 1 · revisar 2026-12-08
 - [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 2 · revisar 2026-12-10
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 2 · revisar 2026-12-09
@@ -126,6 +127,8 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · was · **present-past** — ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went (2026-12-06) · fila
 - [ ] #p8 · last · **prepositions** — ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning (2026-12-06) · fila
 - [ ] #p5 · now · **vocabulário** — ❌ leave new → ✅ leave now — 💡 now (náu) = agora; new (niú) = novo: palavras parecidas (2026-12-07) · fila
+- [ ] #p8 · bible · **articles** — ❌ I studied bible → ✅ I study the Bible — 💡 a Bíblia = the Bible, sempre com the e letra maiúscula (2026-12-07) · fila
+- [ ] #p8 · channel · **naturalidade** — ❌ I watch on channel of my church → ✅ I watch my church's channel — 💡 watch vem direto, sem on; "o canal da minha igreja" = my church's channel (2026-12-07) · fila
 
 ## Pronúncia
 
