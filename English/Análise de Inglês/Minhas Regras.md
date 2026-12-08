@@ -7,3 +7,9 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
 - 2026-12-07 · ❌ I'm developer → ✅ I'm a developer
   - 🧠 Minha regra: em português "eu sou desenvolvedor" não leva "um", mas em inglês leva o artigo a/an (um, uma): um carro, uma pessoa, um guarda-chuva. Com profissão é obrigatório.
   - ✍️ Minha frase: My mother is a hairdresser.
+
+## Padrão 11 — Verbo depois de to, do, did, will fora da forma base
+
+- 2026-12-07 · ❌ I liked know canada → ✅ I'd like to visit Canada
+  - 🧠 Minha regra: "eu gostaria de" = would like + to + verbo puro (to visit, to go, to buy). Liked é "gostei".
+  - ✍️ Minha frase: I'd like to visit my mother.

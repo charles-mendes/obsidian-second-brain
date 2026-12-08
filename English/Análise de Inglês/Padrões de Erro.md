@@ -19,8 +19,8 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 <!-- resumo -->
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
-| [[#Padrão 8 — Calcos do português]] | 22 | 0 | 32 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 31 |
+| [[#Padrão 8 — Calcos do português]] | 24 | 0 | 34 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 32 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 28 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 8 | 0 | 24 |
 | [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 12 |
@@ -28,10 +28,10 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 5 | 0 | 18 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
+| [[#Padrão 12 — Não sabe o passado do irregular]] | 3 | 0 | 6 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
-| [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 5 |
-| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
+| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
 <!-- /resumo -->
 
@@ -163,7 +163,7 @@ Treinar: `/english-drill review` (e o [[Vocabulário]])
 
 ### Meus erros
 <!-- erros:p5 -->
-- 🔄 ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×4 · caixa 1
+- 🔄 ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×4 · caixa 2
 - 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · na fila
 - 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · na fila
 - 🔄 ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
@@ -260,6 +260,8 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning · *prepositions* · desde 2026-12-06 · na fila
 - 🔄 ❌ I studied bible → ✅ I study the Bible — 💡 a Bíblia = the Bible, sempre com the e letra maiúscula · *articles* · desde 2026-12-07 · na fila
 - 🔄 ❌ I watch on channel of my church → ✅ I watch my church's channel — 💡 watch vem direto, sem on; "o canal da minha igreja" = my church's channel · *naturalidade* · desde 2026-12-07 · na fila
+- 🔄 ❌ know the Canada → ✅ visit Canada — 💡 conhecer um lugar = visit; know é para pessoas que já conhece e coisas que sabe · *naturalidade* · desde 2026-12-07 · na fila
+- 🔄 ❌ the Canada → ✅ Canada — 💡 nome de país vem sem the (Canada, Brazil) · *articles* · desde 2026-12-07 · na fila
 <!-- /erros:p8 -->
 
 ---
@@ -345,7 +347,7 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 - 🔄 ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) · *gramática* · desde 2026-11-29 ×7 · caixa 1
 - 🔄 ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×6 · caixa 1
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 9
-- 🔄 ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×3 · caixa 1
+- 🔄 ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×4 · caixa 1
 - 🔄 ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base · *modals* · desde 2026-12-01 ×2 · caixa 1
 - 🔄 ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base · *future* · desde 2026-12-02 ×2 · na fila
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 9
@@ -377,6 +379,7 @@ Treinar: `/english-drill irregular`
 <!-- erros:p12 -->
 - 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×3 · caixa 3 · também padrão 3
 - 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · na fila
+- 🔄 ❌ Yesterday he wear a blue shirt → ✅ Yesterday he wore a blue shirt — 💡 wear → wore (família tear/tore) · *irregular* · desde 2026-12-07 · na fila
 <!-- /erros:p12 -->
 
 ---

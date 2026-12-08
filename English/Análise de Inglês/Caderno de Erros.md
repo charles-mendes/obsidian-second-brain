@@ -36,6 +36,7 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-07 | deck (todos) | 6 | 12 |
 | 2026-12-07 | dia (modals) (parou na 3 + conversa) | 1 | 4 |
 | 2026-12-07 | conversa (parou na 2) | 1 | 2 |
+| 2026-12-07 | deck (todos) (parou na 1) | 1 | 3 |
 
 ## Erros para revisar
 
@@ -53,11 +54,11 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 2 · revisar 2026-12-09
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 3 · revisar 2026-12-13
-- [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×4 · caixa 1 · revisar 2026-12-07
+- [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×4 · caixa 2 · revisar 2026-12-10
 - [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×4 · caixa 2 · revisar 2026-12-10
 - [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×6 · caixa 1 · revisar 2026-12-08
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher / I'm developer → ✅ I'm a software developer / My sister is a teacher / I'm a developer — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×4 · caixa 1 · revisar 2026-12-08
-- [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×3 · caixa 1 · revisar 2026-12-07
+- [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×4 · caixa 1 · revisar 2026-12-08
 - [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church → ✅ I went to church / went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · caixa 1 · revisar 2026-12-08
 - [ ] #p8 · have to · **modals** — ❌ I have that work tomorrow / I have that paid the lunch → ✅ I have to work tomorrow / I have to pay for lunch — 💡 "tenho que" = have to (não "have that"); he/she → has to; depois de to, verbo base; negativa don't have to = não precisa (2026-12-06) ×2 · caixa 1 · revisar 2026-12-08
@@ -129,6 +130,9 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p5 · now · **vocabulário** — ❌ leave new → ✅ leave now — 💡 now (náu) = agora; new (niú) = novo: palavras parecidas (2026-12-07) · fila
 - [ ] #p8 · bible · **articles** — ❌ I studied bible → ✅ I study the Bible — 💡 a Bíblia = the Bible, sempre com the e letra maiúscula (2026-12-07) · fila
 - [ ] #p8 · channel · **naturalidade** — ❌ I watch on channel of my church → ✅ I watch my church's channel — 💡 watch vem direto, sem on; "o canal da minha igreja" = my church's channel (2026-12-07) · fila
+- [ ] #p8 · visit · **naturalidade** — ❌ know the Canada → ✅ visit Canada — 💡 conhecer um lugar = visit; know é para pessoas que já conhece e coisas que sabe (2026-12-07) · fila
+- [ ] #p8 · canada · **articles** — ❌ the Canada → ✅ Canada — 💡 nome de país vem sem the (Canada, Brazil) (2026-12-07) · fila
+- [ ] #p12 · wear · **irregular** — ❌ Yesterday he wear a blue shirt → ✅ Yesterday he wore a blue shirt — 💡 wear → wore (família tear/tore) (2026-12-07) · fila
 
 ## Pronúncia
 

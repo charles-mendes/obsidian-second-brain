@@ -10,8 +10,8 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
 | # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |
 |---|---|---|---|---|
-| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 34 | 23 |
-| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 31 | 12 |
+| 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 36 | 25 |
+| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 32 | 12 |
 | 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** | 28 | 9 |
 | 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 24 | 8 |
 | 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 12 | 8 |
@@ -20,8 +20,8 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 | 3 | **Confunde verbos irregulares parecidos** | *thought x took* · *got (recebi) x paid (paguei)* · *get (pegou) x took* | 10 | 4 |
 | 2 | **Regulariza verbo irregular** (-ed) | *thinked, teached, payed, costed* | 9 | 4 |
 | 13 | **Monta errado o -ing**: *am/is/are* sem -ing, -ing sem *am/is/are*, ou *do* com -ing | *I'**m live** in Pinhais* · *What **do** you cooking?* · *On Tuesdays I **going**…* | 3 | 3 |
+| 12 | **Não sabe o passado do irregular** (chuta outra família ou deixa no presente) | *take → **taught*** · *wake → **wook*** · *This morning I **take** a shower* | 6 | 3 |
 | 6 | **she/he para coisas** | *the meeting… **she** began* · *the class… **she** began* | 3 | 2 |
-| 12 | **Não sabe o passado do irregular** (chuta outra família ou deixa no presente) | *take → **taught*** · *wake → **wook*** · *This morning I **take** a shower* | 5 | 2 |
 | 7 | **Artigo/plural com tempo** | *on **the** Saturday* (2× — não vê o "the" ao corrigir) · *every single day**s*** | 3 | 2 |
 
 ## Candidatos a padrão (#novo)
@@ -37,4 +37,4 @@ Erros que ainda não se encaixam numa linha acima. Quando uma mesma ideia somar 
 
 ## Verbos irregulares que o aluno já errou
 
-Entram com mais frequência nas questões: *think, teach, pay, cost, leave, forget, begin, take, get, drive, go, wake, shoot, find*.
+Entram com mais frequência nas questões: *think, teach, pay, cost, leave, forget, begin, take, get, drive, go, wake, shoot, find, wear*.
