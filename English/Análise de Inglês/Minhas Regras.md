@@ -13,3 +13,7 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
 - 2026-12-07 · ❌ I liked know canada → ✅ I'd like to visit Canada
   - 🧠 Minha regra: "eu gostaria de" = would like + to + verbo puro (to visit, to go, to buy). Liked é "gostei".
   - ✍️ Minha frase: I'd like to visit my mother.
+
+- 2026-12-08 · ❌ I forgot to paid → ✅ I forgot to pay
+  - 🧠 Minha regra: depois do to, se vier outro verbo, ele vai estar na forma base.
+  - ✍️ Minha frase: I forgot to visit my mom on Sunday.

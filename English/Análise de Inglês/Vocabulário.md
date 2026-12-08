@@ -11,13 +11,13 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] get (guét) = receber, conseguir · ex.: I get a lot of emails. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
 - [ ] leave (líiv) = sair de (um lugar) · ex.: I leave home at 8. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
 - [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×3 · caixa 1 · revisar 2026-12-07
-- [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×4 · caixa 1 · revisar 2026-12-07
+- [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · caixa 1 · revisar 2026-12-09
 - [ ] miss (mís) = perder (ônibus, voo, prazo), sentir falta · ex.: I always miss the bus. · aprendida 2026-11-27 ×2 · caixa 2 · revisar 2026-12-09
 - [ ] loot (lúut) = itens para pegar na partida; pegar itens · ex.: There is good loot here. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-14
 - [ ] stash (stéx) = baú/armazém onde se guardam itens · ex.: My stash is full. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
 - [ ] shield (xíild) = escudo (≠ sword, sórd = espada; ≠ should, xúd = deveria) · ex.: I need a new shield. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-13
-- [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×4 · caixa 1 · revisar 2026-12-07
-- [ ] craft (kréft) = fabricar, criar (um item) (≠ build = construir) · ex.: I craft ammo in the workshop. · aprendida 2026-11-29 ×3 · caixa 2 · revisar 2026-12-06
+- [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×4 · caixa 2 · revisar 2026-12-11
+- [ ] craft (kréft) = fabricar, criar (um item) (≠ build = construir) · ex.: I craft ammo in the workshop. · aprendida 2026-11-29 ×3 · caixa 3 · revisar 2026-12-15
 - [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
 - [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 1 · revisar 2026-12-02
 - [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 2 · revisar 2026-12-10
@@ -37,6 +37,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] now (náu) = agora (≠ new, niú = novo) · ex.: I can't leave now. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] hairdresser (HÉR-dré-sâr) = cabeleireiro, cabeleireira (≠ hair style = penteado) · ex.: My mother is a hairdresser. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] bake (bêik) = assar (no forno) · ex.: I can't bake cookies. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] forget (fâr-GUÉT) = esquecer (passado: forgot; ≠ lose, lúuz = perder, passado lost) · ex.: I forgot my keys. · aprendida 2026-12-08 · caixa 1 · revisar 2026-12-09
 
 ## Conhecidas
 
