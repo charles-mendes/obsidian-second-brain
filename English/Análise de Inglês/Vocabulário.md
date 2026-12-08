@@ -34,6 +34,9 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] pride (PRÁID) = orgulho · ex.: He has a lot of pride. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] doctor (DÓK-târ) = médico, médica (≠ medic = paramédico) · ex.: My daughter wants to be a doctor. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] wife (UÁIF) = esposa (≠ wifi, UÁI-fai = internet sem fio) · ex.: My wife can cook very well. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] now (náu) = agora (≠ new, niú = novo) · ex.: I can't leave now. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] hairdresser (HÉR-dré-sâr) = cabeleireiro, cabeleireira (≠ hair style = penteado) · ex.: My mother is a hairdresser. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
+- [ ] bake (bêik) = assar (no forno) · ex.: I can't bake cookies. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 
 ## Conhecidas
 
