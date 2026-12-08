@@ -78,4 +78,5 @@ close $o;
 # ---- 3. Avisos ----
 my $total = 0; $total += $_ for values %abertos;
 print "Padrões de Erro.md atualizado: ", scalar(@ps), " padrões, $total itens abertos (contando cada tag).\n";
-for my $t (sort keys %itens) { print "SEM SEÇÃO: $t\n" unless $tem_bloco{$t}; }
+# #som (pronúncia, modo fala) não é padrão de gramática: não tem seção
+for my $t (sort keys %itens) { print "SEM SEÇÃO: $t\n" unless $tem_bloco{$t} || $t eq 'som'; }
