@@ -20,7 +20,7 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 20 | 0 | 29 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 29 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 29 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 26 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 8 | 0 | 24 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
@@ -30,8 +30,8 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
 | [[#Padrão 12 — Não sabe o passado do irregular]] | 2 | 0 | 5 |
-| [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
+| [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
 <!-- /resumo -->
 
@@ -283,7 +283,7 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 - 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×5 · caixa 1 · também padrão 10
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 11
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 3
-- 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · caixa 1 · também padrão 11
+- 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 11
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 11
 - 🔄 ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) · *present-past* · desde 2026-12-03 · na fila
 - 🔄 ❌ She need to take → ✅ She needs to take — 💡 she → needs; o -s vai no 1º verbo, depois de to fica a base (visto em aula) · *present-past* · desde 2026-12-03 · na fila
@@ -344,14 +344,13 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 9
 - 🔄 ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×3 · caixa 1
 - 🔄 ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base · *future* · desde 2026-12-02 ×2 · caixa 1
-- 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · caixa 1 · também padrão 9
+- 🔄 ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base · *modals* · desde 2026-12-01 ×2 · caixa 1
+- 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 9
 - 🔄 ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go · *irregular* · desde 2026-11-27 · na fila
-- 🔄 ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") · *have-to-must* · desde 2026-12-01 · na fila
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 9
 - 🔄 ❌ You must studied more → ✅ You should study more — 💡 "deveria" (conselho) = should; must = obrigação forte; depois de modal, verbo base, nunca -ed · *modals* · desde 2026-12-06 · na fila
 - 🔄 ❌ Where did you found this phone → ✅ Where did you find this phone — 💡 depois de did, verbo na base; found só aparece sem did (find → found, irregular só no passado) · *irregular* · desde 2026-12-07 · na fila
 - 🔄 ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to · *modals* · desde 2026-12-06 · na fila
-- 🔄 ❌ because I had to worked late → ✅ because I had to work late — 💡 had to = tive que; o passado fica no had, o verbo depois do to fica puro · *modals* · desde 2026-12-06 · na fila
 <!-- /erros:p11 -->
 
 ---
@@ -374,7 +373,7 @@ Treinar: `/english-drill irregular`
 ### Meus erros
 <!-- erros:p12 -->
 - 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×3 · caixa 3 · também padrão 3
-- 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · caixa 2
+- 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · na fila
 <!-- /erros:p12 -->
 
 ---

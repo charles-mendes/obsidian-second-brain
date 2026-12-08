@@ -53,22 +53,23 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×4 · caixa 1 · revisar 2026-12-07
 - [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×4 · caixa 2 · revisar 2026-12-10
-- [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · caixa 2 · revisar 2026-12-09
 - [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×5 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher → ✅ I'm a software developer / My sister is a teacher — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought → ✅ I would like to go to Canada / would like to go / would like to buy — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p11 · will · **future** — ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base (2026-12-02) ×2 · caixa 1 · revisar 2026-12-07
-- [ ] #p9 #p11 · want · **verb-patterns** — ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) (2026-12-03) ×2 · caixa 1 · revisar 2026-12-08
+- [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church → ✅ I went to church / went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×3 · caixa 1 · revisar 2026-12-07
+- [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · caixa 1 · revisar 2026-12-08
 
 ## Fila de espera
 
 Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
 
+- [ ] #p9 #p11 · want · **verb-patterns** — ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) (2026-12-03) ×2 · fila
+- [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · fila
 - [ ] #p7 · saturday · **articles** — ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir (2026-11-23) ×2 · fila
 - [ ] #p1 · forget · **irregular** — ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) (2026-11-24) ×2 · fila
 - [ ] #p6 · it · **gramática** — ❌ the meeting... she began → ✅ it began — 💡 she/he só para pessoas; coisas = it; 2026-11-30: the class… she began (2026-11-24) ×2 · fila
 - [ ] #p5 · bill · **vocabulário** — ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir (2026-11-23) ×2 · fila
-- [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church → ✅ I went to church / went to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×3 · caixa 1 · revisar 2026-12-07
 - [ ] #p8 · morning · **naturalidade** — ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight (2026-11-30) ×2 · fila
 - [ ] #p13 · going · **continuous** — ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go (2026-06-23) · fila
 - [ ] #p4 · on · **prepositions** — ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora (2026-06-23) · fila
@@ -90,7 +91,6 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · quick · **naturalidade** — ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" (2026-12-01) · fila
 - [ ] #p8 · night · **naturalidade** — ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite (2026-12-01) · fila
 - [ ] #p10 · arrive · **present-past** — ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived (2026-12-01) · fila
-- [ ] #p11 · work · **have-to-must** — ❌ My wife has to works → ✅ My wife has to work — 💡 o -s vai no has; depois de to o verbo fica na base ("ela tem que trabalhar") (2026-12-01) · fila
 - [ ] #p8 · have · **be-have** — ❌ I have 35 years old and my wife have 33 → ✅ I'm 35 and my wife is 33 — 💡 idade usa be (am/is), não have: "tenho 35 anos" = I'm 35 (2026-12-02) · fila
 - [ ] #p13 · do · **continuous** — ❌ What do you cooking now? → ✅ What is Maria cooking? — 💡 pergunta com -ing usa o be (is/are), não do (2026-12-02) · fila
 - [ ] #p10 · every · **continuous** — ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing (2026-12-02) · fila
@@ -121,14 +121,13 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · well · **adverbs** — ❌ cook very good → ✅ cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) (2026-12-07) · fila
 - [ ] #p5 · wife · **vocabulário** — ❌ My wifi → ✅ My wife — 💡 wife (uáif) = esposa; wifi (UÁI-fai) = internet sem fio (2026-12-07) · fila
 - [ ] #p9 · see · **present-past** — ❌ She always smiles when she see her father → ✅ ...when she sees her father — 💡 she → sees; o -s vale para os DOIS verbos da frase (2026-12-07) · fila
+- [ ] #p11 · should · **modals** — ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to (2026-12-06) · fila
+- [ ] #p8 · was · **present-past** — ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went (2026-12-06) · fila
+- [ ] #p8 · last · **prepositions** — ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning (2026-12-06) · fila
 
 ## Pronúncia
 
 - **thought** /θɔːt/ (língua entre os dentes) x **taught** /tɔːt/ (t normal) — vídeo: https://www.youtube.com/shorts/dlpK-eEpZls
-- [ ] #p11 · should · **modals** — ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to (2026-12-06) · fila
-- [ ] #p11 · work · **modals** — ❌ because I had to worked late → ✅ because I had to work late — 💡 had to = tive que; o passado fica no had, o verbo depois do to fica puro (2026-12-06) · fila
-- [ ] #p8 · was · **present-past** — ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went (2026-12-06) · fila
-- [ ] #p8 · last · **prepositions** — ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning (2026-12-06) · fila
 
 ## Dominados
 
