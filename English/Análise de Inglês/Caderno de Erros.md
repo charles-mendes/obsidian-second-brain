@@ -37,6 +37,7 @@ Tópico da semana: modals (desde 2026-12-06)
 | 2026-12-07 | dia (modals) (parou na 3 + conversa) | 1 | 4 |
 | 2026-12-07 | conversa (parou na 2) | 1 | 2 |
 | 2026-12-07 | deck (todos) (parou na 1) | 1 | 3 |
+| 2026-12-08 | escuta (modals, parou na 1, antes do ditado) | 0 | 0 |
 
 ## Erros para revisar
 
