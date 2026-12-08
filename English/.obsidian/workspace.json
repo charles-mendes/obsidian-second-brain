@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Análise de Inglês/Habilidades.md",
+                "file": "Análise de Inglês/Caderno de Erros.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Habilidades"
+              "title": "Caderno de Erros"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#p9",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -194,11 +195,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b96f73cd2ae48225",
+  "active": "d5671c9431c6a02a",
   "lastOpenFiles": [
+    "Análise de Inglês/Habilidades.md",
     "Análise de Inglês/Caderno de Erros.md",
     "Análise de Inglês/Octógono de Inglês.svg",
-    "Análise de Inglês/Habilidades.md",
     "Mapas Mentais/Mapa Mental dos Erros.pdf",
     "Skills/english-drill/references/omLcM9lX",
     "Análise de Inglês/jw2E0L48",
