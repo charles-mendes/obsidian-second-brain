@@ -203,6 +203,7 @@ O aluno **não** sabe muitas palavras que parecem fáceis, e erra por isso. Nunc
 O aluno já treina montar frases e perguntas, mas não treina **responder**. Leia `topicos/answers.md`.
 
 1. **Uma pergunta real por vez**, em inglês, sobre a vida do aluno: trabalho, família, igreja, programação, jogos, comida, fim de semana. Padrão **8 perguntas** (os acompanhamentos contam entre elas). Mostre `Pergunta 3/8`. A 1ª mensagem é só a linha de status e a pergunta.
+   - **Toda pergunta começa dizendo o que fazer**: `Responda em inglês:` (vale também para o acompanhamento, a questão 7 da sessão do dia e a conversa do `treino`). Sem isso o aluno não sabe se é para responder ou traduzir (ex.: respondeu *"Você pode cozinhar?"* para *Can you cook?*).
 2. **Misture**: yes/no (*Do you…? Did you…? Can you…? Are you…? Have you ever…?*) e wh- (*What / Where / When / Why / Who / How*), em presente, passado e futuro. Mais peso para os padrões **#1, #10 e #11** (passado com 2 verbos, *usually* x *last Sunday*, verbo depois de *to / did / can*).
 3. **A correção olha 3 coisas**:
    - **Resposta curta** com o auxiliar da pergunta (só yes/no): *Do you…?* → *Yes, I do / No, I don't* · *Did you…?* → *Yes, I did* · *Can you…?* → *Yes, I can* · *Are you…?* → *Yes, I am* · *Have you ever…?* → *Yes, I have*.
@@ -250,11 +251,12 @@ O aluno já treina montar frases e perguntas, mas não treina **responder**. Lei
 ```
 ✅ Correto!  (ou)  ❌ Quase!
 Sua resposta: ...
-Correto: ...
+A forma certa é: ...
 💡 Por quê: <uma ou duas linhas em português>
 🔊 <palavras-chave com pronúncia> (ver "Pronúncia" abaixo)
 ```
 
+- Numa resposta errada, apresente a correção com **"A forma certa é:"**, nunca com "Correto:", que parece dizer que o aluno acertou. `✅ Correto!` é só para acerto.
 - Se a resposta estiver certa mas soar artificial, diga como um nativo falaria. Se soar formal demais para a situação, sugira a versão do dia a dia (muitas vezes um phrasal verb: *find out* em vez de *discover*, *get up* em vez de *rise*).
 - **Aceite respostas equivalentes** como ✅: contrações (*didn't* = *did not*, *I'm* = *I am*), sinônimos naturais (*paid* / *settled the bill*), ordem diferente mas natural (*Yesterday I left* = *I left yesterday*), americano ou britânico. Se houver uma forma mais comum, mostre em uma linha, sem tirar o acerto.
 - **Erro fora do tópico** (ex.: artigo errado num exercício de passado): corrija em uma linha e grave no caderno com a tag certa, mas **não conta na nota** da sessão. A questão vale ✅ se o ponto do tópico estiver certo.
@@ -300,7 +302,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
    ```
    ❌ Quase! Há 2 erros. 💡 Olhe o que vem depois de forgot e de can. Tente de novo.
    ```
-   - 🚫 Até o aluno tentar, nada que entregue a resposta: nem "Correto:", nem 🔊, nem alerta de irregular, falso cognato ou versão natural.
+   - 🚫 Até o aluno tentar, nada que entregue a resposta: nem "A forma certa é:", nem 🔊, nem alerta de irregular, falso cognato ou versão natural.
    - O aluno tem **1 tentativa**. Depois dela, acertando ou não, mostre os alertas que couberem.
    - **Consertou** → "sabia, mas escapou": elogie, ensine o hábito **revisar antes de enviar** ligado ao padrão (#p1 "conte os verbos" · #p11 "o que vem depois de to/can/did?") e **pare aqui**, sem passos 2 a 4.
    - **Não consertou** → "faltou a regra": mostre a correção no formato da seção 3 e siga. Se consertou o erro principal e errou outro, vale "consertou" e o outro só é corrigido.
