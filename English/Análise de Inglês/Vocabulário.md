@@ -38,6 +38,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] hairdresser (HÉR-dré-sâr) = cabeleireiro, cabeleireira (≠ hair style = penteado) · ex.: My mother is a hairdresser. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] bake (bêik) = assar (no forno) · ex.: I can't bake cookies. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] forget (fâr-GUÉT) = esquecer (passado: forgot; ≠ lose, lúuz = perder, passado lost) · ex.: I forgot my keys. · aprendida 2026-12-08 · caixa 1 · revisar 2026-12-09
+- [ ] so (sôu) = então, por isso (≠ then = depois, em seguida) · ex.: I was tired, so I slept. · aprendida 2026-12-08 · caixa 1 · revisar 2026-12-09
 
 ## Conhecidas
 

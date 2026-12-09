@@ -19,19 +19,19 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 <!-- resumo -->
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
-| [[#Padrão 8 — Calcos do português]] | 24 | 0 | 36 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 33 |
+| [[#Padrão 8 — Calcos do português]] | 25 | 0 | 38 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 35 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 28 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 8 | 0 | 25 |
 | [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 13 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 7 | 0 | 20 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 6 | 0 | 19 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 12 — Não sabe o passado do irregular]] | 3 | 0 | 6 |
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
-| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
+| [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
 | [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
 <!-- /resumo -->
 
@@ -241,6 +241,7 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water · *vocabulário* · desde 2026-11-23 ×5 · caixa 2
 - 🔄 ❌ I'm software developer / My sister is teacher / I'm developer / My wife is nurse → ✅ I'm a software developer / My sister is a teacher / I'm a developer / My wife is a nurse — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") · *articles* · desde 2026-12-02 ×5 · caixa 1
 - 🔄 ❌ I visited my church / went to the church / she went the church → ✅ I went to church / went to church / she goes to church — 💡 para quem frequenta: go to church, sem my/the/a · *naturalidade* · desde 2026-11-23 ×4 · caixa 1
+- 🔄 ❌ cook very good / cooking very good → ✅ cook very well / cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) · *adverbs* · desde 2026-12-07 ×2 · caixa 1
 - 🔄 ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight · *naturalidade* · desde 2026-11-30 ×2 · na fila
 - 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · na fila
 - 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · na fila
@@ -255,13 +256,13 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ I don't know nothing → ✅ I don't know anything (ou I know nothing) — 💡 inglês não usa duas negações: don't + anything, ou nothing sozinho (visto em aula) · *determiners* · desde 2026-12-03 · na fila
 - 🔄 ❌ ...and before went home → ✅ ...and then went home — 💡 depois, em seguida = then ou after that; before = antes · *naturalidade* · desde 2026-12-07 · na fila
 - 🔄 ❌ My wife know cook → ✅ My wife can cook — 💡 "sabe fazer" = can + verbo base; know = conhecer ou saber um fato · *modals* · desde 2026-12-07 · na fila
-- 🔄 ❌ cook very good → ✅ cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) · *adverbs* · desde 2026-12-07 · na fila
 - 🔄 ❌ the water bill went high → ✅ the water bill was high — 💡 "foi" do verbo ser = was/were; "foi" do verbo ir = went · *present-past* · desde 2026-12-06 · na fila
 - 🔄 ❌ in last month → ✅ last month — 💡 com last, next e this não vai preposição: last month, next week, this morning · *prepositions* · desde 2026-12-06 · na fila
 - 🔄 ❌ I studied bible → ✅ I study the Bible — 💡 a Bíblia = the Bible, sempre com the e letra maiúscula · *articles* · desde 2026-12-07 · na fila
 - 🔄 ❌ I watch on channel of my church → ✅ I watch my church's channel — 💡 watch vem direto, sem on; "o canal da minha igreja" = my church's channel · *naturalidade* · desde 2026-12-07 · na fila
 - 🔄 ❌ know the Canada → ✅ visit Canada — 💡 conhecer um lugar = visit; know é para pessoas que já conhece e coisas que sabe · *naturalidade* · desde 2026-12-07 · na fila
 - 🔄 ❌ the Canada → ✅ Canada — 💡 nome de país vem sem the (Canada, Brazil) · *articles* · desde 2026-12-07 · na fila
+- 🔄 ❌ because have to wake up → ✅ because you have to wake up — 💡 em inglês cada verbo precisa de sujeito; não dá para esconder como no português · *naturalidade* · desde 2026-12-08 · na fila
 <!-- /erros:p8 -->
 
 ---
@@ -324,6 +325,7 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 - 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · na fila
 - 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · na fila
 - 🔄 ❌ she went the church on Sundays → ✅ she goes to church on Sundays — 💡 on Sundays = aos domingos = rotina = presente; he/she → goes · *present-past* · desde 2026-12-08 · na fila
+- 🔄 ❌ I can't sleep yesterday → ✅ I couldn't sleep yesterday — 💡 passado de can = could; não consegui = couldn't · *modals* · desde 2026-12-08 · na fila
 <!-- /erros:p10 -->
 
 ---
@@ -346,10 +348,10 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 ### Meus erros
 <!-- erros:p11 -->
 - 🔄 ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch / I lost to paid the water bill → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch / I forgot to pay the water bill — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) · *gramática* · desde 2026-11-29 ×8 · caixa 1
-- 🔄 ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×6 · caixa 2
+- 🔄 ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×7 · caixa 1
+- 🔄 ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×5 · caixa 1
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 9
-- 🔄 ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×4 · caixa 1
-- 🔄 ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base · *modals* · desde 2026-12-01 ×2 · caixa 1
+- 🔄 ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base · *modals* · desde 2026-12-01 ×2 · caixa 2
 - 🔄 ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base · *future* · desde 2026-12-02 ×2 · na fila
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 9
 - 🔄 ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go · *irregular* · desde 2026-11-27 · na fila

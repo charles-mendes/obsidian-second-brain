@@ -4,7 +4,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: modals (desde 2026-12-06)
-Plano do dia: 2026-12-08 · revisão ⬜ · escuta ⬜ · fala ⬜
+Plano do dia: 2026-12-08 · revisão ✅ · escuta ⬜ · fala ⬜
 
 ## Histórico de sessões
 
@@ -40,6 +40,7 @@ Plano do dia: 2026-12-08 · revisão ⬜ · escuta ⬜ · fala ⬜
 | 2026-12-07 | deck (todos) (parou na 1) | 1 | 3 |
 | 2026-12-08 | escuta (modals, parou na 1, antes do ditado) | 0 | 0 |
 | 2026-12-08 | dia (modals) (parou na 3) | 1 | 3 |
+| 2026-12-08 | dia (modals) (continuação, fim do bloco 1) | 1 | 4 |
 
 ## Erros para revisar
 
@@ -59,17 +60,18 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×5 · caixa 1 · revisar 2026-12-09
 - [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×4 · caixa 2 · revisar 2026-12-10
-- [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×6 · caixa 2 · revisar 2026-12-11
+- [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×7 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher / I'm developer / My wife is nurse → ✅ I'm a software developer / My sister is a teacher / I'm a developer / My wife is a nurse — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×5 · caixa 1 · revisar 2026-12-09
-- [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×4 · caixa 1 · revisar 2026-12-08
+- [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×5 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church / she went the church → ✅ I went to church / went to church / she goes to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×4 · caixa 1 · revisar 2026-12-09
-- [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · caixa 1 · revisar 2026-12-08
-- [ ] #p8 · have to · **modals** — ❌ I have that work tomorrow / I have that paid the lunch → ✅ I have to work tomorrow / I have to pay for lunch — 💡 "tenho que" = have to (não "have that"); he/she → has to; depois de to, verbo base; negativa don't have to = não precisa (2026-12-06) ×2 · caixa 1 · revisar 2026-12-08
+- [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · caixa 2 · revisar 2026-12-11
+- [ ] #p8 · well · **adverbs** — ❌ cook very good / cooking very good → ✅ cook very well / cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) (2026-12-07) ×2 · caixa 1 · revisar 2026-12-09
 
 ## Fila de espera
 
 Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
 
+- [ ] #p8 · have to · **modals** — ❌ I have that work tomorrow / I have that paid the lunch → ✅ I have to work tomorrow / I have to pay for lunch — 💡 "tenho que" = have to (não "have that"); he/she → has to; depois de to, verbo base; negativa don't have to = não precisa (2026-12-06) ×2 · fila
 - [ ] #p11 · will · **future** — ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base (2026-12-02) ×2 · fila
 - [ ] #p9 #p11 · want · **verb-patterns** — ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) (2026-12-03) ×2 · fila
 - [ ] #p12 · wake · **irregular** — ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took (2026-11-27) ×2 · fila
@@ -124,7 +126,6 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p4 · evening · **preposições** — ❌ We meet for dinner on the evening → ✅ ...in the evening — 💡 parte do dia = in (in the morning/afternoon/evening); at night; dia da semana = on (2026-12-07) · fila
 - [ ] #p8 · then · **naturalidade** — ❌ ...and before went home → ✅ ...and then went home — 💡 depois, em seguida = then ou after that; before = antes (2026-12-07) · fila
 - [ ] #p8 · know · **modals** — ❌ My wife know cook → ✅ My wife can cook — 💡 "sabe fazer" = can + verbo base; know = conhecer ou saber um fato (2026-12-07) · fila
-- [ ] #p8 · well · **adverbs** — ❌ cook very good → ✅ cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) (2026-12-07) · fila
 - [ ] #p5 · wife · **vocabulário** — ❌ My wifi → ✅ My wife — 💡 wife (uáif) = esposa; wifi (UÁI-fai) = internet sem fio (2026-12-07) · fila
 - [ ] #p9 · see · **present-past** — ❌ She always smiles when she see her father → ✅ ...when she sees her father — 💡 she → sees; o -s vale para os DOIS verbos da frase (2026-12-07) · fila
 - [ ] #p11 · should · **modals** — ❌ You should to sleep early → ✅ You should sleep early — 💡 depois de should (e can, must, will), verbo puro, sem to; o to só aparece em have to e would like to (2026-12-06) · fila
@@ -137,6 +138,8 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · canada · **articles** — ❌ the Canada → ✅ Canada — 💡 nome de país vem sem the (Canada, Brazil) (2026-12-07) · fila
 - [ ] #p12 · wear · **irregular** — ❌ Yesterday he wear a blue shirt → ✅ Yesterday he wore a blue shirt — 💡 wear → wore (família tear/tore) (2026-12-07) · fila
 - [ ] #p10 · goes · **present-past** — ❌ she went the church on Sundays → ✅ she goes to church on Sundays — 💡 on Sundays = aos domingos = rotina = presente; he/she → goes (2026-12-08) · fila
+- [ ] #p8 · you · **naturalidade** — ❌ because have to wake up → ✅ because you have to wake up — 💡 em inglês cada verbo precisa de sujeito; não dá para esconder como no português (2026-12-08) · fila
+- [ ] #p10 · could · **modals** — ❌ I can't sleep yesterday → ✅ I couldn't sleep yesterday — 💡 passado de can = could; não consegui = couldn't (2026-12-08) · fila
 
 ## Pronúncia
 
