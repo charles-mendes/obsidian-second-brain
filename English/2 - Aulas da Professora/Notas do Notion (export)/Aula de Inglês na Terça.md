@@ -1,3 +1,11 @@
+---
+tags:
+  - ingles
+  - aulas
+---
+
+> Anotações originais das aulas (versão com as imagens do Notion já transcritas em texto). Versão organizada e corrigida: [[Resumo das Aulas de Terça]]. A pasta `75b731fd…` abaixo é o export bruto do Notion, com as imagens originais.
+
 # Aula de Inglês na Terça
 
 06/01 - Aula 1
