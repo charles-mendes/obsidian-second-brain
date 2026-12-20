@@ -40,6 +40,10 @@ O `/english-drill` atualiza este trecho no fim de cada sessão, a partir do Hist
 <!-- tracker -->
 Atualizado em 2026-12-20 pelo `/english-drill` (script `constancia.mjs`). Não edite este trecho à mão.
 
+![[Constância - Calendário.svg]]
+
+**32 sessões em 12 dias** no último ano (quanto mais escuro, mais sessões no dia).
+
 | Semana | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |---|---|---|---|---|---|---|---|
 | 1 (21/12) | · | · | · | · | · | · | · |

@@ -10,7 +10,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: do-does-did (desde 2026-12-20)
-Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou na 3/5) · fala ⬜
+Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou no tópico 2/5) · fala ⬜
 
 ## Histórico de sessões
 
@@ -47,7 +47,7 @@ Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou na 3/5) · fala �
 | 2026-12-08 | escuta (modals, parou na 1, antes do ditado) | 0 | 0 |
 | 2026-12-08 | dia (modals) (parou na 3) | 1 | 3 |
 | 2026-12-08 | dia (modals) (continuação, fim do bloco 1) | 1 | 4 |
-| 2026-12-20 | dia (do-does-did) (parou na 3, bloco 1) | 0 | 2 |
+| 2026-12-20 | dia (do-does-did) (parou no tópico 2/5, bloco 1) | 2 | 6 |
 
 ## Erros para revisar
 
@@ -58,15 +58,15 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p3 #p4 · leave · **irregular** — ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building (2026-11-23) ×5 · caixa 3 · revisar 2026-12-13
 - [ ] #p1 #p2 · pay · **irregular** — ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado (2026-11-23) ×4 · caixa 3 · revisar 2026-12-13
 - [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch / I lost to paid the water bill → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch / I forgot to pay the water bill — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×8 · caixa 1 · revisar 2026-12-09
-- [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×5 · caixa 2 · revisar 2026-12-10
+- [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×5 · caixa 3 · revisar 2026-12-27
 - [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank / I went the bank / she went the church → ✅ I went to the office / I went to the bank / she goes to church — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×9 · caixa 1 · revisar 2026-12-09
-- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×7 · caixa 2 · revisar 2026-12-11
-- [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 2 · revisar 2026-12-10
-- [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×3 · caixa 3 · revisar 2026-12-13
+- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied / My sister usually take a bus, but yesterday she driven → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study / My sister usually takes the bus, but yesterday she drove — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×8 · caixa 1 · revisar 2026-12-21
+- [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 3 · revisar 2026-12-27
+- [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays / Marcos usually go → ✅ I usually work / I usually play / Marcos usually goes — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×4 · caixa 1 · revisar 2026-12-21
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 2 · revisar 2026-12-09
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×5 · caixa 1 · revisar 2026-12-09
-- [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×4 · caixa 2 · revisar 2026-12-10
+- [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked / Marcos didn't going / Is Marcos's wife paid the bill? → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays / Marcos didn't go / Did Marcos's wife pay the bill? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×6 · caixa 1 · revisar 2026-12-21
 - [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×7 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher / I'm developer / My wife is nurse → ✅ I'm a software developer / My sister is a teacher / I'm a developer / My wife is a nurse — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×5 · caixa 1 · revisar 2026-12-09
 - [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×5 · caixa 1 · revisar 2026-12-09
@@ -166,6 +166,7 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p9 · teeth · **be-have** — ❌ my teeth is → ✅ my teeth are / the HR doesn't return — 💡 teeth é plural (are); HR é singular (doesn't) (aulas de terça) (2026-12-20) ×2 · fila
 - [ ] #novo · yet · **present-perfect** — ❌ I never find these things / Didn't buy yet → ✅ I've never found these things / I haven't bought it yet — 💡 experiência até agora e "ainda não" = have/has + particípio (aulas de terça) (2026-12-20) ×4 · fila
 - [ ] #novo · easier · **comparatives** — ❌ more easy / warmer (esqueceu) → ✅ easier / It's warmer than… — 💡 adjetivo curto = -er (easier, warmer); more só com adjetivo longo (more difficult) (aulas de terça) (2026-12-20) ×3 · fila
+- [ ] #novo · an · **articles** — ❌ I paid a electricity bill → ✅ I paid an electricity bill — 💡 an antes de som de vogal (an electricity bill, an hour); a antes de som de consoante (2026-12-20) · fila
 
 ## Pronúncia
 

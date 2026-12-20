@@ -12,6 +12,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const CADERNO = path.join(ROOT, 'English', '5 - Meus Erros', 'Caderno de Erros.md');
 const NOTA = path.join(ROOT, 'English', '1 - Plano e Constância', 'Constância.md');
 const SEMANAS_MIN = 4;
+const SVG_NOME = 'Constância - Calendário.svg';
+const SVG_SEMANAS = 53;                                                    // como o gráfico do GitHub: ~1 ano
 const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
 
 const lerMd = f => fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n');
@@ -76,8 +78,45 @@ else if (semDias === 0) status = `Hoje já conta. 🔥`;
 else if (semDias === 1) status = `Último estudo: ontem. Estude hoje e a sequência continua.`;
 else status = `⚠️ ${semDias} dias sem estudar (último: ${br(ultimo)}). Faça a versão mínima de 10 min hoje.`;
 
+// --- calendário no estilo GitHub (SVG, sem plugin) ---
+function calendario() {
+  const nivel = n => (n <= 0 ? 0 : n === 1 ? 1 : n === 2 ? 2 : n <= 4 ? 3 : 4);
+  const domHoje = hoje - ((hoje + 4) % 7);                               // domingo da semana de hoje (1970-01-01 foi quinta)
+  const dom0 = domHoje - (SVG_SEMANAS - 1) * 7;
+  const C = 11, P = 14, X0 = 32, Y0 = 22;
+  const W = X0 + SVG_SEMANAS * P + 8, H = Y0 + 7 * P + 34;
+  const mes = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  let cel = '', rot = '', total = 0, dias = 0, mAnt = -1;
+  for (let w = 0; w < SVG_SEMANAS; w++) {
+    const m = new Date((dom0 + w * 7 + 3) * 86400000).getUTCMonth();
+    if (m !== mAnt && (w === 0 ? false : true)) rot += `<text x="${X0 + w * P}" y="${Y0 - 8}">${mes[m]}</text>`;
+    mAnt = m;
+    for (let i = 0; i < 7; i++) {
+      const d = dom0 + w * 7 + i;
+      if (d > hoje) continue;
+      const n = porDia.get(d) || 0;
+      if (n) { total += n; dias++; }
+      const tip = n ? `${n} sessão(ões) em ${fromDay(d)}` : `Sem sessão em ${fromDay(d)}`;
+      cel += `<rect x="${X0 + w * P}" y="${Y0 + i * P}" width="${C}" height="${C}" rx="2" class="l${nivel(n)}${d === hoje ? ' hoje' : ''}"><title>${tip}</title></rect>`;
+    }
+  }
+  const dias3 = [[1, 'seg'], [3, 'qua'], [5, 'sex']].map(([i, s]) => `<text x="0" y="${Y0 + i * P + 9}">${s}</text>`).join('');
+  const lx = W - 8 - 5 * P - 70;
+  const leg = `<text x="${lx}" y="${H - 8}">menos</text>` + [0, 1, 2, 3, 4].map(k => `<rect x="${lx + 38 + k * P}" y="${H - 18}" width="${C}" height="${C}" rx="2" class="l${k}"/>`).join('') + `<text x="${lx + 38 + 5 * P + 3}" y="${H - 8}">mais</text>`;
+  const css = `text{font:10px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#768390}.l0{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}.hoje{stroke:#57606a;stroke-width:1}@media(prefers-color-scheme:dark){.l0{fill:#161b22}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}.hoje{stroke:#8b949e}}`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Calendário de constância: ${total} sessões em ${dias} dias"><style>${css}</style>${rot}${dias3}${cel}${leg}</svg>
+`;
+  fs.writeFileSync(path.join(path.dirname(NOTA), SVG_NOME), svg);
+  return { total, dias };
+}
+const cal = calendario();
+
 const bloco = `<!-- tracker -->
 Atualizado em ${hojeStr} pelo \`/english-drill\` (script \`constancia.mjs\`). Não edite este trecho à mão.
+
+![[${SVG_NOME}]]
+
+**${cal.total} sessões em ${cal.dias} dias** no último ano (quanto mais escuro, mais sessões no dia).
 
 ${tab}
 ✅ estudou (×N = N sessões no dia) · ❌ pulou · ⏳ hoje ainda não · · futuro

@@ -13,11 +13,11 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 
 - [ ] bill (bíl) = conta (a pagar) · ex.: I paid the bill. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-14
 - [ ] build (bíld) = construir · ex.: They build houses. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-13
-- [ ] electricity bill (i-lék-TRÍ-sâ-ti bíl) = conta de luz · ex.: The electricity bill is high. · aprendida 2026-11-23 · caixa 2 · revisar 2026-12-02
+- [ ] electricity bill (i-lék-TRÍ-sâ-ti bíl) = conta de luz · ex.: The electricity bill is high. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-27
 - [ ] get (guét) = receber, conseguir · ex.: I get a lot of emails. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
 - [ ] leave (líiv) = sair de (um lugar) · ex.: I leave home at 8. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
-- [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×3 · caixa 1 · revisar 2026-12-07
-- [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · caixa 1 · revisar 2026-12-09
+- [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×3 · caixa 2 · revisar 2026-12-23
+- [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · caixa 2 · revisar 2026-12-23
 - [ ] miss (mís) = perder (ônibus, voo, prazo), sentir falta · ex.: I always miss the bus. · aprendida 2026-11-27 ×2 · caixa 2 · revisar 2026-12-09
 - [ ] loot (lúut) = itens para pegar na partida; pegar itens · ex.: There is good loot here. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-14
 - [ ] stash (stéx) = baú/armazém onde se guardam itens · ex.: My stash is full. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
