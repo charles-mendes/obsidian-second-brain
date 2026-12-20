@@ -3,8 +3,8 @@
 Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
-Tópico da semana: modals (desde 2026-12-06)
-Plano do dia: 2026-12-08 · revisão ✅ · escuta ⬜ · fala ⬜
+Tópico da semana: do-does-did (desde 2026-12-20)
+Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ · fala ⬜
 
 ## Histórico de sessões
 
