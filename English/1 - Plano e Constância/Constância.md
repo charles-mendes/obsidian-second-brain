@@ -49,9 +49,9 @@ Atualizado em 2026-12-20 pelo `/english-drill` (script `constancia.mjs`). Não e
 
 ✅ estudou (×N = N sessões no dia) · ❌ pulou · ⏳ hoje ainda não · · futuro
 
-**Dias cumpridos:** 0/0 · **Sequência atual:** 0 · **Maior sequência:** 5
+**Dias cumpridos:** 0/0 · **Sequência atual:** 1 · **Maior sequência:** 5
 
-⚠️ 12 dias sem estudar (último: 08/12). Faça a versão mínima de 10 min hoje.
+Hoje já conta. 🔥
 <!-- /tracker -->
 
 ## Revisão semanal (domingo, 5 min)

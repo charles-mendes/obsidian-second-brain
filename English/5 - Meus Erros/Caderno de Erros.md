@@ -1,3 +1,9 @@
+---
+tags:
+  - ingles
+  - erros
+---
+
 # Caderno de Erros — Inglês
 
 Gerado pela skill /english-drill. Revise com `/english-drill review`.

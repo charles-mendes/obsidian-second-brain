@@ -3,7 +3,7 @@
 # Reescreve SÓ o que está entre as marcações <!-- resumo --> e <!-- erros:pN --> / <!-- erros:novo -->.
 # As explicações de cada padrão ficam intactas.
 #
-# Uso:  perl padroes.pl ["<pasta Análise de Inglês>"]
+# Uso:  perl padroes.pl ["<pasta 5 - Meus Erros>"]
 # Saída: uma linha de resumo; "SEM SEÇÃO: pN" se um padrão do caderno ainda não tem seção no arquivo.
 use strict;
 use warnings;
@@ -11,8 +11,8 @@ use utf8;
 use open qw(:std :encoding(UTF-8));
 use FindBin;
 
-# Padrão: <raiz do repo>/English/Análise de Inglês (o script fica em <raiz>/.claude/skills/english-drill/scripts)
-my $dir = $ARGV[0] // "$FindBin::Bin/../../../../English/Análise de Inglês";
+# Padrão: <raiz do repo>/English/5 - Meus Erros (o script fica em <raiz>/.claude/skills/english-drill/scripts)
+my $dir = $ARGV[0] // "$FindBin::Bin/../../../../English/5 - Meus Erros";
 my $caderno = "$dir/Caderno de Erros.md";
 my $padroes = "$dir/Padrões de Erro.md";
 

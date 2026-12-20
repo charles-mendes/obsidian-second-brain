@@ -4,7 +4,7 @@
 // Uso (Node 22.15+ ou 24, sem instalar nada: zstd e SQLite já vêm no Node):
 //   node --no-warnings decks.mjs resumo            → Parte 1: resumo na tela (cartas, tipos, estatística, exemplos)
 //   node --no-warnings decks.mjs exportar <arq>    → grava todas as cartas limpas em JSON (para a revisão e a geração)
-//   Opções: --decks "<pasta>"  (padrão: English/Decks do vault)
+//   Opções: --decks "<pasta>"  (padrão: English/4 - Vocabulário/Decks do Anki do vault)
 //
 // Lê: .apkg (zip com collection.anki21b [zstd] / .anki21 / .anki2 em SQLite) e .txt (separado por tab, linhas # ignoradas).
 // Nunca altera os arquivos originais: o .apkg é extraído numa pasta temporária.
@@ -21,7 +21,7 @@ const args = process.argv.slice(2);
 const modo = args[0] || 'resumo';
 const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..'); // raiz do repositório
-const DECKS = opt('--decks', path.join(ROOT, 'English', 'Decks'));
+const DECKS = opt('--decks', path.join(ROOT, 'English', '4 - Vocabulário', 'Decks do Anki'));
 
 // ---------------------------------------------------------------- limpeza
 const ENT = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', hellip: '…', ndash: '–', mdash: '—' };
@@ -224,8 +224,8 @@ export function lerTodos(pasta = DECKS) {
 // ---------------------------------------------------------------- seleção (o que entra nos arquivos gerados)
 const SKILL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(SKILL, 'references', 'decks');
-const VOCAB = opt('--vocab', path.join(ROOT, 'English', 'Análise de Inglês', 'Vocabulário.md'));
-const PERFIL = opt('--perfil', path.join(ROOT, 'English', 'Análise de Inglês', 'Perfil de Erros.md'));
+const VOCAB = opt('--vocab', path.join(ROOT, 'English', '5 - Meus Erros', 'Minhas Palavras.md'));
+const PERFIL = opt('--perfil', path.join(ROOT, 'English', '5 - Meus Erros', 'Perfil de Erros.md'));
 const REVISAO = path.join(OUT, 'revisao.tsv');
 export const TOPICOS = ['present-past', 'irregular', 'story', 'do-does-did', 'articles', 'be-have', 'plurals', 'prepositions', 'phrasal', 'continuous', 'future', 'past-continuous', 'questions', 'comparatives', 'pronouns', 'present-perfect', 'verb-patterns', 'modals', 'there-it', 'auxiliaries', 'do-make', 'determiners', 'adverbs', 'clauses', 'passive', 'reported'];
 const MAX_FRASES = 40, MAX_DIFICEIS = 100;

@@ -1,3 +1,9 @@
+---
+tags:
+  - ingles
+  - vocabulario
+---
+
 # Vocabulário — Inglês
 
 Gerado pela skill /english-drill. Revise com `/english-drill review`.

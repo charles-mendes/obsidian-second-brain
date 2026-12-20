@@ -9,8 +9,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..');
-const CADERNO = path.join(ROOT, 'English', 'Análise de Inglês', 'Caderno de Erros.md');
-const NOTA = path.join(ROOT, 'English', 'Constância.md');
+const CADERNO = path.join(ROOT, 'English', '5 - Meus Erros', 'Caderno de Erros.md');
+const NOTA = path.join(ROOT, 'English', '1 - Plano e Constância', 'Constância.md');
 const SEMANAS_MIN = 4;
 const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
 

@@ -1,3 +1,9 @@
+---
+tags:
+  - ingles
+  - progresso
+---
+
 # Habilidades de Inglês
 
 ![[Octógono de Inglês.svg]]

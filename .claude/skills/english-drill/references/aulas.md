@@ -1,6 +1,6 @@
 # Aulas de terça com a professora
 
-Lido pela skill /english-drill no modo `aula` e quando um tópico da sessão aparece na tabela abaixo. Resumo do que a professora já deu em aula (fonte: `Aula de Ingles Notion/Resumo das Aulas de Terça.md` no vault, que é a versão organizada e corrigida das anotações). Use os **temas e o vocabulário das aulas** nas frases das questões: o aluno aprende melhor reconhecendo o que viu com a professora.
+Lido pela skill /english-drill no modo `aula` e quando um tópico da sessão aparece na tabela abaixo. Resumo do que a professora já deu em aula (fonte: `2 - Aulas da Professora/Resumo das Aulas de Terça.md` no vault, que é a versão organizada e corrigida das anotações). Use os **temas e o vocabulário das aulas** nas frases das questões: o aluno aprende melhor reconhecendo o que viu com a professora.
 
 ⚠️ As anotações originais do aluno (`Aula de Inglês na Terça.md`) têm erros. **Nunca ensine a partir delas**: use este arquivo ou a nota de resumo.
 

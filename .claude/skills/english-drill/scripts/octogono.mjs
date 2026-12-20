@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 // Gera "Octógono de Inglês.svg" a partir da tabela "## Níveis" de "Habilidades.md".
 // Uso (a partir da raiz do repositório):
-//   node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs [pasta "Análise de Inglês"]
+//   node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs [pasta "5 - Meus Erros"]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '..');
-const DIR = process.argv[2] || path.join(ROOT, 'English', 'Análise de Inglês');
+const DIR = process.argv[2] || path.join(ROOT, 'English', '5 - Meus Erros');
 const MD = path.join(DIR, 'Habilidades.md');
 const SVG = path.join(DIR, 'Octógono de Inglês.svg');
 const META = 4;                      // B2

@@ -16,7 +16,7 @@ Duas skills do Claude Code para estudar inglês (nível A1-A2, falante de portug
 │   ├── SKILL.md                  # fluxo, formato de correção, alertas e regras (não muda sozinho)
 │   ├── scripts/padroes.pl       # gera as listas do "Padrões de Erro.md" a partir do Caderno
 │   ├── scripts/decks.mjs        # lê os decks do Anki (Decks/*.apkg), revisa em lotes e gera references/decks/
-│   ├── scripts/octogono.mjs    # gera o Octógono de Inglês.svg a partir de Análise de Inglês/Habilidades.md
+│   ├── scripts/octogono.mjs    # gera o Octógono de Inglês.svg a partir de 5 - Meus Erros/Habilidades.md
 │   └── references/
 │       ├── falsos-cognatos.md    # tabela de falsos cognatos para brasileiro
 │       ├── livro.md              # mapa das 115 unidades do livro da professora → tópico
@@ -36,7 +36,7 @@ Duas skills do Claude Code para estudar inglês (nível A1-A2, falante de portug
         └── english.md            # guia específico de inglês
 ```
 
-Dados do aluno (fora da skill, em `Análise de Inglês/`):
+Dados do aluno (fora da skill, em `5 - Meus Erros/`):
 
 | Arquivo | O que guarda |
 |---|---|
@@ -67,7 +67,7 @@ Como funciona:
 - **Dificuldade adaptativa**: 3 acertos seguidos sobe o nível; 2 erros seguidos desce e reexplica.
 - **Alertas** em toda correção: tipo de verbo irregular (de família, só no passado, totalmente irregular) e falsos cognatos.
 - No fim, a skill atualiza o Caderno e o Perfil (nunca o próprio `SKILL.md`).
-- **Livro da professora** (*Essential Grammar in Use*, 115 unidades): mapa Unit → tópico em `references/livro.md`; progresso em `Gramática do Livro/Trilha do Livro.md`; uma apostila por unidade (com questionário e "Meus erros") em `Gramática do Livro/Apostilas/`. Todo o conteúdo é original, sem copiar o livro.
+- **Livro da professora** (*Essential Grammar in Use*, 115 unidades): mapa Unit → tópico em `references/livro.md`; progresso em `3 - Livro de Gramática/Trilha do Livro.md`; uma apostila por unidade (com questionário e "Meus erros") em `3 - Livro de Gramática/Apostilas/`. Todo o conteúdo é original, sem copiar o livro.
 
 ## lang-tutor
 
@@ -81,7 +81,7 @@ Original: <https://github.com/hamsamilton/lang-tutor> (só os arquivos de inglê
 
 ## Instalação
 
-O Claude Code lê as skills de `~/.claude/skills/`. As skills ficam **no repositório**, em `.claude/skills/` (raiz). Em sessões na nuvem ou em qualquer clone, o Claude Code as encontra sozinho. No Windows, `~/.claude/skills/english-drill` e `lang-tutor` são **atalhos (junction)** para estas pastas, então qualquer edição aqui vale na hora. Os dados do aluno ficam em `English/Análise de Inglês/` e os caminhos nas skills são relativos à raiz do repositório.
+O Claude Code lê as skills de `~/.claude/skills/`. As skills ficam **no repositório**, em `.claude/skills/` (raiz). Em sessões na nuvem ou em qualquer clone, o Claude Code as encontra sozinho. No Windows, `~/.claude/skills/english-drill` e `lang-tutor` são **atalhos (junction)** para estas pastas, então qualquer edição aqui vale na hora. Os dados do aluno ficam em `English/5 - Meus Erros/` e os caminhos nas skills são relativos à raiz do repositório.
 
 Para recriar os atalhos numa máquina nova (no Claude Code, com `!` na frente):
 

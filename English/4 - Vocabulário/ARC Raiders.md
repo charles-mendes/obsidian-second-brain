@@ -7,11 +7,11 @@ tags:
 
 # ARC Raiders — Vocabulário para jogar com americanos
 
-Voltar para [[Mapa - Inglês]] · Relacionado: [[Chunks]], [[Phrasal Verbs]], [[Vocabulário]]
+Voltar para [[Mapa - Inglês]] · Relacionado: [[Chunks]], [[Phrasal Verbs]], [[Minhas Palavras]]
 
 No ARC Raiders você fala com **o seu time** e também com **estranhos pelo proximity chat** (o chat de voz por proximidade). Por isso esta nota tem duas partes: **callouts** (avisos rápidos durante a partida) e **conversa social** (fazer amizade, negociar, evitar briga).
 
-🔊 A pronúncia entre parênteses é uma **aproximação** "como brasileiro lê" (veja [[pronuncia]]). Sílaba forte em MAIÚSCULAS.
+🔊 A pronúncia entre parênteses é uma **aproximação** "como brasileiro lê" (veja `references/pronuncia.md` da skill). Sílaba forte em MAIÚSCULAS.
 
 > [!tip] Regra de ouro
 > No jogo, ninguém fala frase completa. Fale **curto e alto**: *"ARC, left!"*, *"I'm down!"*, *"Friendly!"*. Gramática perfeita não importa aqui — clareza importa.
@@ -244,7 +244,7 @@ Americanos são muito pacientes quando você avisa. Use sem medo:
 2. **Escolha 3 frases por sessão** e use de propósito na partida (ex.: *"Friendly!"*, *"Enemy left!"*, *"I'm down!"*).
 3. **Depois de jogar:** anote aqui embaixo as frases que você **ouviu e não entendeu** e pesquise.
 4. **Treino:** peça `/english-drill` com o tema "ARC Raiders" para praticar estas frases uma por vez.
-5. Palavras que travarem de verdade, mova para [[Vocabulário]] (revisão espaçada).
+5. Palavras que travarem de verdade, mova para [[Minhas Palavras]] (revisão espaçada).
 
 ## Frases que ouvi no jogo
 

@@ -7,7 +7,7 @@ tags:
 
 # Trilha do Livro — Essential Grammar in Use
 
-Mantida pela skill `/english-drill` (seção 7). Livro que a professora passou: 115 unidades, do A1 ao B1. Sumário original em [[conteudo-gramatica-ingles]].
+Mantida pela skill `/english-drill` (seção 7). Livro que a professora passou: 115 unidades, do A1 ao B1. Sumário original em `references/livro.md` da skill.
 Voltar para [[Mapa - Inglês]] · Erros em [[Caderno de Erros]] · Padrões em [[Perfil de Erros]]
 
 Unidade atual: Unit 4 — are you doing? (present continuous questions) (🎯)

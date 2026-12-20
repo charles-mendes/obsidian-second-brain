@@ -80,18 +80,18 @@ Argumentos recebidos: `$ARGUMENTS`
 
 | Arquivo | Caminho | Uso |
 |---|---|---|
-| Perfil de Erros | `English/Análise de Inglês/Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
-| Caderno de Erros | `English/Análise de Inglês/Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
-| Vocabulário | `English/Análise de Inglês/Vocabulário.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
-| Padrões de Erro | `English/Análise de Inglês/Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
-| Minhas Regras | `English/Análise de Inglês/Minhas Regras.md` | Fichas do aluno: o erro, a regra com as palavras dele e uma frase dele, por padrão. **Só escrito no ciclo completo** (seção 3b). Não precisa ler no início |
-| Gravações | `English/Fala/` | Áudios `.wav` do modo `fala` (seção 2g). Ficam só no PC (estão no `.gitignore`) |
-| Escuta | `English/Escuta/` | Uma pasta por áudio do modo `escuta` (`AAAA-MM-DD_<tema>/`), com `frases.json` e os `.mp3` (seção 2h). Os áudios estão no `.gitignore` |
-| Habilidades | `English/Análise de Inglês/Habilidades.md` | Nível (1 a 5, escala CEFR) das 8 habilidades, com origem (medido/estimado), evidência e histórico. Gera o gráfico `Octógono de Inglês.svg`. **Só lido e atualizado no passo 9 da seção 5b** |
-| Trilha do Livro | `English/Gramática do Livro/Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
-| Apostilas | `English/Gramática do Livro/Apostilas/` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
+| Perfil de Erros | `English/5 - Meus Erros/Perfil de Erros.md` | Padrões reais do aluno (#p1, #p2…). **Ler no início, atualizar no fim** (seção 5b) |
+| Caderno de Erros | `English/5 - Meus Erros/Caderno de Erros.md` | Histórico de sessões e cada erro com sua tag (seção 5) |
+| Vocabulário | `English/5 - Meus Erros/Minhas Palavras.md` | Palavras que o aluno não sabia, com pronúncia, em "Aprendendo" e "Conhecidas" (seções 2c e 5) |
+| Padrões de Erro | `English/5 - Meus Erros/Padrões de Erro.md` | Para o aluno **visualizar**: explicação de cada padrão (o que é, por que acontece, como consertar) e a lista de todos os erros dele em cada padrão. As listas e o resumo são gerados pelo script `scripts/padroes.pl` a partir do Caderno (seção 5b, passo 8). Não precisa ler no início |
+| Minhas Regras | `English/5 - Meus Erros/Minhas Regras.md` | Fichas do aluno: o erro, a regra com as palavras dele e uma frase dele, por padrão. **Só escrito no ciclo completo** (seção 3b). Não precisa ler no início |
+| Gravações | `English/6 - Prática/Fala/` | Áudios `.wav` do modo `fala` (seção 2g). Ficam só no PC (estão no `.gitignore`) |
+| Escuta | `English/6 - Prática/Escuta/` | Uma pasta por áudio do modo `escuta` (`AAAA-MM-DD_<tema>/`), com `frases.json` e os `.mp3` (seção 2h). Os áudios estão no `.gitignore` |
+| Habilidades | `English/5 - Meus Erros/Habilidades.md` | Nível (1 a 5, escala CEFR) das 8 habilidades, com origem (medido/estimado), evidência e histórico. Gera o gráfico `Octógono de Inglês.svg`. **Só lido e atualizado no passo 9 da seção 5b** |
+| Trilha do Livro | `English/3 - Livro de Gramática/Trilha do Livro.md` | Status de cada uma das 115 unidades do livro da professora, unidade atual e nivelamento (seção 7) |
+| Apostilas | `English/3 - Livro de Gramática/Apostilas/` | Uma apostila por unidade estudada, com questionário e "Meus erros" (seção 7) |
 | Decks do Anki | `references/decks/` (nesta skill) | Material tirado dos 7 decks do Anki do aluno, já revisado: `indice.md` (resumo), `frases/<tópico>.md` (até 40 frases por tópico, com tradução), `palavras.tsv` (palavras e expressões com tradução, difíceis primeiro), `dificeis.md` (as 100 cartas que ele mais errou no Anki), `correcoes.md` e `revisao.tsv` (erros encontrados nos decks). Gerado por `scripts/decks.mjs` (seção 8). **Nunca carregue tudo**: leia só o necessário (seção 4) |
-| Aulas de terça | `references/aulas.md` (nesta skill) | O que a professora já deu em aula, ligado aos tópicos da skill, com o vocabulário e os erros do aluno vistos em aula. Versão completa para o aluno: `Aula de Ingles Notion/Resumo das Aulas de Terça.md` no vault |
+| Aulas de terça | `references/aulas.md` (nesta skill) | O que a professora já deu em aula, ligado aos tópicos da skill, com o vocabulário e os erros do aluno vistos em aula. Versão completa para o aluno: `2 - Aulas da Professora/Resumo das Aulas de Terça.md` no vault |
 
 **Antes da 1ª questão**, leia os três arquivos da análise e o `references/pronuncia.md` (seção 4). Nos modos do livro (e no `mix`), leia também a Trilha. Use o perfil em todas as sessões, não só no `review`:
 - Dê mais peso aos padrões com mais erros **abertos** e aos verbos da lista "Verbos irregulares que o aluno já errou".
@@ -572,7 +572,7 @@ Pasta: `.claude/skills/english-drill/references/`
 
 ## 5. Caderno de erros e Vocabulário (Obsidian)
 
-Arquivo: `English/Análise de Inglês/Caderno de Erros.md`
+Arquivo: `English/5 - Meus Erros/Caderno de Erros.md`
 
 ### Regras de gravação (valem para Caderno, Perfil, Vocabulário e Minhas Regras)
 
@@ -633,7 +633,7 @@ Revisar 70 itens não fecha a conta. Por isso só **20 itens** ficam ativos (com
 
 ### Vocabulário
 
-Arquivo: `English/Análise de Inglês/Vocabulário.md`
+Arquivo: `English/5 - Meus Erros/Minhas Palavras.md`
 
 Se o arquivo não existir, crie com este cabeçalho:
 
@@ -692,7 +692,7 @@ São **3 caixas**: 3 acertos seguidos, com 1, 3 e 7 dias de intervalo, bastam pa
 
 ## 5b. Atualizar o Perfil de Erros
 
-Arquivo: `English/Análise de Inglês/Perfil de Erros.md` (nunca o `SKILL.md`).
+Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
 
 **No fim de cada sessão**, depois de salvar o caderno, siga as regras de gravação e:
 1. **Recalcule as contagens** a partir do caderno (o Vocabulário não entra nas contagens; só os `#p5` que estão no Caderno), sem somar de cabeça: para cada padrão, "Quantas vezes" = soma de todas as linhas com a tag (abertas + dominadas; linha sem ×N vale 1, com ×N vale N). "Abertos" = número de linhas `- [ ]` com a tag.
@@ -702,17 +702,17 @@ Arquivo: `English/Análise de Inglês/Perfil de Erros.md` (nunca o `SKILL.md`).
 5. **Padrão dominado**: se um padrão ficar com 0 abertos, mova a linha para o fim e escreva `✅ dominado` em "Abertos".
 6. **Verbos irregulares**: acrescente à lista os verbos irregulares novos que o aluno errou.
 7. Atualize a linha "Última atualização" com a data real.
-8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão.
+8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão. Logo depois, rode `node --no-warnings .claude/skills/english-drill/scripts/mapa.mjs`: ele refaz `English/5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf` a partir do Perfil e do Caderno (cartões = os 8 padrões com mais erros abertos; padrão que zera sai para "Dominados"; padrão novo entra sozinho). Nunca edite o mapa à mão; escreva no resumo só a linha que o script imprimir.
    - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
    - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
 
-9. **Octógono de habilidades** (`English/Análise de Inglês/Habilidades.md`): reavalie as 8 habilidades **só quando houver evidência nova**. Nunca mude um nível de cabeça.
+9. **Octógono de habilidades** (`English/5 - Meus Erros/Habilidades.md`): reavalie as 8 habilidades **só quando houver evidência nova**. Nunca mude um nível de cabeça.
    - **Regra de mudança**: no máximo **0,5 ponto por habilidade por vez**, e só depois de **3 sessões** (ou 1 teste/nivelamento) mostrando o mesmo sinal. Suba quando o acerto ligado à habilidade ficar acima de 80% nessas sessões e os padrões ligados a ela perderem itens abertos. Desça só com queda clara e repetida.
    - **Mapa de evidências**: Gramática ← tópicos de gramática, `nivel`, unidades do livro e padrões abertos · Vocabulário ← flashes, palavras que viraram conhecidas e `deck` · Escrita ← `diary`, `conversa` e frases livres (a `conversa` é escrita, não conta como Fala) · Leitura ← unidades B1, `texto` e questões de leitura · **Escuta, Fala, Pronúncia e Fluência só mudam com um teste real** (ditado/escuta, conversa por voz) **ou quando o aluno informar o resultado de professora ou de um teste**, nunca por sessões escritas. Ao medir uma habilidade, troque a Origem de `estimado` para `medido`.
    - **Ao mudar**: edite Nível e Evidência na tabela `## Níveis`, acrescente uma linha em `## Histórico de mudanças` (data real, habilidade, de, para, motivo), atualize `Última atualização` e rode `node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs` a partir da raiz. Escreva uma linha no resumo final: `🕸️ Octógono: Escrita A2 → A2+ (motivo curto).`
    - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
-10. **Constância** (`English/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode também quando a sessão parar no meio (qualquer sessão conta como dia cumprido). Escreva no resumo final a linha que o script imprimir: `🔥 Constância: 3/5 dias · sequência 3.` Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
+10. **Constância** (`English/1 - Plano e Constância/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode também quando a sessão parar no meio (qualquer sessão conta como dia cumprido). Escreva no resumo final a linha que o script imprimir: `🔥 Constância: 3/5 dias · sequência 3.` Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
 
 No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
 
@@ -731,8 +731,8 @@ No fim, mostre:
 📒 Caderno: A ativos + F na fila (−X dominados hoje, +Y novos, ↑S subiram da fila) · ⬆️ Z subiram de caixa
 📘 Vocabulário: +N novas · M revisadas · K conhecidas
 📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
-📝 Erros salvos em: Análise de Inglês/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Vocabulário.md, explicação de cada padrão em Padrões de Erro.md, suas fichas em Minhas Regras.md)
-📖 Livro: Unit N ✅ concluída / 🟡 em treino · apostila em Gramática do Livro/Apostilas/… · 📗 no livro: faça os exercícios da Unit N e confira no Key (p. 283)   ← só nos modos do livro
+📝 Erros salvos em: 5 - Meus Erros/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Minhas Palavras.md, explicação de cada padrão em Padrões de Erro.md, suas fichas em Minhas Regras.md)
+📖 Livro: Unit N ✅ concluída / 🟡 em treino · apostila em 3 - Livro de Gramática/Apostilas/… · 📗 no livro: faça os exercícios da Unit N e confira no Key (p. 283)   ← só nos modos do livro
 ➡️ Próximo passo sugerido: /english-drill <tópico>
 ```
 
@@ -746,7 +746,7 @@ A professora disse que, estudando todas as unidades deste livro, o aluno fica mu
 
 ### 7a. Trilha do Livro (arquivo de progresso)
 
-Arquivo: `Gramática do Livro\Trilha do Livro.md` (caminho completo na seção 0). Mesmas regras de gravação da seção 5 (data real, edições pontuais, nunca reescrever o arquivo inteiro).
+Arquivo: `3 - Livro de Gramática\Trilha do Livro.md` (caminho completo na seção 0). Mesmas regras de gravação da seção 5 (data real, edições pontuais, nunca reescrever o arquivo inteiro).
 
 Cada unidade é uma linha de tabela: `| 15 | I have done (present perfect 1) | present-perfect | ⬜ | | |` com as colunas **Unit · Tema · Tópico · Status · Última vez · Nota**. Status:
 
@@ -786,7 +786,7 @@ Se o arquivo não existir, crie-o a partir de `references/livro.md` (todas as un
 
 ### 7d. Apostila da unidade (`apostila N` ou ao final da aula)
 
-Arquivo: `Gramática do Livro\Apostilas\Unit NN - <Tema>.md`, onde NN tem 2 ou 3 dígitos (`Unit 07`, `Unit 115`) e `<Tema>` é a coluna Tema de `livro.md`, trocando ` / ` e ` · ` por `, ` e tirando `?` e `:` (ex.: `Unit 16 - just, already, yet`). Assim os links `[[…]]` entre apostilas sempre batem. Modelo de referência: `Apostilas\Unit 15 - I have done (present perfect 1).md`. Siga a mesma estrutura:
+Arquivo: `3 - Livro de Gramática\Apostilas\Unit NN - <Tema>.md`, onde NN tem 2 ou 3 dígitos (`Unit 07`, `Unit 115`) e `<Tema>` é a coluna Tema de `livro.md`, trocando ` / ` e ` · ` por `, ` e tirando `?` e `:` (ex.: `Unit 16 - just, already, yet`). Assim os links `[[…]]` entre apostilas sempre batem. Modelo de referência: `Apostilas\Unit 15 - I have done (present perfect 1).md`. Siga a mesma estrutura:
 
 1. Frontmatter (`tags: [ingles, gramatica, livro]`, `unit`, `topico`, `nivel`) e `Voltar para [[Trilha do Livro]]`.
 2. **Em uma frase** — para que serve, comparando com o português.
@@ -821,7 +821,7 @@ O aluno estuda 7 decks no Anki (pasta `English\Decks\`). O script `scripts/decks
 
 ### 8b. Regras dos decks
 
-- **Não copie as palavras dos decks para o `Vocabulário.md`.** O Anki já cuida da revisão delas. Só entra no Vocabulário uma palavra que o aluno **errou ou não soube nesta sessão** (regras normais da seção 2c e da seção 3, "Erro de vocabulário").
+- **Não copie as palavras dos decks para o `Minhas Palavras.md`.** O Anki já cuida da revisão delas. Só entra no Vocabulário uma palavra que o aluno **errou ou não soube nesta sessão** (regras normais da seção 2c e da seção 3, "Erro de vocabulário").
 - **Erro novo numa carta**: se durante uma sessão você perceber que uma frase dos decks está errada (inglês, tradução ou naturalidade):
   1. Acrescente a correção no `references/decks/revisao.tsv`, na linha da carta (troque o status para `corrigido`, preencha `en`, `pt` e `motivo`, e guarde o original em `orig`). Se a carta não estiver lá, acrescente uma linha nova no mesmo formato.
   2. Rode `node --no-warnings ".claude/skills/english-drill/scripts/decks.mjs" gerar`. Ele refaz os `frases/*.md`, o `dificeis.md`, o `palavras.tsv` e o `correcoes.md` com a correção, e ela continua valendo se o script rodar de novo.

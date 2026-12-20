@@ -116,7 +116,7 @@ def slug(texto):
 
 
 def pasta_nova(nome):
-    base = RAIZ / "English" / "Escuta" / f"{datetime.now():%Y-%m-%d}_{slug(nome)}"
+    base = RAIZ / "English" / "6 - Prática" / "Escuta" / f"{datetime.now():%Y-%m-%d}_{slug(nome)}"
     pasta, i = base, 2
     while pasta.exists():
         pasta, i = base.with_name(f"{base.name}-{i}"), i + 1

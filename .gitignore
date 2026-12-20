@@ -1,14 +1,14 @@
 # Decks do Anki exportados (arquivos grandes, até 171 MB; o GitHub recusa > 100 MB)
-English/Decks/
+English/4 - Vocabulário/Decks do Anki/
 
 # Gravações do modo fala (/english-drill fala)
-English/Fala/*.wav
+English/6 - Prática/Fala/*.wav
 
 # Áudios do modo escuta (/english-drill escuta): episódios baixados são só para estudo pessoal
-English/Escuta/**/*.mp3
-English/Escuta/**/*.wav
-English/Escuta/**/*.m4a
-English/Escuta/**/*.json
+English/6 - Prática/Escuta/**/*.mp3
+English/6 - Prática/Escuta/**/*.wav
+English/6 - Prática/Escuta/**/*.m4a
+English/6 - Prática/Escuta/**/*.json
 
 # Vídeos das aulas de terça (material privado da professora; não subir)
-English/Videos_Aula_ingles_Terca/
+English/2 - Aulas da Professora/Vídeos das Aulas/

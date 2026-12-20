@@ -29,10 +29,17 @@ Voltar para [[00 - Início]]
 > [!tip] Como as peças se encaixam
 > **Word families** ampliam o vocabulário, **collocations** mostram como as palavras se combinam e **chunks** são as frases prontas que você usa na conversa. Estude os três juntos.
 
+## Vídeos
+
+Resumos de vídeos assistidos ficam em `6 - Prática/Resumos de Vídeos/` (use o [[Template - Resumo de Vídeo]]):
+
+- [[Vídeo - Exemplo]] — nota de exemplo, apague ao criar a primeira real
+
 ## Materiais
 
-- Meus erros de inglês, explicados por padrão: [[Padrões de Erro]]
-- Livro da professora (*Essential Grammar in Use*): [[Trilha do Livro]] — progresso das 115 unidades, apostilas em `Gramática do Livro/Apostilas/`
+- Meus erros de inglês, explicados por padrão: [[Padrões de Erro]] · [[Caderno de Erros]] · [[Perfil de Erros]] · [[Minhas Regras]] · [[Minhas Palavras]] · [[Habilidades]]
+- Mapa mental dos erros (se refaz sozinho a cada sessão): `5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf`
+- Livro da professora (*Essential Grammar in Use*): [[Trilha do Livro]] — progresso das 115 unidades, apostilas em `3 - Livro de Gramática/Apostilas/`
 - Aulas de terça com a professora (organizadas e corrigidas): [[Resumo das Aulas de Terça]] — treinar com `/english-drill aula`
 - Planilha com 1000 chunks: [[1000 Chunks de Inglês.xlsx]]
 - Prática de listening com conteúdo nativo: [Vídeos em Inglês - How to Get Rich](obsidian://open?vault=Empreendedorismo&file=V%C3%ADdeos%20em%20Ingl%C3%AAs%20-%20How%20to%20Get%20Rich)

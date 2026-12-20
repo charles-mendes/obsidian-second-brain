@@ -1,3 +1,9 @@
+---
+tags:
+  - ingles
+  - erros
+---
+
 # Perfil de Erros — Inglês
 
 Mantido pela skill /english-drill. Ela **lê** este arquivo no início de cada sessão e **atualiza** no fim.
@@ -23,7 +29,7 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 | 12 | **Não sabe o passado do irregular** (chuta outra família ou deixa no presente) | *take → **taught*** · *wake → **wook*** · *This morning I **take** a shower* | 6 | 3 |
 | 6 | **she/he para coisas** | *the meeting… **she** began* · *the class… **she** began* | 3 | 2 |
 | 7 | **Artigo/plural com tempo** | *on **the** Saturday* (2× — não vê o "the" ao corrigir) · *every single day**s*** | 3 | 2 |
-| 14 | **There is/are dito com *exist*, *have* ou *will be*** | *in this place, **existing** a lot of things* Â· *in the internet **have** a lot of site* Â· *my company **will be** a party* (visto nas aulas de terÃ§a) | 6 | 1 |
+| 14 | **There is/are dito com *exist*, *have* ou *will be*** | *in this place, **existing** a lot of things* · *in the internet **have** a lot of site* · *my company **will be** a party* (visto nas aulas de terça) | 6 | 1 |
 
 ## Candidatos a padrão (#novo)
 

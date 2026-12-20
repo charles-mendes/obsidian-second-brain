@@ -303,7 +303,7 @@ def executar(resultado):
     p.add_argument("--max", type=float, default=180, help="duração máxima em segundos")
     p.add_argument("--silencio", type=float, default=2.5, help="silêncio que encerra")
     p.add_argument("--modelo", default="small.en")
-    p.add_argument("--saida", type=Path, default=RAIZ / "English" / "Fala")
+    p.add_argument("--saida", type=Path, default=RAIZ / "English" / "6 - Prática" / "Fala")
     args = p.parse_args()
     args.max = max(1, min(args.max, MAX_LIMITE))
     resultado["esperado"] = args.esperado

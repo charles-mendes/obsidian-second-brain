@@ -162,7 +162,7 @@ Treinar: `/english-drill prepositions`
 
 ✅ *The **meeting** was at 10.* · *A **player** shot me.*
 
-Treinar: `/english-drill review` (e o [[Vocabulário]])
+Treinar: `/english-drill review` (e o [[Minhas Palavras]])
 
 ### Meus erros
 <!-- erros:p5 -->
