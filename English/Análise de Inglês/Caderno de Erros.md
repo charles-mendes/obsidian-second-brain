@@ -4,7 +4,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: do-does-did (desde 2026-12-20)
-Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ · fala ⬜
+Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou na 3/5) · fala ⬜
 
 ## Histórico de sessões
 
@@ -41,6 +41,7 @@ Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ · fala ⬜
 | 2026-12-08 | escuta (modals, parou na 1, antes do ditado) | 0 | 0 |
 | 2026-12-08 | dia (modals) (parou na 3) | 1 | 3 |
 | 2026-12-08 | dia (modals) (continuação, fim do bloco 1) | 1 | 4 |
+| 2026-12-20 | dia (do-does-did) (parou na 3, bloco 1) | 0 | 2 |
 
 ## Erros para revisar
 
