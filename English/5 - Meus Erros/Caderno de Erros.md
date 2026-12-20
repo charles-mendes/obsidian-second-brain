@@ -10,7 +10,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: do-does-did (desde 2026-12-20)
-Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou no tópico 2/5) · fala ⬜
+Plano do dia: 2026-12-20 · escuta ⬜ · revisão ✅ · fala ⬜
 
 ## Histórico de sessões
 
@@ -47,7 +47,7 @@ Plano do dia: 2026-12-20 · escuta ⬜ · revisão ⬜ (parou no tópico 2/5) ·
 | 2026-12-08 | escuta (modals, parou na 1, antes do ditado) | 0 | 0 |
 | 2026-12-08 | dia (modals) (parou na 3) | 1 | 3 |
 | 2026-12-08 | dia (modals) (continuação, fim do bloco 1) | 1 | 4 |
-| 2026-12-20 | dia (do-does-did) (parou no tópico 2/5, bloco 1) | 2 | 6 |
+| 2026-12-20 | dia (do-does-did) (bloco 1) | 2 | 10 |
 
 ## Erros para revisar
 
@@ -60,24 +60,25 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 - [ ] #p11 · pay · **gramática** — ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch / I lost to paid the water bill → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch / I forgot to pay the water bill — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot) (2026-11-29) ×8 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · bill · **vocabulário** — ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water (2026-11-23) ×5 · caixa 3 · revisar 2026-12-27
 - [ ] #p4 · to · **preposições** — ❌ I went at office / I went at the bank / I went the bank / she went the church → ✅ I went to the office / I went to the bank / she goes to church — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church (2026-11-23) ×9 · caixa 1 · revisar 2026-12-09
-- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied / My sister usually take a bus, but yesterday she driven → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study / My sister usually takes the bus, but yesterday she drove — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×8 · caixa 1 · revisar 2026-12-21
+- [ ] #p10 #p9 · usually · **present-past** — ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied / My sister usually take a bus, but yesterday she driven / she doesn't work…, but she works yesterday → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study / My sister usually takes the bus, but yesterday she drove / …but she worked yesterday — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s (2026-11-23) ×9 · caixa 1 · revisar 2026-12-21
 - [ ] #p4 · home · **preposições** — ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house (2026-11-23) ×6 · caixa 3 · revisar 2026-12-27
 - [ ] #p9 · works · **present-past** — ❌ Usually I works / I usually plays / Marcos usually go → ✅ I usually work / I usually play / Marcos usually goes — 💡 -s só com he/she/it; usually fica entre sujeito e verbo (2026-11-23) ×4 · caixa 1 · revisar 2026-12-21
 - [ ] #p1 #p2 · cost · **irregular** — ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed (2026-11-23) ×3 · caixa 2 · revisar 2026-12-09
 - [ ] #p3 #p12 · take · **irregular** — ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho (2026-11-27) ×3 · caixa 3 · revisar 2026-12-13
 - [ ] #p5 · meeting · **vocabulário** — ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet (2026-11-24) ×5 · caixa 1 · revisar 2026-12-09
-- [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked / Marcos didn't going / Is Marcos's wife paid the bill? → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays / Marcos didn't go / Did Marcos's wife pay the bill? — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×6 · caixa 1 · revisar 2026-12-21
+- [ ] #p9 #p11 · does · **do-does-did** — ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked / Marcos didn't going / Is Marcos's wife paid the bill? / Marcos doesn't works…, but he don't stay → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays / Marcos didn't go / Did Marcos's wife pay the bill? / Marcos doesn't work…, but he doesn't stay — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base (2026-12-02) ×7 · caixa 1 · revisar 2026-12-21
 - [ ] #p11 · can · **modals** — ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) (2026-12-03) ×7 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · a · **articles** — ❌ I'm software developer / My sister is teacher / I'm developer / My wife is nurse → ✅ I'm a software developer / My sister is a teacher / I'm a developer / My wife is a nurse — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") (2026-12-02) ×5 · caixa 1 · revisar 2026-12-09
 - [ ] #p11 · would · **modals** — ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) (2026-12-03) ×5 · caixa 1 · revisar 2026-12-09
 - [ ] #p8 · church · **naturalidade** — ❌ I visited my church / went to the church / she went the church → ✅ I went to church / went to church / she goes to church — 💡 para quem frequenta: go to church, sem my/the/a (2026-11-23) ×4 · caixa 1 · revisar 2026-12-09
-- [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · caixa 2 · revisar 2026-12-11
 - [ ] #p8 · well · **adverbs** — ❌ cook very good / cooking very good → ✅ cook very well / cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) (2026-12-07) ×2 · caixa 1 · revisar 2026-12-09
+- [ ] #p4 · on · **prepositions** — ❌ In Mondays… In Tuesdays / at Sundays → ✅ On Mondays… On Tuesdays / on Sundays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora (2026-06-23) ×2 · caixa 1 · revisar 2026-12-21
 
 ## Fila de espera
 
 Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
 
+- [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · fila
 - [ ] #p8 · have to · **modals** — ❌ I have that work tomorrow / I have that paid the lunch → ✅ I have to work tomorrow / I have to pay for lunch — 💡 "tenho que" = have to (não "have that"); he/she → has to; depois de to, verbo base; negativa don't have to = não precisa (2026-12-06) ×2 · fila
 - [ ] #p11 · will · **future** — ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base (2026-12-02) ×2 · fila
 - [ ] #p9 #p11 · want · **verb-patterns** — ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) (2026-12-03) ×2 · fila
@@ -88,7 +89,6 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p5 · bill · **vocabulário** — ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir (2026-11-23) ×2 · fila
 - [ ] #p8 · morning · **naturalidade** — ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight (2026-11-30) ×2 · fila
 - [ ] #p13 · going · **continuous** — ❌ On Tuesdays I going to my English class → ✅ On Tuesdays I go to my English class — 💡 -ing nunca vem sozinho (precisa de am/is/are); e rotina (on Tuesdays) = present simple: I go (2026-06-23) · fila
-- [ ] #p4 · on · **prepositions** — ❌ In Mondays… In Tuesdays → ✅ On Mondays… On Tuesdays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora (2026-06-23) · fila
 - [ ] #p8 · very · **adverbs** — ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) (2026-06-23) · fila
 - [ ] #p2 #p3 · think · **irregular** — ❌ My boss thinked / took the project was ready → ✅ My boss thought the project was ready — 💡 think → thought (família -ought); não confundir com took (take) (2026-11-23) · fila
 - [ ] #p2 · teach · **irregular** — ❌ He teached English → ✅ He taught English — 💡 família -ought/-aught: think/thought, teach/taught, buy/bought, bring/brought, catch/caught (2026-11-23) · fila
@@ -167,6 +167,7 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #novo · yet · **present-perfect** — ❌ I never find these things / Didn't buy yet → ✅ I've never found these things / I haven't bought it yet — 💡 experiência até agora e "ainda não" = have/has + particípio (aulas de terça) (2026-12-20) ×4 · fila
 - [ ] #novo · easier · **comparatives** — ❌ more easy / warmer (esqueceu) → ✅ easier / It's warmer than… — 💡 adjetivo curto = -er (easier, warmer); more só com adjetivo longo (more difficult) (aulas de terça) (2026-12-20) ×3 · fila
 - [ ] #novo · an · **articles** — ❌ I paid a electricity bill → ✅ I paid an electricity bill — 💡 an antes de som de vogal (an electricity bill, an hour); a antes de som de consoante (2026-12-20) · fila
+- [ ] #p8 · my · **naturalidade** — ❌ I drove to my work / The my wife doesn't work → ✅ I drove to work / My wife doesn't work — 💡 lugar de rotina sem my/the (go to work, go to school); the e my nunca juntos (2026-12-20) · fila
 
 ## Pronúncia
 
