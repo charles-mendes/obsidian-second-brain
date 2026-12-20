@@ -154,6 +154,10 @@ Objetivo: para o dia com pouco tempo, uma sessão que o aluno **termina**. Const
 - Zere a sequência depois de cada mudança de nível. Não passe do nível 3 nem desça do 1. Um sinal de cansaço também baixa um nível (seção 3c), mas **o mesmo erro nunca baixa dois**.
 - Só as questões que contam na nota entram na sequência (⚡ e volta-surpresa não).
 
+**Mini-história (contexto no lugar de frases soltas)**: nas sessões de revisão (bloco 1 do plano do dia, `curto`, `mix`, `review`), abra com **uma cena de 4 a 5 frases** (o dia de ontem de uma pessoa, uma ida ao mercado, uma reunião), escrita com o vocabulário que o aluno já tem. As questões saem **dessa cena** ("na história, o que ela fez depois do café?"), e dá para misturar na mesma cena erros de padrões diferentes (ex.: #p9 + #p10 + #p4), em vez de agrupar por padrão. Uma cena serve para ~5 questões; troque de cena no meio da sessão. Itens do Caderno entram **reescritos dentro da cena**, nunca a frase antiga. Se a questão ficar forçada, use uma frase solta.
+
+**Nunca repita o mesmo tipo de questão duas vezes seguidas** e, em cada 5 questões, use pelo menos 3 tipos diferentes.
+
 Varie os tipos de questão ao longo da sessão:
 
 - **Completar lacuna**: `She ___ (go) to school yesterday.`
@@ -161,6 +165,9 @@ Varie os tipos de questão ao longo da sessão:
 - **Corrigir o erro**: `Encontre o erro: "He don't like coffee."`
 - **Transformar**: `Passe para o passado / negativa / pergunta: "They play soccer."`
 - **Escolha**: `a / an / the: "I saw ___ elephant at ___ zoo."`
+- **Duas verdades e uma mentira**: 3 frases sobre a cena, uma errada; o aluno acha a errada e conserta.
+- **Completar o diálogo**: `A: What did you do yesterday? B: I ___ (go) to the bank and ___ (pay) the bill.`
+- **Pergunta sobre a vida dele**: uma pergunta curta em inglês que ele responde com 1 frase usando o ponto treinado.
 - **Produção livre** (1 a cada ~5 questões): `Escreva uma frase sobre o que você fez ontem usando um verbo irregular.`
 
 Use frases do dia a dia de um adulto brasileiro: trabalho, família, igreja, programação, negócios, comida, viagens. Prefira o vocabulário e os temas que a professora já deu (`references/aulas.md`: rotina, emoções, família, profissões, esportes). Mostre o número da questão: `Questão 3/10`.
@@ -234,7 +241,7 @@ O aluno só chama a skill e **você decide** o que ele estuda: **3 blocos de ~20
 
 | Bloco | O que treina | O que fazer (~20 min) |
 |---|---|---|
-| 1. Revisão | erros e tópico da semana | até 3 flashes de palavras vencidas → ~5 questões do caderno (vencidos, agrupados por padrão como no `review`; sem vencidos, os de maior ×N) → ~5 do tópico da semana (seção 1b), com a regra em 2 linhas |
+| 1. Revisão | erros e tópico da semana | até 3 flashes de palavras vencidas → ~5 questões do caderno (vencidos, agrupados por padrão como no `review`; sem vencidos, os de maior ×N) → ~5 do tópico da semana (seção 1b), com a regra em 2 linhas. **As ~10 questões saem de 1 ou 2 mini-histórias** (seção 2) e variam de tipo |
 | 2. Entender | 👂 `escuta` **ou** 📖 `texto` | `escuta`: o fluxo da seção 2h (sobrando tempo, ditado dos itens `#escuta`) · `texto`: 2 textos curtos, 5 perguntas (seção 2f) |
 | 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: o fluxo da seção 2g · escrita: ~6 perguntas de `conversa` (seção 2d) + 3 frases sobre o dia (como no `diary`) |
 
@@ -497,7 +504,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
    - **Consertou** → "sabia, mas escapou": elogie, ensine o hábito **revisar antes de enviar** ligado ao padrão (#p1 "conte os verbos" · #p11 "o que vem depois de to/can/did?") e **pare aqui**, sem passos 2 a 4.
    - **Não consertou** → "faltou a regra": mostre a correção no formato da seção 3 e siga. Se consertou o erro principal e errou outro, vale "consertou" e o outro só é corrigido.
 2. **Explicar**: `🧠 Com as suas palavras, em 1 linha: qual é a regra?` Corrija ou complete a explicação do aluno.
-3. **Relâmpago** (só no completo): 3 micro-questões sobre **só esse ponto**, uma por vez, mostrando `⚡ 1/3`: (a) certo ou errado? (b) completar (c) uma frase sua, sobre a sua vida. Na **sessão curta**, só 2: (a) e (c).
+3. **Relâmpago** (só no completo): **1 micro-questão** sobre só esse ponto, mostrando `⚡`: **uma frase sua**, sobre a sua vida, usando a regra (não é a mesma frase do erro). Se vier errada, dê 1 pista e aceite 1 nova tentativa, sem abrir outro ciclo. Não faça as micro-questões "certo ou errado?" e "completar": repetiam a frase e cansavam. Vale também na **sessão curta**.
 4. **Volta-surpresa** (só no completo): 2 ou 3 questões depois, **sem avisar**, uma questão nova com o mesmo ponto misturado a outro assunto. É extra: não leva número. Se a sessão for acabar antes, faça antes do resumo.
 
 ### Nota e gravação
@@ -510,7 +517,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
     - 🧠 Minha regra: depois de can vem o verbo puro, sem -ed.
     - ✍️ Minha frase: I can play with my son tonight.
   ```
-  A regra é com as **palavras do aluno**, corrigidas se preciso; a frase é a do ⚡ (c), corrigida. Erro `#novo` vai em `## Sem padrão (#novo)`. Se o arquivo não existir, crie com `# Minhas Regras — Inglês` e uma linha: `Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras e uma frase minha. Padrões em [[Padrões de Erro]].`
+  A regra é com as **palavras do aluno**, corrigidas se preciso; a frase é a do ⚡, corrigida. Erro `#novo` vai em `## Sem padrão (#novo)`. Se o arquivo não existir, crie com `# Minhas Regras — Inglês` e uma linha: `Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras e uma frase minha. Padrões em [[Padrões de Erro]].`
 
 ## 3c. Sinais de cansaço (todos os modos, principalmente o plano do dia)
 
