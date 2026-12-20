@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Marketing Digital/Untitled.md",
+                "file": "Projetos/Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 422.3000183105469
   },
   "right": {
     "id": "d2d78cd8197ab1ab",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "Projetos/Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "Projetos/Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -170,12 +170,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -190,10 +190,13 @@
   },
   "active": "0196a4a81d0c0e9f",
   "lastOpenFiles": [
-    "Marketing Digital/Guia Completo de Marketing Digital de Conteúdo.md",
-    "Marketing Digital/Untitled.md",
-    "Construir Empresa/Empresa IA First.md",
+    "Projetos/Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027.md.tmp.5696.9750f0f8708a",
+    "Projetos/Plataforma de Edição de Vídeo por IA.md",
+    "Projetos/Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027.md",
     "Construir Empresa/Competências para Construir uma Empresa de Milhões.md",
+    "Marketing Digital/Untitled.md",
+    "Marketing Digital/Guia Completo de Marketing Digital de Conteúdo.md",
+    "Construir Empresa/Empresa IA First.md",
     "Fundamentos/Mentalidade e Comunicação.md",
     "Mapa - Empreendedorismo.md",
     "00 - Início.md",
@@ -211,7 +214,6 @@
     "Riqueza/Finanças Pessoais na Prática.md.tmp.6124.ec47e889b29d",
     "Anexos/Imagens/Download_+Lista+completa+de+atividades+do+curso+de+Marketing+Digital.pdf",
     "Marketing Digital/Bem-vindos ao Curso!.md",
-    "Projetos/Plataforma de Edição de Vídeo por IA.md",
     "Marketing Digital",
     "Referências/Vídeos em Inglês - How to Get Rich.md",
     "Referências/Vídeos - Como Ficar Rico.md",
@@ -225,8 +227,6 @@
     "Templates/Template - Resumo de Vídeo.md",
     "Templates/Template - Livro.md",
     "Templates",
-    "Riqueza/Construtores de Patrimônio.md",
-    "Welcome.md",
-    "02 - Empreendedorismo/Riqueza/Criadores de Riqueza.md"
+    "Riqueza/Construtores de Patrimônio.md"
   ]
 }

@@ -712,6 +712,8 @@ Arquivo: `English/Análise de Inglês/Perfil de Erros.md` (nunca o `SKILL.md`).
    - **Ao mudar**: edite Nível e Evidência na tabela `## Níveis`, acrescente uma linha em `## Histórico de mudanças` (data real, habilidade, de, para, motivo), atualize `Última atualização` e rode `node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs` a partir da raiz. Escreva uma linha no resumo final: `🕸️ Octógono: Escrita A2 → A2+ (motivo curto).`
    - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
+10. **Constância** (`English/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode também quando a sessão parar no meio (qualquer sessão conta como dia cumprido). Escreva no resumo final a linha que o script imprimir: `🔥 Constância: 3/5 dias · sequência 3.` Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
+
 No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
 
 ## 6. Resumo final

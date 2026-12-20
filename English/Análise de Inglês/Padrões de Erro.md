@@ -19,12 +19,12 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 <!-- resumo -->
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
-| [[#Padrão 8 — Calcos do português]] | 25 | 0 | 38 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 12 | 0 | 35 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 9 | 0 | 28 |
-| [[#Padrão 4 — Preposição com lugar e movimento]] | 8 | 0 | 25 |
+| [[#Padrão 8 — Calcos do português]] | 36 | 0 | 53 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 38 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 10 | 0 | 30 |
+| [[#Padrão 4 — Preposição com lugar e movimento]] | 10 | 0 | 27 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 9 | 0 | 26 |
 | [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 13 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 7 | 0 | 20 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
@@ -32,7 +32,8 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 13 — Monta errado o -ing]] | 3 | 0 | 3 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 3 |
-| [[#Candidatos a padrão (#novo)]] | 5 | 0 | 6 |
+| [[#Padrão 14 — There is / there are dito com exist, have ou will be]] | 1 | 0 | 6 |
+| [[#Candidatos a padrão (#novo)]] | 7 | 0 | 13 |
 <!-- /resumo -->
 
 ---
@@ -142,6 +143,8 @@ Treinar: `/english-drill prepositions`
 - 🔄 ❌ they want go to there → ✅ they want to go there — 💡 there (lá) e home não levam to: go there, go home (visto em aula) · *prepositions* · desde 2026-12-03 · na fila
 - 🔄 ❌ I take pride at my work → ✅ I take pride in my work — 💡 take pride in = ter orgulho de; expressão fixa, depois de pride vem in · *preposições* · desde 2026-12-07 · na fila
 - 🔄 ❌ We meet for dinner on the evening → ✅ ...in the evening — 💡 parte do dia = in (in the morning/afternoon/evening); at night; dia da semana = on · *preposições* · desde 2026-12-07 · na fila
+- 🔄 ❌ I stay my home → ✅ I stay at home — 💡 ficar em casa = stay at home / stay home (aulas de terça) · *prepositions* · desde 2026-12-20 · na fila
+- 🔄 ❌ on the afternoon → ✅ in the afternoon — 💡 parte do dia = in (in the morning/afternoon/evening); at night (aulas de terça) · *prepositions* · desde 2026-12-20 · na fila
 <!-- /erros:p4 -->
 
 ---
@@ -241,8 +244,11 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ bill of light / bill of water / The account of water → ✅ electricity bill / water bill / The water bill — 💡 tipo da conta vem antes: phone bill, water bill; "light bill" também vale (EUA); water bill, não bill of water · *vocabulário* · desde 2026-11-23 ×5 · caixa 2
 - 🔄 ❌ I'm software developer / My sister is teacher / I'm developer / My wife is nurse → ✅ I'm a software developer / My sister is a teacher / I'm a developer / My wife is a nurse — 💡 profissão leva a/an, mesmo sem artigo no português ("sou desenvolvedor") · *articles* · desde 2026-12-02 ×5 · caixa 1
 - 🔄 ❌ I visited my church / went to the church / she went the church → ✅ I went to church / went to church / she goes to church — 💡 para quem frequenta: go to church, sem my/the/a · *naturalidade* · desde 2026-11-23 ×4 · caixa 1
+- 🔄 ❌ I travel in Santa Catarina / my travel to France → ✅ I went to Santa Catarina / my trip to France — 💡 viajar (ir a um lugar) = go to / go on a trip; travel é o verbo geral; uma viagem = trip (aulas de terça) · *vocabulário* · desde 2026-12-20 ×3 · na fila
 - 🔄 ❌ cook very good / cooking very good → ✅ cook very well / cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) · *adverbs* · desde 2026-12-07 ×2 · caixa 1
 - 🔄 ❌ Today early I took a shower → ✅ This morning I took a shower — 💡 hoje de manhã = this morning; hoje à tarde = this afternoon; hoje à noite = tonight · *naturalidade* · desde 2026-11-30 ×2 · na fila
+- 🔄 ❌ I returned it three times / return to the gym → ✅ I went back three times / go back to the gym — 💡 voltar (a um lugar) = go back / come back; return = devolver (aulas de terça) · *vocabulário* · desde 2026-12-20 ×2 · na fila
+- 🔄 ❌ many youngs → ✅ many young people — 💡 young é adjetivo, não ganha -s; "os jovens" = young people (aulas de terça) · *plurals* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · na fila
 - 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · na fila
 - 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · na fila
@@ -263,6 +269,14 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ know the Canada → ✅ visit Canada — 💡 conhecer um lugar = visit; know é para pessoas que já conhece e coisas que sabe · *naturalidade* · desde 2026-12-07 · na fila
 - 🔄 ❌ the Canada → ✅ Canada — 💡 nome de país vem sem the (Canada, Brazil) · *articles* · desde 2026-12-07 · na fila
 - 🔄 ❌ because have to wake up → ✅ because you have to wake up — 💡 em inglês cada verbo precisa de sujeito; não dá para esconder como no português · *naturalidade* · desde 2026-12-08 · na fila
+- 🔄 ❌ I don't have a custom in it → ✅ I'm not used to it / I don't usually — 💡 costume = be used to / usually; custom = tradição de um povo (aulas de terça) · *vocabulário* · desde 2026-12-20 · na fila
+- 🔄 ❌ I put my children in the school → ✅ I send my children to school — 💡 colocar o filho na escola = send to school / enroll; put = pôr um objeto (aulas de terça) · *vocabulário* · desde 2026-12-20 · na fila
+- 🔄 ❌ I passed two weeks → ✅ I spent two weeks — 💡 passar tempo = spend time; pass = passar por/entregar (aulas de terça) · *vocabulário* · desde 2026-12-20 · na fila
+- 🔄 ❌ my object → ✅ my goal — 💡 objetivo = goal; object = objeto (coisa) (aulas de terça) · *vocabulário* · desde 2026-12-20 · na fila
+- 🔄 ❌ it's not scale → ✅ it doesn't scale — 💡 scale é verbo aqui (escalar): it scales / it doesn't scale (aulas de terça) · *gramática* · desde 2026-12-20 · na fila
+- 🔄 ❌ a lot of important → ✅ very important — 💡 "muito" antes de adjetivo = very; a lot of é só com substantivo (a lot of money) (aulas de terça) · *gramática* · desde 2026-12-20 · na fila
+- 🔄 ❌ I don't have a time → ✅ I don't have time — 💡 time (tempo, em geral) não leva a; a time = uma vez (aulas de terça) · *articles* · desde 2026-12-20 · na fila
+- 🔄 ❌ farm of my manager → ✅ my manager's farm — 💡 posse de pessoa = 's antes do objeto, não "of" (aulas de terça) · *possessives* · desde 2026-12-20 · na fila
 <!-- /erros:p8 -->
 
 ---
@@ -290,6 +304,7 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 11
 - 🔄 ❌ Usually I works / I usually plays → ✅ I usually work / I usually play — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×3 · caixa 3
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 11
+- 🔄 ❌ my teeth is → ✅ my teeth are / the HR doesn't return — 💡 teeth é plural (are); HR é singular (doesn't) (aulas de terça) · *be-have* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 11
 - 🔄 ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) · *present-past* · desde 2026-12-03 · na fila
 - 🔄 ❌ She need to take → ✅ She needs to take — 💡 she → needs; o -s vai no 1º verbo, depois de to fica a base (visto em aula) · *present-past* · desde 2026-12-03 · na fila
@@ -321,6 +336,8 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 <!-- erros:p10 -->
 - 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01 e 2026-12-06: orderer) · *present-past* · desde 2026-11-27 ×8 · caixa 2 · também padrão 9
 - 🔄 ❌ Yesterday he brought…, but he usually brought / My boss drove to work, but I usually took the bus / Yesterday I bought bread, but usually I bought cake / he usually arrive / usually to arrive / on Sundays I studied → ✅ …but he usually brings / My boss drives to work, but I usually take the bus / …but I usually buy cake / he usually arrives / on Sundays I study — 💡 cada verbo segue a SUA palavra de tempo: usually = rotina = presente; he/she → -s · *present-past* · desde 2026-11-23 ×7 · caixa 2 · também padrão 9
+- 🔄 ❌ I don't went / The woman don't buy → ✅ I didn't go / The woman didn't buy — 💡 passado negativo = didn't + verbo base; don't é presente (aulas de terça) · *do-does-did* · desde 2026-12-20 ×3 · na fila · também padrão 11
+- 🔄 ❌ Last Sunday I work all day → ✅ Last Sunday I worked all day — 💡 last Sunday = passado → -ed no verbo (aulas de terça) · *present-past* · desde 2026-12-20 ×3 · na fila
 - 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · na fila
 - 🔄 ❌ The bill of water arrive yesterday → ✅ The water bill arrived yesterday — 💡 yesterday = passado, mesmo com um verbo só: arrive → arrived · *present-past* · desde 2026-12-01 · na fila
 - 🔄 ❌ I will going to church every Sunday, but today I stay at home → ✅ I go to church every Sunday, but today I'm staying at home — 💡 every Sunday = rotina = presente simples; today (temporário) = am/is/are + -ing · *continuous* · desde 2026-12-02 · na fila
@@ -351,6 +368,7 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 - 🔄 ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×7 · caixa 1
 - 🔄 ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×5 · caixa 1
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×4 · caixa 2 · também padrão 9
+- 🔄 ❌ I don't went / The woman don't buy → ✅ I didn't go / The woman didn't buy — 💡 passado negativo = didn't + verbo base; don't é presente (aulas de terça) · *do-does-did* · desde 2026-12-20 ×3 · na fila · também padrão 10
 - 🔄 ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base · *modals* · desde 2026-12-01 ×2 · caixa 2
 - 🔄 ❌ I will going / I will to the bank → ✅ I will go / I will go to the bank — 💡 depois de will, forma base · *future* · desde 2026-12-02 ×2 · na fila
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 9
@@ -413,11 +431,37 @@ Treinar: `/english-drill continuous`
 
 ---
 
+## Padrão 14 — There is / there are dito com exist, have ou will be
+
+> [!question] O que é
+> Para dizer "há / existe / tem" (algo em um lugar), você usa *exist*, *have* ou *will be* como sujeito: *in this place, **existing** a lot of things* · *in the internet **have** a lot of site* · *my company **will be** a party*. Em inglês, esse "há" é sempre ***there is / there are***.
+
+**Por que acontece:** em português "tem" e "existe" funcionam sem sujeito (*Tem muita coisa aqui*). Em inglês toda frase precisa de sujeito, e o sujeito "vazio" é ***there***.
+
+**Como consertar:**
+- Um só: ***There is** a good site.* · Vários: ***There are** a lot of sites.*
+- Futuro: ***There will be** a party.* · Passado: ***There was** / **There were**…*
+- Pergunta: ***Is there** a site that…?* · ***Are there** many people?*
+- *Have* é para quem possui: *I **have** a car*. Lugar com coisas = *there is/are*.
+
+✅ ***There are** a lot of things to do in this city, and **there is** a great site to learn English.*
+
+Treinar: `/english-drill semana there-it`
+
+### Meus erros
+<!-- erros:p14 -->
+- 🔄 ❌ in this place, existing a lot of things / in the internet have a lot of site / my company will be a party → ✅ there are a lot of things / there are a lot of sites / there will be a party — 💡 "há/existe/tem" = there is (singular) / there are (plural); exist, have e will be não servem (visto nas aulas de terça) · *there-it* · desde 2026-12-20 ×6 · na fila
+<!-- /erros:p14 -->
+
+---
+
 ## Candidatos a padrão (#novo)
 
 Erros que ainda não se encaixam num padrão acima. Quando uma mesma ideia aparecer **3 vezes**, ela vira um padrão novo, com explicação própria.
 
 <!-- erros:novo -->
+- 🔄 ❌ I never find these things / Didn't buy yet → ✅ I've never found these things / I haven't bought it yet — 💡 experiência até agora e "ainda não" = have/has + particípio (aulas de terça) · *present-perfect* · desde 2026-12-20 ×4 · na fila
+- 🔄 ❌ more easy / warmer (esqueceu) → ✅ easier / It's warmer than… — 💡 adjetivo curto = -er (easier, warmer); more só com adjetivo longo (more difficult) (aulas de terça) · *comparatives* · desde 2026-12-20 ×3 · na fila
 - 🔄 ❌ ...and back to home / ...and back → ✅ ...and got back home — 💡 back não é verbo: precisa de got back / came back / went back; depois de to vem a forma base e home fica sem to · *story* · desde 2026-12-06 ×2 · na fila
 - 🔄 ❌ an American players → ✅ an American player — 💡 a/an só com singular · *articles* · desde 2026-11-29 · na fila
 - 🔄 ❌ People is very difficult → ✅ People are very difficult — 💡 people = plural (pessoas) → are; o singular é person (visto em aula) · *be-have* · desde 2026-12-03 · na fila

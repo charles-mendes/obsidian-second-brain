@@ -140,6 +140,25 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p10 · goes · **present-past** — ❌ she went the church on Sundays → ✅ she goes to church on Sundays — 💡 on Sundays = aos domingos = rotina = presente; he/she → goes (2026-12-08) · fila
 - [ ] #p8 · you · **naturalidade** — ❌ because have to wake up → ✅ because you have to wake up — 💡 em inglês cada verbo precisa de sujeito; não dá para esconder como no português (2026-12-08) · fila
 - [ ] #p10 · could · **modals** — ❌ I can't sleep yesterday → ✅ I couldn't sleep yesterday — 💡 passado de can = could; não consegui = couldn't (2026-12-08) · fila
+- [ ] #p14 · there · **there-it** — ❌ in this place, existing a lot of things / in the internet have a lot of site / my company will be a party → ✅ there are a lot of things / there are a lot of sites / there will be a party — 💡 "há/existe/tem" = there is (singular) / there are (plural); exist, have e will be não servem (visto nas aulas de terça) (2026-12-20) ×6 · fila
+- [ ] #p8 · travel · **vocabulário** — ❌ I travel in Santa Catarina / my travel to France → ✅ I went to Santa Catarina / my trip to France — 💡 viajar (ir a um lugar) = go to / go on a trip; travel é o verbo geral; uma viagem = trip (aulas de terça) (2026-12-20) ×3 · fila
+- [ ] #p8 · custom · **vocabulário** — ❌ I don't have a custom in it → ✅ I'm not used to it / I don't usually — 💡 costume = be used to / usually; custom = tradição de um povo (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · put · **vocabulário** — ❌ I put my children in the school → ✅ I send my children to school — 💡 colocar o filho na escola = send to school / enroll; put = pôr um objeto (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · pass · **vocabulário** — ❌ I passed two weeks → ✅ I spent two weeks — 💡 passar tempo = spend time; pass = passar por/entregar (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · return · **vocabulário** — ❌ I returned it three times / return to the gym → ✅ I went back three times / go back to the gym — 💡 voltar (a um lugar) = go back / come back; return = devolver (aulas de terça) (2026-12-20) ×2 · fila
+- [ ] #p8 · goal · **vocabulário** — ❌ my object → ✅ my goal — 💡 objetivo = goal; object = objeto (coisa) (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · scale · **gramática** — ❌ it's not scale → ✅ it doesn't scale — 💡 scale é verbo aqui (escalar): it scales / it doesn't scale (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · important · **gramática** — ❌ a lot of important → ✅ very important — 💡 "muito" antes de adjetivo = very; a lot of é só com substantivo (a lot of money) (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · time · **articles** — ❌ I don't have a time → ✅ I don't have time — 💡 time (tempo, em geral) não leva a; a time = uma vez (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · young · **plurals** — ❌ many youngs → ✅ many young people — 💡 young é adjetivo, não ganha -s; "os jovens" = young people (aulas de terça) (2026-12-20) ×2 · fila
+- [ ] #p11 #p10 · didn't · **do-does-did** — ❌ I don't went / The woman don't buy → ✅ I didn't go / The woman didn't buy — 💡 passado negativo = didn't + verbo base; don't é presente (aulas de terça) (2026-12-20) ×3 · fila
+- [ ] #p10 · work · **present-past** — ❌ Last Sunday I work all day → ✅ Last Sunday I worked all day — 💡 last Sunday = passado → -ed no verbo (aulas de terça) (2026-12-20) ×3 · fila
+- [ ] #p4 · stay · **prepositions** — ❌ I stay my home → ✅ I stay at home — 💡 ficar em casa = stay at home / stay home (aulas de terça) (2026-12-20) · fila
+- [ ] #p4 · afternoon · **prepositions** — ❌ on the afternoon → ✅ in the afternoon — 💡 parte do dia = in (in the morning/afternoon/evening); at night (aulas de terça) (2026-12-20) · fila
+- [ ] #p8 · manager · **possessives** — ❌ farm of my manager → ✅ my manager's farm — 💡 posse de pessoa = 's antes do objeto, não "of" (aulas de terça) (2026-12-20) · fila
+- [ ] #p9 · teeth · **be-have** — ❌ my teeth is → ✅ my teeth are / the HR doesn't return — 💡 teeth é plural (are); HR é singular (doesn't) (aulas de terça) (2026-12-20) ×2 · fila
+- [ ] #novo · yet · **present-perfect** — ❌ I never find these things / Didn't buy yet → ✅ I've never found these things / I haven't bought it yet — 💡 experiência até agora e "ainda não" = have/has + particípio (aulas de terça) (2026-12-20) ×4 · fila
+- [ ] #novo · easier · **comparatives** — ❌ more easy / warmer (esqueceu) → ✅ easier / It's warmer than… — 💡 adjetivo curto = -er (easier, warmer); more só com adjetivo longo (more difficult) (aulas de terça) (2026-12-20) ×3 · fila
 
 ## Pronúncia
 

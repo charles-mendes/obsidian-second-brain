@@ -39,6 +39,24 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] bake (bêik) = assar (no forno) · ex.: I can't bake cookies. · aprendida 2026-12-07 · caixa 1 · revisar 2026-12-08
 - [ ] forget (fâr-GUÉT) = esquecer (passado: forgot; ≠ lose, lúuz = perder, passado lost) · ex.: I forgot my keys. · aprendida 2026-12-08 · caixa 1 · revisar 2026-12-09
 - [ ] so (sôu) = então, por isso (≠ then = depois, em seguida) · ex.: I was tired, so I slept. · aprendida 2026-12-08 · caixa 1 · revisar 2026-12-09
+- [ ] amusement park ride (â-MIÚZ-mênt párk ráid) = brinquedo de parque de diversões · ex.: The kids love the rides. · aprendida 2026-12-20 ×2 · caixa 1 · revisar 2026-12-21
+- [ ] balloon (bâ-LÚUN) = balão (hot-air balloon = balão de ar quente) · ex.: We saw a hot-air balloon. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] priest (PRÍIST) = padre · ex.: The priest talked to the family. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] bishop (BÍ-xâp) = bispo · ex.: The bishop is at the church. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] coffin (KÓ-fin) = caixão · ex.: The coffin was white. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] sin (SÍN) = pecado (plural: sins) · ex.: He asked for forgiveness for his sins. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] ourselves (aur-SÉLVZ) = nós mesmos · ex.: We did it ourselves. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] cliff (KLÍF) = penhasco · ex.: The house is on a cliff. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] sour (SÁU-âr) = azedo · ex.: This lemon is very sour. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] large (LÁRDJ) = grande (formal; enorme = enormous, i-NÓR-mâs) · ex.: It is a large house. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] angry (ÉN-gri) = bravo, com raiva (formal; mad, méd = bravo no informal) · ex.: My boss is angry. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] opposite (Ó-pâ-zit) = oposto, o contrário · ex.: Hot is the opposite of cold. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] upside down (âp-saíd-DÁUN) = de cabeça para baixo · ex.: The picture is upside down. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] drugstore (DRÂG-stór) = farmácia (EUA; no Reino Unido = pharmacy, FAR-mâ-si) · ex.: I went to the drugstore. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] elderly (ÉL-dâr-li) = idoso, pessoa de idade · ex.: She helps elderly people. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] cheap (TCHÍIP) = barato (≠ ship, xíp = navio; o som é "tch") · ex.: This phone is cheap. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] twice a month (TUÁIS â MÂNθ) = duas vezes por mês · ex.: I go to the gym twice a month. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
+- [ ] financial advisor (fai-NÉN-xâl âd-VÁI-zâr) = consultor financeiro · ex.: My workmate is a financial advisor. · aprendida 2026-12-20 · caixa 1 · revisar 2026-12-21
 
 ## Conhecidas
 
