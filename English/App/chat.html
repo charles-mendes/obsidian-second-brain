@@ -64,6 +64,7 @@ textarea{flex:1;background:transparent;border:0;outline:0;color:var(--tx);font:i
 .end{padding:6px 14px;border:0;border-radius:99px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:#fff;background:linear-gradient(135deg,#f43f5e,#fb923c);white-space:nowrap}.end:hover{filter:brightness(1.1)}.end:disabled{opacity:.4;cursor:not-allowed}
 #dock{position:fixed;right:24px;bottom:150px;width:min(430px,92vw);display:flex;flex-direction:column;gap:12px;z-index:50}
 .mid{background:var(--bg2);border:1px solid var(--bd);border-radius:18px;padding:18px 20px;box-shadow:0 20px 60px rgba(0,0,0,.45);animation:up .25s ease}
+.mid.inl{box-shadow:none;max-width:480px;animation:none}
 .mid h4{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .mid .alvo{font-size:19px;line-height:1.45;margin:8px 0 12px;font-weight:600}.mid .alvo.peq{font-size:15px}
 .mid .st{font-size:13.5px;color:var(--mu);margin-bottom:8px}.mid .st.rec{color:var(--r);font-weight:600}
@@ -165,6 +166,11 @@ const msgs = $('msgs'), chat = $('chat');
 const down = () => { chat.scrollTop = chat.scrollHeight; };
 function bubble(r, html) { const d = document.createElement('div'); d.className = 'msg ' + r; d.innerHTML = `<div class="av">${r === 'a' ? 'EN' : 'EU'}</div><div class="bub">${html}</div>`; msgs.appendChild(d); down(); return d.querySelector('.bub'); }
 function acts(list) { return list && list.length ? `<details class="acts"><summary>${list.length} ação(ões) feitas nos bastidores</summary>${list.map((a) => `<div>${esc(a)}</div>`).join('')}</details>` : ''; }
+function bubbleA(m) {
+  const ms = (m.midias || []).filter((x) => x.tipo === 'completo'), t = m.texto || ''; let p = 0;
+  ms.forEach((x) => { const parte = t.slice(p, x.pos); if (parte.trim()) bubble('a', md(parte)); playerHistorico(x); p = x.pos; });
+  bubble('a', md(t.slice(p) || (ms.length ? '' : '…')) + acts(m.acoes));
+}
 function welcome() {
   msgs.innerHTML = `<div class="welcome"><h2>Pronto para estudar? <span>Vamos lá.</span></h2><p>Escolha uma ação ou apenas escreva. A skill <b>english-drill</b> decide o treino, corrige seus erros e grava tudo no seu caderno.</p><div class="cards">${QUICK.slice(0, 6).map(([e, t, s, c]) => `<button data-cmd="${esc(c)}"><span class="e">${e}</span><b>${t}</b><small>${s}</small></button>`).join('')}</div></div>`;
 }
@@ -185,7 +191,7 @@ async function enviar(texto) {
   if (msgs.querySelector('.welcome')) msgs.innerHTML = '';
   bubble('u', `<p>${esc(texto).replace(/\n/g, '<br>')}</p>`);
   $('in').value = ''; resize(); setBusy(true);
-  const b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
+  let b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
   let txt = '', ac = [], live = null, fim = null; ctrl = new AbortController();
   const draw = () => { b.innerHTML = (txt ? md(txt) : '<div class="typing"><span></span><span></span><span></span></div>') + (live ? `<div class="live">${esc(live)}</div>` : '') + (fim ? '' : '') ; down(); };
   try {
@@ -201,7 +207,12 @@ async function enviar(texto) {
         if (ev.t === 'texto') { txt += ev.v; live = null; draw(); }
         else if (ev.t === 'acao') { ac.push(ev.v); live = ev.v; draw(); }
         else if (ev.t === 'fim') fim = ev;
-        else if (ev.t === 'midia') abreMidia(ev);
+        else if (ev.t === 'midia') {
+          if (ev.tipo === 'completo') { // o player entra no chat, no ponto em que foi tocado, e fica lá
+            if (txt) b.innerHTML = md(txt); else b.closest('.msg').remove();
+            abreMidia(ev); txt = ''; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
+          } else abreMidia(ev);
+        }
         else if (ev.t === 'midia_fim') fechaMidia(ev.id);
         else if (ev.t === 'painel') { pills(ev.kpi); if (!$('painel').hidden || $('painel').src) $('painel').src = '/painel?x=' + Date.now(); }
       }
@@ -227,9 +238,12 @@ function fimMidia(id, corpo) {
   const bin = corpo instanceof ArrayBuffer;
   return fetch('/api/midia/' + id + '/fim', { method: 'POST', headers: { 'content-type': bin ? 'audio/wav' : 'application/json' }, body: bin ? corpo : JSON.stringify(corpo) }).catch(() => {});
 }
+function chatAudio(el) { const w = document.createElement('div'); w.className = 'msg a'; w.innerHTML = '<div class="av">🎧</div><div class="bub" style="padding:0;background:none;border:0"></div>'; w.querySelector('.bub').appendChild(el); msgs.appendChild(w); down(); }
+function playerHistorico(x) { const el = document.createElement('div'); el.className = 'mid inl'; chatAudio(el); cartaAudio({ el }, { ...x, tipo: 'completo', replay: true }); }
 function abreMidia(m) {
   if (cartas.has(m.id)) return;
-  const el = document.createElement('div'); el.className = 'mid'; $('dock').appendChild(el);
+  const el = document.createElement('div'); el.className = 'mid';
+  if (m.tipo === 'completo') { el.classList.add('inl'); chatAudio(el); } else $('dock').appendChild(el);
   const c = { el, enviado: false }; cartas.set(m.id, c);
   if (m.tipo === 'fala') cartaFala(c, m); else cartaAudio(c, m);
 }
@@ -286,6 +300,8 @@ function cartaAudio(c, m) {
   c.el.innerHTML = `<h4>🎧 Treino de escuta</h4><div class="alvo">${esc(m.titulo || 'Escute com atenção')}</div><div class="st"></div>${completo ? '<div class="bar seek"><i></i></div>' : ''}<div class="btns">${completo
     ? '<button class="pri" data-a="play">▶ Tocar</button><button data-a="-5">⏪ 5 s</button><button data-a="+5">⏩ 5 s</button><button data-a="lento">🐢 0.8x</button><button data-a="fim">✓ Terminei</button>'
     : '<button class="pri" data-a="tocar">▶ Tocar</button><button data-a="repetir">🔁 Repetir</button><button data-a="lento">🐢 0.8x</button><button data-a="fim">✓ Pronto</button>'}<button class="x" data-a="fechar" title="Fechar">✕</button></div>`;
+  if (m.replay) { c.concluido = true; c.enviado = true; c.el.querySelector('h4').textContent = '🎧 Ouvir de novo'; c.el.querySelector('[data-a=fim]').remove(); }
+  if (completo) c.el.querySelector('[data-a=fechar]').remove();
   const au = new Audio(m.normal), st = c.el.querySelector('.st'), barra = c.el.querySelector('.bar'), nivel = c.el.querySelector('.bar i');
   let devagar = false, vezes = 0, usouLento = false, voltou = 0;
   const pos = () => (devagar ? au.currentTime * LENTO : au.currentTime), dur = () => (au.duration || 0) * (devagar ? LENTO : 1);
@@ -294,7 +310,12 @@ function cartaAudio(c, m) {
   const saltar = (s) => { s = Math.max(0, Math.min(s, dur() * (devagar ? 1 : 1))); if (s < pos() - 0.5) voltou++; au.currentTime = devagar ? s / LENTO : s; };
   const t = setInterval(() => { if (completo) { nivel.style.width = (dur() ? 100 * pos() / dur() : 0) + '%'; st.textContent = mmss(pos()) + ' / ' + mmss(dur()); const p = c.el.querySelector('[data-a=play]'); p.textContent = au.paused ? '▶ Tocar' : '⏸ Pausar'; } else st.textContent = au.paused ? (vezes ? 'Pronto para repetir ou concluir.' : '') : 'Tocando…'; }, 120);
   c.limpar = () => { clearInterval(t); au.pause(); au.removeAttribute('src'); au.load(); };
-  const fim = (terminou) => { fimMidia(m.id, { vezes: completo ? voltou : vezes, lento: usouLento, terminou }); fechaMidia(m.id); };
+  const fim = (terminou) => {
+    fimMidia(m.id, { vezes: completo ? voltou : vezes, lento: usouLento, terminou });
+    if (completo && terminou && !c.concluido) { // o áudio completo fica na tela para ouvir de novo (a skill pede isso depois das perguntas)
+      c.concluido = true; c.el.querySelector('h4').textContent = '🎧 Ouvir de novo'; c.el.querySelector('.alvo').textContent = 'Resultado enviado. O áudio fica aqui na conversa.'; c.el.querySelector('[data-a=fim]').remove();
+    } else fechaMidia(m.id);
+  };
   if (completo) barra.onclick = (e) => { const r = barra.getBoundingClientRect(); saltar((e.clientX - r.left) / r.width * dur()); };
   c.el.addEventListener('click', (e) => {
     const a = e.target.dataset.a; if (!a) return;
@@ -304,6 +325,7 @@ function cartaAudio(c, m) {
     else if (a === 'lento') { if (completo) { troca(!devagar, pos()); usouLento = usouLento || devagar; e.target.classList.toggle('on', devagar); } else tocar(true); }
     else if (a === 'fim') fim(true); else if (a === 'fechar') fim(false);
   });
+  if (m.replay) return;
   if (!completo) setTimeout(() => tocar(false), 500); else setTimeout(() => au.play().catch(() => { st.textContent = 'Clique em ▶ Tocar.'; }), 500);
 }
 
@@ -347,7 +369,7 @@ else $('mic').onclick = () => {
 (async () => {
   const s = await fetch('/api/estado').then((r) => r.json());
   window.__k = s.kpi; pills(s.kpi);
-  if (s.historico && s.historico.length) { msgs.innerHTML = ''; s.historico.forEach((m) => { if (m.r === 'u') bubble('u', `<p>${esc(m.texto).replace(/\n/g, '<br>')}</p>`); else bubble('a', md(m.texto || '…') + acts(m.acoes)); }); }
+  if (s.historico && s.historico.length) { msgs.innerHTML = ''; s.historico.forEach((m) => { if (m.r === 'u') bubble('u', `<p>${esc(m.texto).replace(/\n/g, '<br>')}</p>`); else bubbleA(m); }); }
   else welcome();
   if (s.ocupado) { setBusy(true); bubble('a', '<div class="typing"><span></span><span></span><span></span></div>'); setTimeout(() => location.reload(), 6000); }
   $('in').focus();

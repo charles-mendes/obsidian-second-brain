@@ -332,7 +332,8 @@ const data = {
 };
 
 const tpl = fs.readFileSync(path.join(aqui, 'dashboard.template.html'), 'utf8');
-const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16));
+const rotulos = (t) => t.replace(/Calcos do português/g, 'Tradução literal do português');   // nome mais claro para o aluno (a fonte no vault não muda)
+const json = rotulos(JSON.stringify(data)).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16));
 const html = tpl.replace('/*__DATA__*/null', () => json);
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.writeFileSync(OUT, html);

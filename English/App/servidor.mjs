@@ -235,12 +235,14 @@ const server = http.createServer(async (req, res) => {
       const m = texto.match(/^\/english-drill(?:\s+(.*))?$/i);
       const prompt = m ? `Use a skill english-drill agora${m[1] ? ` com os argumentos: ${m[1]}` : ' sem argumentos (plano do dia)'}.` : texto;
       res.writeHead(200, { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', connection: 'keep-alive' });
-      const enviar = (o) => { if (!res.writableEnded) res.write(`data: ${JSON.stringify(o)}\n\n`); };
+      const escreve = (o) => { if (!res.writableEnded) res.write(`data: ${JSON.stringify(o)}\n\n`); };
+      let pos = 0; const midiasTurno = [];   // áudios completos ficam no histórico, na posição do texto em que apareceram
+      const enviar = (o) => { if (o.t === 'texto') pos += o.v.length; else if (o.t === 'midia' && o.tipo === 'completo') midiasTurno.push({ tipo: o.tipo, titulo: o.titulo, normal: o.normal, lento: o.lento, pos }); escreve(o); };
       const hb = setInterval(() => enviar({ t: 'ping' }), 15000);
       atual = enviar; res.on('close', () => { if (atual === enviar) { cancelaMidias(true); atual = null; } });
       const final = await turno(prompt, enviar);
       cancelaMidias(true);
-      historico.push({ r: 'a', texto: final.texto, acoes: final.acoes, ts: Date.now() });
+      historico.push({ r: 'a', texto: final.texto, acoes: final.acoes, midias: midiasTurno, ts: Date.now() });
       salvar();
       await atualizaPainel();
       enviar({ t: 'painel', kpi: (lerJson(DASH_JSON, {}) || {}).kpi });

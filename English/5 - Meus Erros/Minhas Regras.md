@@ -23,3 +23,8 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
 - 2026-12-08 · ❌ I forgot to paid → ✅ I forgot to pay
   - 🧠 Minha regra: depois do to, se vier outro verbo, ele vai estar na forma base.
   - ✍️ Minha frase: I forgot to visit my mom on Sunday.
+
+## Padrão 13 — Monta errado o -ing / am-is-are com verbo
+- 2026-12-21 · ❌ he is like tea → ✅ he likes tea
+  - 🧠 Minha regra: he/she + presente = verbo com -s; is não entra antes de um verbo de ação.
+  - ✍️ Minha frase: my wife drinks coca cola every Friday.

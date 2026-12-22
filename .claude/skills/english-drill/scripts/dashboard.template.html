@@ -221,7 +221,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
       <div class="card"><h3>Rotina de estudo <em id="rotinaSub"></em></h3><div id="rotina"></div></div>
     </div>
     <div class="grid g2" style="margin-top:16px">
-      <div class="card"><h3>Fichas de calques <em>português → inglês</em> <a class="more" href="#/regras">Minhas regras →</a></h3><div class="scroll" id="calques"></div></div>
+      <div class="card"><h3>Fichas de tradução literal <em>português → inglês</em> <a class="more" href="#/regras">Minhas regras →</a></h3><div class="scroll" id="calques"></div></div>
       <div class="card"><h3>Quando faltar a palavra <em>para não travar</em></h3><div id="emerg"></div></div>
     </div>
   </section>
@@ -710,7 +710,7 @@ addEventListener('resize', () => { if (curView === 'mapa') ligaMapa(); });
 
 // ─── Minhas regras (detalhe) ───
 VIEWS.regras = {
-  title: '📘 Minhas regras', sub: 'As regras que você escreveu com as suas palavras, mais as fichas de calques do plano da professora.',
+  title: '📘 Minhas regras', sub: 'As regras que você escreveu com as suas palavras, mais as fichas de tradução literal do plano da professora.',
   defs: [
     { k: 'padrao', t: 'select', l: 'Padrão', o: [['', 'Todos'], ...uniq(D.regras.map((r) => r.n)).sort((a, b) => a - b).map((n) => [String(n), `#${n} ${(pad.find((p) => p.n === n) || {}).curto || ''}`])] },
     { k: 'q', t: 'search', l: 'Buscar', p: 'erro, regra ou frase…' },
@@ -718,9 +718,9 @@ VIEWS.regras = {
   render(P) {
     const q = norm(P.get('q')), L = D.regras.filter((r) => (!P.get('padrao') || String(r.n) === P.get('padrao')) && (!q || norm([r.ruim, r.bom, r.regra, r.frase, r.nome].join(' ')).includes(q))).sort((a, b) => b.data.localeCompare(a.data));
     const C = ((D.plano4 || {}).calques || []).filter((c) => !q || norm([c.ideia, c.disse, c.diga].join(' ')).includes(q));
-    return mini([['regras escritas', L.length], ['padrões cobertos', uniq(L.map((r) => r.n)).length, 'var(--c)'], ['fichas de calques', C.length, 'var(--a)'], ['última regra', L[0] ? br(L[0].data) : '–', 'var(--g)']]) +
+    return mini([['regras escritas', L.length], ['padrões cobertos', uniq(L.map((r) => r.n)).length, 'var(--c)'], ['fichas de tradução literal', C.length, 'var(--a)'], ['última regra', L[0] ? br(L[0].data) : '–', 'var(--g)']]) +
       `<div style="columns:2 380px;column-gap:16px">${L.map((r) => `<div class="card rg" style="break-inside:avoid;margin-bottom:16px"><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--mu)"><span>#${r.n} ${esc(shortN(r.nome, 40))}</span><span>${br(r.data)}</span></div><div class="q"><span class="x">${esc(r.ruim)}</span><br><span class="ok">${esc(r.bom)}</span></div>${r.regra ? `<div class="r">🧠 ${esc(r.regra)}</div>` : ''}${r.frase ? `<div class="fr">✍️ ${esc(r.frase)}</div>` : ''}</div>`).join('') || `<div class="card">${empty('Nenhuma regra com esses filtros.')}</div>`}</div>` +
-      (C.length ? `<div class="card" style="margin-top:16px"><h3>Fichas de calques <em>${C.length}</em></h3><table><tr><th>Ideia</th><th>Você disse</th><th>Diga</th></tr>${C.map((c) => `<tr><td>${esc(c.ideia)}</td><td class="x">${esc(c.disse)}</td><td class="ok">${esc(c.diga)}</td></tr>`).join('')}</table></div>` : '');
+      (C.length ? `<div class="card" style="margin-top:16px"><h3>Fichas de tradução literal <em>${C.length}</em></h3><table><tr><th>Ideia</th><th>Você disse</th><th>Diga</th></tr>${C.map((c) => `<tr><td>${esc(c.ideia)}</td><td class="x">${esc(c.disse)}</td><td class="ok">${esc(c.diga)}</td></tr>`).join('')}</table></div>` : '');
   },
 };
 
