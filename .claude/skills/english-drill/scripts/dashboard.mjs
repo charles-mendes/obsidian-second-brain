@@ -12,8 +12,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
+import { createRequire } from 'node:module';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
+function aquiDir() { return aqui; }
 const raiz = path.resolve(aqui, '..', '..', '..', '..');
 const ing = path.join(raiz, 'English');
 const F = {
@@ -24,6 +26,11 @@ const F = {
   trilha: path.join(ing, '3 - Livro de Gramática', 'Trilha do Livro.md'),
   videos: path.join(ing, '2 - Aulas da Professora', 'Vídeos das Aulas'),
   constancia: path.join(ing, '1 - Plano e Constância', 'Constância.md'),
+  metodo: path.join(ing, '1 - Plano e Constância', 'Método de Estudo.md'),
+  roteiro: path.join(ing, '1 - Plano e Constância', 'Roteiro B1 ao C2.md'),
+  regras: path.join(ing, '5 - Meus Erros', 'Minhas Regras.md'),
+  acao: path.join(ing, '2 - Aulas da Professora', 'Análise das Aulas', 'Plano de Ação.md'),
+  decks: path.join(aquiDir(), '..', 'references', 'decks', 'indice.md'),
 };
 const OUT_DIR = path.join(ing, 'Dashboard');
 const OUT = path.join(OUT_DIR, 'Dashboard de Inglês.html');
@@ -227,6 +234,83 @@ if (vencidos.length) proximos.push({ t: 'Limpar revisões vencidas', d: `${venci
 if (topicoSemana[1]) proximos.push({ t: `Tópico da semana: ${topicoSemana[1]}`, d: topicoSemana[2] ? `Desde ${topicoSemana[2]}.` : '' });
 if (naoMedidas.length) proximos.push({ t: 'Medir escuta e fala', d: 'Um bloco de escuta (ditado) e um de fala já dão evidência real para o octógono.' });
 
+// ───────────── Conteúdo do vault: mapa, regras, jornada, plano, materiais ─────────────
+const dirE = (...p) => path.join(ing, ...p);
+const lsDir = (d) => { try { return fs.readdirSync(d); } catch { return []; } };
+const wiki = (s) => limpa(String(s || '').replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/`/g, ''));
+const secPre = (S, pre) => S[Object.keys(S).find((k) => k.startsWith(pre))] || [];
+const tabela = (L) => L.filter((l) => l.startsWith('|')).map(cells).filter((c) => !isSep(c)).slice(1);
+
+// Mapa mental: as 14 aulas (regra, truque) + os erros abertos reais de cada padrão
+const aulasPad = {};
+try { const req = createRequire(import.meta.url); for (const a of req(dirE('5 - Meus Erros', 'Aulas PowerPoint', '_gerador', 'dados.js'))) aulasPad[a.n] = a; } catch { /* sem aulas: usa só o Perfil */ }
+const mapa = padroes.map((p) => {
+  const a = aulasPad[p.n];
+  const reais = itens.filter((i) => i.tipo === 'ativo' && i.tags.includes('p' + p.n)).sort((x, y) => (y.data || '').localeCompare(x.data || '') || y.n - x.n).slice(0, 3).map((i) => ({ ruim: i.ruim, bom: i.bom, n: i.n }));
+  return { n: p.n, nome: a ? limpa(a.nome) : p.nome, gancho: a ? limpa(a.gancho) : '', errado: a ? a.errado : '', certo: a ? a.certo : '', regras: a ? a.regras.slice(0, 3).map((r) => ({ t: r.t.replace(/^\d+\.\s*/, ''), d: r.d })) : [],
+    truque: a && a.truque ? limpa(a.truque) : '', abertos: p.abertos, vezes: p.vezes, dominado: p.dominado, reais, ppt: a ? a.arq + '.pptx' : '' };
+});
+
+// Minhas Regras
+const regras = []; { let pr = null, cur = null, m;
+  for (const l of ler(F.regras).split('\n')) {
+    if ((m = l.match(/^## Padrão (\d+) — (.+)/))) { pr = { n: +m[1], nome: limpa(m[2]) }; cur = null; continue; }
+    if (pr && (m = l.match(/^- (\d{4}-\d\d-\d\d) · ❌ (.*?) → ✅ (.*)$/))) { cur = { ...pr, data: m[1], ruim: limpa(m[2]), bom: limpa(m[3]), regra: '', frase: '' }; regras.push(cur); continue; }
+    if (cur && (m = l.match(/^\s+- 🧠 Minha regra: (.*)/))) cur.regra = limpa(m[1]);
+    if (cur && (m = l.match(/^\s+- ✍️ Minha frase: (.*)/))) cur.frase = limpa(m[1]);
+  } }
+
+// Roteiro B1 → C2
+const rotTxt = ler(F.roteiro), rotS = secoes(rotTxt), rotRes = tabela(rotS['Resumo'] || []);
+const roteiro = Object.entries(rotS).map(([k, L]) => { const m = k.match(/^(\w\d) → (\w\d): (.+)/); if (!m) return null;
+  const res = rotRes.find((c) => c[0].startsWith(m[1] + ' → ')) || [];
+  return { de: m[1], para: m[2], titulo: limpa(m[3]), foco: wiki(res[1] || ''), ferramenta: wiki(res[2] || ''), intro: wiki(L.find((l) => l.trim() && !/^[-*|\s]/.test(l)) || ''),
+    pontos: L.filter((l) => /^- /.test(l)).map((l) => wiki(l.slice(2))).slice(0, 6), sinal: wiki((L.find((l) => l.startsWith('**Sinal')) || '').replace(/^\*\*Sinal[^:]*:\*\*\s*/, '')) }; }).filter(Boolean);
+
+// Método de Estudo: rotina diária
+const metodoS = secoes(ler(F.metodo));
+const rotina = tabela(secPre(metodoS, 'Rotina diária')).map((c) => ({ bloco: wiki(c[0]), min: +(c[1].match(/\d+/) || [0])[0], atividade: wiki(c[2]) }));
+const principios = secPre(metodoS, 'Princípios').filter((l) => /^\d+\./.test(l)).map((l) => wiki(l.replace(/^\d+\.\s*/, '')));
+
+// Plano de Ação da professora (4 semanas)
+const acaoTxt = ler(F.acao), acaoS = secoes(acaoTxt);
+const acaoTit = (acaoTxt.match(/^# Plano de Ação \((\d\d)\/(\d\d)\/(\d{4}) a (\d\d)\/(\d\d)\/(\d{4})\)/m) || []);
+const acaoIni = acaoTit[1] ? `${acaoTit[3]}-${acaoTit[2]}-${acaoTit[1]}` : '', acaoFim = acaoTit[4] ? `${acaoTit[6]}-${acaoTit[5]}-${acaoTit[4]}` : '';
+const semanas = tabela(secPre(acaoS, 'Tópico por semana')).map((c) => { const m = c[0].match(/(\d+)\*\*\s*\((\d\d)\/(\d\d)\)/); if (!m || !acaoIni) return null;
+  const ano = +acaoIni.slice(0, 4) + (+m[3] < +acaoIni.slice(5, 7) ? 1 : 0), ini = `${ano}-${m[3]}-${m[2]}`;
+  return { n: +m[1], ini, fim: fromDay(toDay(ini) + 6), topico: wiki(c[1]), porque: wiki(c[2]), cmd: wiki(c[3]) }; }).filter(Boolean);
+const plano4 = acaoIni ? { ini: acaoIni, fim: acaoFim, meta: wiki((secPre(acaoS, 'Meta').find((l) => l.startsWith('**')) || '')),
+  rotina: tabela(secPre(acaoS, 'Rotina diária')).map((c) => ({ bloco: wiki(c[0]), min: wiki(c[1]), fazer: wiki(c[2]), cmd: wiki(c[3]) })),
+  semanas, calques: tabela(secPre(acaoS, 'Fichas de calques')).map((c) => ({ ideia: wiki(c[0]), disse: wiki(c[1]), diga: wiki(c[2]) })),
+  emergencia: tabela(secPre(acaoS, 'Quando faltar a palavra')).map((c) => ({ situacao: wiki(c[0]), frase: wiki(c[1]) })) } : null;
+
+// Decks do Anki
+const decks = ler(F.decks).split('\n').filter((l) => l.startsWith('|')).map(cells).filter((c) => !isSep(c) && c[0] !== 'Deck').map((c) => ({ nome: wiki(c[0]), cartas: +c[1] || 0, palavras: +c[2] || 0, expr: +c[3] || 0, frases: +c[4] || 0, estudadas: +c[5] || 0, dificeis: +c[6] || 0, correcoes: +c[7] || 0 }));
+
+// Notas de vocabulário (itens = linhas de tabela)
+const notasVoc = ['Chunks', 'Collocations', 'Phrasal Verbs', 'Word Families', 'ARC Raiders'].map((nome) => { let rows = 0, hdr = 0, tab = false;
+  for (const l of ler(dirE('4 - Vocabulário', nome + '.md')).split('\n')) { if (l.startsWith('|')) { if (!tab) { tab = true; hdr = 2; } if (hdr > 0) hdr--; else rows++; } else tab = false; }
+  return { nome, itens: rows }; });
+if (fs.existsSync(dirE('4 - Vocabulário', '1000 Chunks de Inglês.xlsx'))) notasVoc.unshift({ nome: '1000 Chunks (planilha)', itens: 1000, planilha: true });
+
+// Materiais: vídeos resumidos, apostilas, aulas PPT, análises, prática
+const materiais = [];
+for (const f of lsDir(dirE('6 - Prática', 'Resumos de Vídeos')).filter((x) => x.endsWith('.md') && !/Exemplo/.test(x))) {
+  const t = ler(dirE('6 - Prática', 'Resumos de Vídeos', f)), fm = (k) => (t.match(new RegExp('^' + k + ':\\s*(.+)$', 'm')) || [])[1] || '';
+  materiais.push({ cat: 'Vídeo', titulo: limpa((t.match(/^# (?:Vídeo - )?(.+)$/m) || [, f])[1]), det: [fm('canal'), wiki((secPre(secoes(t), 'Ideia principal').find((l) => l.trim()) || '')).slice(0, 230)].filter(Boolean).join(' · '), data: fm('assistido'), link: fm('link') });
+}
+for (const f of lsDir(dirE('3 - Livro de Gramática', 'Apostilas')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Apostila', titulo: f.replace(/\.md$/, ''), det: 'Apostila gerada pela skill para a unidade do livro.', data: '', link: '' });
+for (const f of lsDir(dirE('5 - Meus Erros', 'Aulas PowerPoint')).filter((x) => x.endsWith('.pptx')).sort()) materiais.push({ cat: 'Aula PPT', titulo: f.replace(/\.pptx$/, ''), det: '9 slides com roteiro do professor, para estudar e depois ensinar.', data: '', link: '' });
+for (const f of lsDir(dirE('2 - Aulas da Professora', 'Análise das Aulas')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Análise', titulo: f.replace(/\.md$/, ''), det: 'Análise das aulas da professora.', data: '', link: '' });
+for (const d of decks) materiais.push({ cat: 'Deck Anki', titulo: d.nome, det: `${d.cartas} cartas · ${d.estudadas} estudadas · ${d.dificeis} difíceis · ${d.correcoes} correções`, data: '', link: '' });
+for (const n of notasVoc) materiais.push({ cat: 'Vocabulário', titulo: n.nome, det: `${n.itens} itens${n.planilha ? ' (planilha)' : ''}`, data: '', link: '' });
+const falaWav = lsDir(dirE('6 - Prática', 'Fala')).filter((x) => x.endsWith('.wav'));
+for (const f of falaWav) materiais.push({ cat: 'Prática', titulo: 'Gravação de fala', det: f, data: (f.match(/^(\d{4}-\d\d-\d\d)/) || [])[1] || '', link: '' });
+const escutaDirs = lsDir(dirE('6 - Prática', 'Escuta')).filter((x) => fs.existsSync(path.join(dirE('6 - Prática', 'Escuta'), x)) && fs.statSync(path.join(dirE('6 - Prática', 'Escuta'), x)).isDirectory());
+for (const d of escutaDirs) materiais.push({ cat: 'Prática', titulo: 'Áudio de escuta: ' + d.replace(/^\d{4}-\d\d-\d\d_/, ''), det: 'Áudio e ditado gerados pela skill.', data: (d.match(/^(\d{4}-\d\d-\d\d)/) || [])[1] || '', link: '' });
+for (const f of lsDir(dirE('6 - Prática')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Prática', titulo: f.replace(/\.md$/, ''), det: 'Nota de prática.', data: '', link: '' });
+const pratica = { fala: falaWav.length, escuta: escutaDirs.length, videos: materiais.filter((m) => m.cat === 'Vídeo').length, apostilas: materiais.filter((m) => m.cat === 'Apostila').length, ppt: materiais.filter((m) => m.cat === 'Aula PPT').length };
+
 // ───────────── Saída ─────────────
 const data = {
   gerado: new Date().toLocaleString('sv-SE'), hoje: hojeStr, inicio: inicioStr,
@@ -242,6 +326,7 @@ const data = {
   sessoesAll: sessoes.map(({ data, raw, ac, total, parou, kind, grupo, topic }) => ({ data, raw, ac, total, parou, kind, grupo, topic })),
   itens: itens.map((i) => ({ ...i, venc: i.tipo === 'ativo' && !!i.revisar && toDay(i.revisar) <= hoje })),
   palavrasAll: palavras.map((p) => ({ ...p, venc: !p.conhecida && !!p.revisar && toDay(p.revisar) <= hoje })),
+  mapa, regras, roteiro, rotina, principios, plano4, decks, notasVoc, materiais, pratica,
   unidades, unidadeAtual, nivelamento, aulas, topicoSemana: topicoSemana[1] || '', topicoDesde: topicoSemana[2] || '', plano,
   insights: { melhorar: melhorar.slice(0, 7), bons: bons.slice(0, 7), proximos },
 };

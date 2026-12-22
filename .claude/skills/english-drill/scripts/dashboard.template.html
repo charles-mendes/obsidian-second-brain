@@ -76,6 +76,49 @@ a.back{display:inline-flex;gap:6px;color:var(--c);text-decoration:none;font-size
 button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:9px 20px;font:inherit;cursor:pointer}
 @media(max-width:900px){.erritem{grid-template-columns:1fr}.fbar{position:static}}
 @media(max-width:1100px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;border:0;padding:16px}.side-f{display:none}nav{display:flex;flex-wrap:wrap}.g4{grid-template-columns:repeat(2,1fr)}.g3,.g21,.g12,.hero,.g2{grid-template-columns:1fr}main{padding:18px}}
+/* ── mapa mental, jornada, biblioteca ── */
+.btnl{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;background:var(--l0,rgba(255,255,255,.06));border:1px solid var(--bd);color:var(--tx);font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.btnl:hover{border-color:var(--v);color:var(--v)}
+.mmbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.mm{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);gap:46px;align-items:center;margin-bottom:8px}
+.mmcol{display:flex;flex-direction:column;gap:16px}
+.mmsvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mm .hub{margin:auto;width:210px;height:210px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 30% 25%,rgba(139,92,246,.55),rgba(34,211,238,.28) 70%);border:2px solid rgba(139,92,246,.6);box-shadow:0 0 60px rgba(139,92,246,.35);position:relative;z-index:1}
+.mm .hub i{font-style:normal;font-size:34px}.mm .hub b{font-size:19px;margin-top:2px}.mm .hub span{font-size:26px;font-weight:800;color:var(--r)}.mm .hub small{font-size:11.5px;color:var(--mu);padding:0 18px}
+.mcard{position:relative;border-left:4px solid var(--cc,var(--v));padding:15px 17px}
+.mcard.foco{outline:2px solid var(--c);outline-offset:3px}
+.mcard h4{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.mcard h4 small{font-size:11px;font-weight:600;color:var(--mu);white-space:nowrap;margin-top:3px}
+.mcard .ex{font-size:13.5px;line-height:1.6}
+.mcard ul{margin:8px 0 0;padding-left:17px;font-size:12.5px;color:var(--mu);line-height:1.5}.mcard ul b{color:var(--tx)}
+.mcard .tr{margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.28);font-size:12.5px;line-height:1.45}
+.mcard .my{margin-top:10px;font-size:12.5px}.mcard .my>span{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.mcard .ft{display:flex;justify-content:space-between;align-items:center;margin-top:11px;font-size:12px;color:var(--mu);gap:8px;flex-wrap:wrap}
+.mcard .ft a{color:var(--c);text-decoration:none;font-weight:600}
+.strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.strip span{padding:6px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);font-size:12.5px}
+.mmn{cursor:pointer}.mmn:hover circle{fill-opacity:.4}
+@media(max-width:1100px){.mm{grid-template-columns:1fr}.mm .hub{width:170px;height:170px}.mmsvg{display:none}}
+.wk{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--bd)}
+.wk:first-child{border-top:0}
+.wk .nb{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--l0,rgba(255,255,255,.06));color:var(--mu)}
+.wk.agora .nb{background:linear-gradient(135deg,var(--v),var(--c));color:#fff;box-shadow:0 6px 20px rgba(139,92,246,.4)}
+.wk.feito .nb{background:rgba(52,211,153,.18);color:var(--g)}
+.wk.feito{opacity:.7}
+.wk b{font-size:14.5px}.wk .d{font-size:12px;color:var(--mu);margin:2px 0}.wk .p{font-size:13px;color:var(--mu)}
+.wk code,.cmd{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:var(--code,rgba(0,0,0,.3));padding:2px 7px;border-radius:6px;color:var(--c)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:middle;background:rgba(139,92,246,.25);color:var(--v)}
+.callout{padding:12px 14px;border-radius:12px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.25);font-size:13px;line-height:1.5;margin-bottom:12px}
+.stage{padding:16px 18px}.stage h4{margin:0 0 2px;font-size:15px}.stage .k{font-size:12px;color:var(--c);font-weight:700;letter-spacing:.04em}
+.stage ul{margin:10px 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--mu)}
+.stage .sg{margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(52,211,153,.09);border:1px solid rgba(52,211,153,.28);font-size:12.5px;line-height:1.45}
+.scroll{max-height:380px;overflow:auto}
+.seg{display:flex;height:16px;border-radius:99px;overflow:hidden;gap:2px;margin:6px 0 12px}.seg i{display:block;height:100%}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.tiles .tl{padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--bd);cursor:pointer;transition:.15s}
+.tiles .tl:hover{border-color:var(--v);transform:translateY(-2px)}.tiles .tl b{display:block;font-size:26px}.tiles .tl span{font-size:12px;color:var(--mu)}
+.rg{padding:15px 17px}.rg .q{font-size:14px;line-height:1.6}.rg .r{margin-top:9px;font-size:13px;line-height:1.5;padding:9px 11px;border-radius:10px;background:rgba(139,92,246,.1)}
+.rg .fr{margin-top:8px;font-size:13px;color:var(--mu)}
 </style>
 </head>
 <body>
@@ -84,9 +127,9 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
   <div class="logo"><i>EN</i><div><b>English Hub</b><small>Painel de estudos</small></div></div>
   <nav id="nav">
     <a href="#visao">◎ Visão geral</a><a href="#const">▦ Constância</a><a href="#desemp">↗ Desempenho</a><a href="#hab">✦ Habilidades</a>
-    <a href="#erros">⚠ Erros e padrões</a><a href="#vocab">Aa Vocabulário</a><a href="#livro">▤ Livro e aulas</a><a href="#fluxo">⇢ Fluxogramas</a>
+    <a href="#erros">⚠ Erros e padrões</a><a href="#vocab">Aa Vocabulário</a><a href="#livro">▤ Livro e aulas</a><a href="#mapa">◈ Mapa mental</a><a href="#rota">➜ Jornada</a><a href="#material">❖ Biblioteca</a><a href="#fluxo">⇢ Fluxogramas</a>
   <div class="nl">Detalhes</div>
-    <a href="#/sessoes">◷ Sessões</a><a href="#/erros">✎ Erros</a><a href="#/vocab">Aa Palavras</a><a href="#/livro">▥ Unidades do livro</a>
+    <a href="#/sessoes">◷ Sessões</a><a href="#/erros">✎ Erros</a><a href="#/vocab">Aa Palavras</a><a href="#/livro">▥ Unidades do livro</a><a href="#/mapa">◈ Mapa mental</a><a href="#/regras">✦ Minhas regras</a><a href="#/material">❖ Materiais</a>
   </nav>
   <div class="side-f"><div id="gen"></div><button class="th" id="th">☾ / ☀ Tema</button></div>
 </aside>
@@ -162,6 +205,32 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
     <div class="grid g21">
       <div class="card"><h3>Trilha do livro <span><em id="livroSub"></em> <a class="more" href="#/livro">Ver unidades →</a></span></h3><div id="trilha"></div><div class="legend" id="trilhaLeg"></div></div>
       <div class="card"><h3>Aulas da professora</h3><div id="aulas"></div></div>
+    </div>
+  </section>
+
+  <section id="mapa"><h2>Mapa mental <small>os seus padrões de erro: quanto maior o círculo, mais erros abertos</small></h2>
+    <div class="card"><h3>Mapa dos padrões <span><em>clique em um padrão</em> <a class="more" href="#/mapa">Abrir o mapa completo →</a></span></h3><div id="mapaMini"></div>
+      <div class="legend"><span><i style="background:var(--r)"></i>10 ou mais abertos</span><span><i style="background:var(--a)"></i>5 a 9</span><span><i style="background:var(--c)"></i>1 a 4</span><span><i style="background:var(--g)"></i>dominado</span></div></div>
+  </section>
+
+  <section id="rota"><h2>Jornada <small>da onde você está até o B2 e o plano da professora</small></h2>
+    <div class="card"><h3>Rota de níveis <em id="rotaSub"></em></h3><div id="rotaNiv"></div></div>
+    <div class="grid g3" style="margin-top:16px" id="rotaEtapas"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Plano de ação das 4 semanas <em id="planoSub"></em></h3><div id="planoSem"></div></div>
+      <div class="card"><h3>Rotina de estudo <em id="rotinaSub"></em></h3><div id="rotina"></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Fichas de calques <em>português → inglês</em> <a class="more" href="#/regras">Minhas regras →</a></h3><div class="scroll" id="calques"></div></div>
+      <div class="card"><h3>Quando faltar a palavra <em>para não travar</em></h3><div id="emerg"></div></div>
+    </div>
+  </section>
+
+  <section id="material"><h2>Biblioteca <small>decks, vocabulário, vídeos, apostilas e aulas em um só lugar</small></h2>
+    <div class="grid g3">
+      <div class="card"><h3>Decks do Anki <em id="decksSub"></em></h3><div id="decksViz"></div></div>
+      <div class="card"><h3>Notas de vocabulário <em>itens por nota</em></h3><div id="vocViz"></div></div>
+      <div class="card"><h3>Materiais <a class="more" href="#/material">Ver todos →</a></h3><div class="tiles" id="tiles"></div></div>
     </div>
   </section>
 
@@ -573,10 +642,143 @@ VIEWS.livro = {
   },
 };
 
+// ═════════ MAPA MENTAL · REGRAS · JORNADA · BIBLIOTECA ═════════
+const MH = location.protocol === 'file:' ? '../5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html' : '/mapa';
+const MP = location.protocol === 'file:' ? '../5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.pdf' : '/mapa.pdf';
+const sevCor = (a) => (a >= 10 ? 'var(--r)' : a >= 5 ? 'var(--a)' : a > 0 ? 'var(--c)' : 'var(--g)');
+const shortN = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
+const MAPA = D.mapa.slice().sort((a, b) => b.abertos - a.abertos || b.vezes - a.vezes);
+const totAb = MAPA.reduce((s, p) => s + p.abertos, 0);
+
+// mapa radial da página principal
+(function () {
+  const n = MAPA.length, W = 940, H = 520, cx = W / 2, cy = H / 2, rx = 350, ry = 185;
+  let g = `<defs><radialGradient id="mmg" cx="30%" cy="25%"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".9"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".4"/></radialGradient></defs>`;
+  MAPA.forEach((p, i) => {
+    const a = (i / n) * Math.PI * 2 - Math.PI / 2, x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a), r = p.abertos ? 15 + 3.3 * Math.sqrt(p.abertos) : 13, c = sevCor(p.abertos), co = Math.cos(a);
+    const mx = cx + (x - cx) * 0.5 + (y - cy) * 0.1, my = cy + (y - cy) * 0.5 - (x - cx) * 0.05, lab = esc('#' + p.n + ' ' + shortN(p.nome, 26));
+    const t = co < -0.25 ? `<text x="${x - r - 9}" y="${y + 4}" text-anchor="end" font-size="12.5">${lab}</text>` : co > 0.25 ? `<text x="${x + r + 9}" y="${y + 4}" font-size="12.5">${lab}</text>` : `<text x="${x}" y="${y + (Math.sin(a) < 0 ? -r - 8 : r + 17)}" text-anchor="middle" font-size="12.5">${lab}</text>`;
+    g += `<g class="mmn" data-go="#/mapa?foco=${p.n}" data-tip="<b>#${p.n} ${esc(p.nome)}</b><br>${p.abertos} abertos · ${p.vezes}× no total">` +
+      `<path d="M${cx} ${cy} Q${mx} ${my} ${x} ${y}" fill="none" stroke="${c}" stroke-width="${1.4 + p.abertos / 14}" opacity=".45"/>` +
+      `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" fill-opacity=".2" stroke="${c}" stroke-width="2"/><text x="${x}" y="${y + 5}" text-anchor="middle" class="t" font-size="14">${p.abertos}</text>${t}</g>`;
+  });
+  g += `<circle cx="${cx}" cy="${cy}" r="62" fill="url(#mmg)" stroke="rgba(139,92,246,.7)" stroke-width="2"/><text x="${cx}" y="${cy - 6}" text-anchor="middle" class="t" font-size="16">Meus erros</text><text x="${cx}" y="${cy + 16}" text-anchor="middle" font-size="12.5">${totAb} abertos</text>`;
+  $('mapaMini').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:540px">${g}</svg>`;
+})();
+
+// ─── Mapa mental (detalhe) ───
+const mcard = (p, side, foco) => `<div class="card mcard${String(p.n) === foco ? ' foco' : ''}" data-side="${side}" data-c="${sevCor(p.abertos)}" style="--cc:${sevCor(p.abertos)}">
+  <h4><span>#${p.n} · ${esc(p.nome)}</span><small>${p.abertos} abertos · ${p.vezes}×</small></h4>
+  ${p.errado ? `<div class="ex"><span class="x">${esc(p.errado)}</span><br><span class="ok">${esc(p.certo)}</span></div>` : p.gancho ? `<div class="ex">${esc(p.gancho)}</div>` : ''}
+  ${p.regras.length ? `<ul>${p.regras.slice(0, 2).map((r) => `<li><b>${esc(r.t)}:</b> ${esc(r.d)}</li>`).join('')}</ul>` : ''}
+  ${p.truque ? `<div class="tr">💡 ${esc(p.truque)}</div>` : ''}
+  ${p.reais.length ? `<div class="my"><span>Os meus, ainda abertos</span>${p.reais.map((r) => `<div><span class="x">${esc(r.ruim)}</span> → <span class="ok">${esc(r.bom)}</span></div>`).join('')}</div>` : ''}
+  <div class="ft"><a href="#/erros?padrao=${p.n}">Ver ${p.abertos} erros →</a><span>${p.ppt ? '🎓 aula: ' + esc(p.ppt.replace(/\.pptx$/, '')) : ''}</span></div></div>`;
+VIEWS.mapa = {
+  title: '🧠 Mapa mental dos erros', sub: 'Cada ramo é um padrão: a regra, o truque e os seus erros reais ainda abertos. A cor mostra o peso (vermelho = 10 ou mais abertos).',
+  defs: [
+    { k: 'mostrar', t: 'chips', l: 'Mostrar', o: [['', 'Top 8'], ['abertos', 'Todos os abertos'], ['todos', 'Incluir dominados']] },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'padrão, regra ou erro…' },
+  ],
+  ctx: { foco: (v) => `Foco: padrão #${v}` },
+  render(P) {
+    const q = norm(P.get('q')), foco = P.get('foco'), modo = P.get('mostrar'), ab = MAPA.filter((p) => p.abertos > 0), dom = MAPA.filter((p) => !p.abertos);
+    let cards = modo === 'abertos' ? ab : modo === 'todos' ? MAPA : ab.slice(0, 8);
+    if (foco && !cards.some((p) => String(p.n) === foco)) { const f = MAPA.find((p) => String(p.n) === foco); if (f) cards = [f, ...cards]; }
+    if (q) cards = MAPA.filter((p) => norm([p.nome, p.errado, p.certo, p.truque, p.regras.map((r) => r.t + ' ' + r.d).join(' '), p.reais.map((r) => r.ruim + ' ' + r.bom).join(' ')].join(' ')).includes(q));
+    const resto = ab.filter((p) => !cards.includes(p)), L = cards.filter((_, i) => i % 2 === 0), R = cards.filter((_, i) => i % 2 === 1);
+    return mini([['padrões abertos', ab.length, 'var(--r)'], ['erros abertos', totAb, 'var(--a)'], ['dominados', dom.length, 'var(--g)'], ['no mapa', cards.length, 'var(--c)']]) +
+      `<div class="mmbar"><a class="btnl" href="${MH}" target="_blank" rel="noopener">↗ Abrir o mapa original (HTML)</a><a class="btnl" href="${MP}" target="_blank" rel="noopener">⬇ PDF para imprimir</a></div>` +
+      (cards.length ? `<div class="mm" id="mm"><svg class="mmsvg"></svg><div class="mmcol">${L.map((p) => mcard(p, 'l', foco)).join('')}</div><div><div class="hub"><i>🧠</i><b>Meus erros</b><span>${totAb}</span><small>${ab.length} padrões em aberto · ${dom.length} dominados</small></div></div><div class="mmcol">${R.map((p) => mcard(p, 'r', foco)).join('')}</div></div>` : empty('Nenhum padrão com esse filtro.')) +
+      (resto.length ? `<div class="card" style="margin-top:16px"><h3>Em observação <em>abertos fora do top</em></h3><div class="strip">${resto.map((p) => `<span data-go="#/mapa?foco=${p.n}" style="cursor:pointer;border-color:${sevCor(p.abertos)}">#${p.n} ${esc(shortN(p.nome, 34))} · ${p.abertos}</span>`).join('')}</div></div>` : '') +
+      (dom.length ? `<div class="card" style="margin-top:16px"><h3>Dominados 🎉</h3><div class="strip">${dom.map((p) => `<span style="border-color:var(--g)">#${p.n} ${esc(shortN(p.nome, 34))}</span>`).join('')}</div></div>` : '') +
+      (D.candidatos.length ? `<div class="card" style="margin-top:16px"><h3>Candidatos a novo padrão <em>ideias que aparecem 2 vezes ou mais</em></h3><div class="strip">${D.candidatos.map((c) => `<span>${esc(c.ideia)} · ${c.vezes}×</span>`).join('')}</div></div>` : '');
+  },
+  after() { ligaMapa(); },
+};
+function ligaMapa() {
+  const mm = $('mm'); if (!mm) return; const svg = mm.querySelector('.mmsvg'), hub = mm.querySelector('.hub'), R = mm.getBoundingClientRect();
+  if (innerWidth < 1100 || !R.width) { svg.innerHTML = ''; return; }
+  const hr = hub.getBoundingClientRect(), hy = hr.top + hr.height / 2 - R.top, hx = hr.left + hr.width / 2 - R.left;
+  svg.setAttribute('viewBox', `0 0 ${R.width} ${R.height}`);
+  svg.innerHTML = [...mm.querySelectorAll('.mcard')].map((c) => {
+    const r = c.getBoundingClientRect(), l = c.dataset.side === 'l', x = (l ? r.right : r.left) - R.left, y = r.top + 28 - R.top, sx = hx + (l ? -1 : 1) * (hr.width / 2 - 4), m = (sx + x) / 2;
+    return `<path d="M${sx} ${hy} C${m} ${hy} ${m} ${y} ${x} ${y}" fill="none" stroke="${c.dataset.c}" stroke-width="2.5" opacity=".55"/><circle cx="${x}" cy="${y}" r="4.5" fill="${c.dataset.c}"/>`;
+  }).join('');
+}
+addEventListener('resize', () => { if (curView === 'mapa') ligaMapa(); });
+
+// ─── Minhas regras (detalhe) ───
+VIEWS.regras = {
+  title: '📘 Minhas regras', sub: 'As regras que você escreveu com as suas palavras, mais as fichas de calques do plano da professora.',
+  defs: [
+    { k: 'padrao', t: 'select', l: 'Padrão', o: [['', 'Todos'], ...uniq(D.regras.map((r) => r.n)).sort((a, b) => a - b).map((n) => [String(n), `#${n} ${(pad.find((p) => p.n === n) || {}).curto || ''}`])] },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'erro, regra ou frase…' },
+  ],
+  render(P) {
+    const q = norm(P.get('q')), L = D.regras.filter((r) => (!P.get('padrao') || String(r.n) === P.get('padrao')) && (!q || norm([r.ruim, r.bom, r.regra, r.frase, r.nome].join(' ')).includes(q))).sort((a, b) => b.data.localeCompare(a.data));
+    const C = ((D.plano4 || {}).calques || []).filter((c) => !q || norm([c.ideia, c.disse, c.diga].join(' ')).includes(q));
+    return mini([['regras escritas', L.length], ['padrões cobertos', uniq(L.map((r) => r.n)).length, 'var(--c)'], ['fichas de calques', C.length, 'var(--a)'], ['última regra', L[0] ? br(L[0].data) : '–', 'var(--g)']]) +
+      `<div style="columns:2 380px;column-gap:16px">${L.map((r) => `<div class="card rg" style="break-inside:avoid;margin-bottom:16px"><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--mu)"><span>#${r.n} ${esc(shortN(r.nome, 40))}</span><span>${br(r.data)}</span></div><div class="q"><span class="x">${esc(r.ruim)}</span><br><span class="ok">${esc(r.bom)}</span></div>${r.regra ? `<div class="r">🧠 ${esc(r.regra)}</div>` : ''}${r.frase ? `<div class="fr">✍️ ${esc(r.frase)}</div>` : ''}</div>`).join('') || `<div class="card">${empty('Nenhuma regra com esses filtros.')}</div>`}</div>` +
+      (C.length ? `<div class="card" style="margin-top:16px"><h3>Fichas de calques <em>${C.length}</em></h3><table><tr><th>Ideia</th><th>Você disse</th><th>Diga</th></tr>${C.map((c) => `<tr><td>${esc(c.ideia)}</td><td class="x">${esc(c.disse)}</td><td class="ok">${esc(c.diga)}</td></tr>`).join('')}</table></div>` : '');
+  },
+};
+
+// ─── Materiais (detalhe) ───
+const CATS = ['Vídeo', 'Apostila', 'Aula PPT', 'Análise', 'Deck Anki', 'Vocabulário', 'Prática'];
+VIEWS.material = {
+  title: '▤ Biblioteca de materiais', sub: 'Vídeos resumidos, apostilas, aulas em PowerPoint, decks do Anki, notas de vocabulário e práticas de fala e escuta.',
+  defs: [
+    { k: 'cat', t: 'chips', l: 'Tipo', o: [['', 'Todos'], ...CATS.filter((c) => D.materiais.some((m) => m.cat === c)).map((c) => [c, c])] },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'título, canal, assunto…' },
+    { k: 'ord', t: 'select', l: 'Ordenar', o: [['', 'Por tipo'], ['data', 'Mais recentes'], ['az', 'A → Z']] },
+  ],
+  render(P) {
+    const q = norm(P.get('q')), L = D.materiais.filter((m) => (!P.get('cat') || m.cat === P.get('cat')) && (!q || norm([m.titulo, m.det, m.cat].join(' ')).includes(q))), o = P.get('ord');
+    L.sort((a, b) => o === 'data' ? (b.data || '').localeCompare(a.data || '') : o === 'az' ? a.titulo.localeCompare(b.titulo) : CATS.indexOf(a.cat) - CATS.indexOf(b.cat));
+    return mini([['materiais', L.length], ['vídeos resumidos', L.filter((m) => m.cat === 'Vídeo').length, 'var(--c)'], ['aulas e apostilas', L.filter((m) => m.cat === 'Aula PPT' || m.cat === 'Apostila').length, 'var(--a)'], ['decks do Anki', L.filter((m) => m.cat === 'Deck Anki').length, 'var(--g)']]) +
+      `<div class="card"><h3>Materiais <em>${L.length}</em></h3>${L.length ? `<table><tr><th>Tipo</th><th>Título</th><th>Detalhes</th><th>Data</th></tr>${L.map((m) => `<tr><td><span class="badge" style="margin:0">${esc(m.cat)}</span></td><td><b>${m.link ? `<a href="${esc(m.link)}" target="_blank" rel="noopener" style="color:var(--c);text-decoration:none">${esc(m.titulo)} ↗</a>` : esc(m.titulo)}</b></td><td style="color:var(--mu)">${esc(m.det)}</td><td>${m.data ? br(m.data) : '–'}</td></tr>`).join('')}</table>` : empty('Nenhum material com esses filtros.')}</div>`;
+  },
+};
+
+// ─── seções da página principal: jornada e biblioteca ───
+(function () {
+  const NV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], W = 940, X = (i) => 70 + (i * (W - 140)) / 5, pos = Math.min(5, Math.max(0, K.nivelMedio - 1)), mp = Math.min(5, Math.max(0, K.meta - 1));
+  let g = `<defs><linearGradient id="rg1" gradientUnits="userSpaceOnUse" x1="${X(0)}" x2="${X(5)}" y1="0" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><line x1="${X(0)}" x2="${X(5)}" y1="92" y2="92" stroke="var(--grid)" stroke-width="8" stroke-linecap="round"/><line x1="${X(0)}" x2="${X(pos)}" y1="92" y2="92" stroke="url(#rg1)" stroke-width="8" stroke-linecap="round"/>`;
+  NV.forEach((n, i) => { const feito = i <= pos; g += `<circle cx="${X(i)}" cy="92" r="19" fill="${feito ? 'url(#rg1)' : 'var(--bg)'}" stroke="${feito ? 'none' : 'var(--grid)'}" stroke-width="3"/><text x="${X(i)}" y="97" text-anchor="middle" class="t" font-size="13" ${feito ? 'fill="#fff"' : ''}>${n}</text>`; });
+  const xp = X(0) + (X(5) - X(0)) * (pos / 5), xm = X(0) + (X(5) - X(0)) * (mp / 5);
+  g += `<path d="M${xp} 62 l-8 -14 h16 z" fill="var(--v)"/><text x="${xp}" y="36" text-anchor="middle" class="t" font-size="13">Você · ${K.nivelRotulo}</text><path d="M${xm} 122 l-8 14 h16 z" fill="var(--g)"/><text x="${xm}" y="156" text-anchor="middle" font-size="13" fill="var(--g)">Meta · ${K.metaRotulo}</text>`;
+  $('rotaNiv').innerHTML = `<svg viewBox="0 0 ${W} 170" width="100%">${g}</svg>`;
+  $('rotaSub').textContent = `média das habilidades ${K.nivelMedio.toFixed(1)} de 5`;
+  $('rotaEtapas').innerHTML = D.roteiro.map((r, i) => `<div class="card stage"><div class="k">${r.de} → ${r.para}${i === 0 ? '<span class="tag">próxima etapa</span>' : ''}</div><h4>${esc(r.titulo[0].toUpperCase() + r.titulo.slice(1))}</h4><div style="font-size:12.5px;color:var(--mu)">${esc(r.intro)}</div><ul>${r.pontos.filter((p) => !/:$/.test(p)).slice(0, 4).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>${r.ferramenta ? `<div style="font-size:12.5px"><b>Ferramenta:</b> ${esc(r.ferramenta)}</div>` : ''}${r.sinal ? `<div class="sg">🏁 <b>Sinal de que passou:</b> ${esc(r.sinal)}</div>` : ''}</div>`).join('');
+
+  const P4 = D.plano4, hj = toDay(D.hoje);
+  if (P4) {
+    const ini = toDay(P4.ini), fim = toDay(P4.fim), dec = Math.max(0, Math.min(28, hj - ini + 1));
+    $('planoSub').textContent = `${br(P4.ini)} a ${br(P4.fim)} · dia ${dec} de ${fim - ini + 1}`;
+    $('planoSem').innerHTML = `<div class="callout">🎯 <b>Meta:</b> ${esc(P4.meta)}</div><div class="bar" style="margin-bottom:6px"><i style="width:${(dec / (fim - ini + 1)) * 100}%"></i></div>` +
+      P4.semanas.map((s) => { const e = hj > toDay(s.fim) ? 'feito' : hj >= toDay(s.ini) ? 'agora' : ''; return `<div class="wk ${e}"><div class="nb">${s.n}</div><div><b>${esc(s.topico)}</b>${e === 'agora' ? '<span class="tag">esta semana</span>' : e === 'feito' ? '<span class="tag" style="background:rgba(52,211,153,.2);color:var(--g)">feita</span>' : ''}<div class="d">${br(s.ini)} a ${br(s.fim)}</div><div class="p">${esc(s.porque)}</div><div style="margin-top:6px"><code>${esc(s.cmd)}</code></div></div></div>`; }).join('');
+    $('calques').innerHTML = P4.calques.length ? `<table><tr><th>Ideia</th><th>Você disse</th><th>Diga</th></tr>${P4.calques.map((c) => `<tr><td>${esc(c.ideia)}</td><td class="x">${esc(c.disse)}</td><td class="ok">${esc(c.diga)}</td></tr>`).join('')}</table>` : empty('Sem fichas.');
+    $('emerg').innerHTML = P4.emergencia.map((e) => `<div class="it"><div class="ic">💬</div><div><b>${esc(e.situacao)}</b><span>${esc(e.frase)}</span></div></div>`).join('') || empty('Sem frases.');
+  } else { $('planoSem').innerHTML = empty('Plano de Ação não encontrado.'); $('calques').innerHTML = empty('–'); $('emerg').innerHTML = empty('–'); }
+
+  const CORES = ['var(--v)', 'var(--c)', 'var(--g)', 'var(--a)', 'var(--r)'], tot = D.rotina.reduce((s, r) => s + r.min, 0);
+  $('rotinaSub').textContent = `ideal ≈ ${tot} min por dia`;
+  $('rotina').innerHTML = `<div class="seg">${D.rotina.map((r, i) => `<i style="width:${(r.min / tot) * 100}%;background:${CORES[i % 5]}" data-tip="${esc(r.bloco)}: ${r.min} min"></i>`).join('')}</div>` +
+    D.rotina.map((r, i) => `<div class="it"><div class="ic" style="color:${CORES[i % 5]}">${r.min}′</div><div><b>${esc(r.bloco)}</b><span>${esc(r.atividade)}</span></div></div>`).join('') +
+    (P4 && P4.rotina.length ? `<h3 style="margin-top:18px">Versão mínima do plano <em>15 min</em></h3>${P4.rotina.map((r) => `<div class="it"><div class="ic">${esc(r.bloco.replace(/\.\s.*/, ''))}</div><div><b>${esc(r.bloco.replace(/^[A-Z]\.\s*/, ''))} · ${esc(r.min)}</b><span>${esc(r.fazer)} <code>${esc(r.cmd)}</code></span></div></div>`).join('')}` : '');
+
+  $('decksSub').textContent = `${D.decks.length} decks · ${nf(D.decks.reduce((s, d) => s + d.cartas, 0))} cartas`;
+  $('decksViz').innerHTML = hbars(D.decks.slice().sort((a, b) => b.cartas - a.cartas).map((d) => ({ l: d.nome, v: d.cartas, c: 'var(--v)', tip: `<b>${esc(d.nome)}</b><br>${d.estudadas} estudadas · ${d.dificeis} difíceis · ${d.correcoes} correções` })), (r) => nf(r.v));
+  $('vocViz').innerHTML = hbars(D.notasVoc.map((n) => ({ l: n.nome, v: n.itens, c: 'var(--c)', tip: `${n.itens} itens` })), (r) => nf(r.v));
+  const T = [['Vídeo', '🎬', 'vídeos resumidos'], ['Aula PPT', '🎓', 'aulas em PPT'], ['Apostila', '📄', 'apostilas'], ['Prática', '🎙️', 'práticas de fala e escuta'], ['Deck Anki', '🃏', 'decks do Anki'], ['Análise', '🔎', 'análises das aulas']];
+  $('tiles').innerHTML = T.map(([c, e, l]) => `<div class="tl" data-go="#/material?cat=${encodeURIComponent(c)}"><b>${e} ${D.materiais.filter((m) => m.cat === c).length}</b><span>${l}</span></div>`).join('');
+})();
+
 // ─── infraestrutura: roteador, barra de filtros, cliques ───
 let curView = '', curP = null;
 function sync() { const s = curP.toString(); history.replaceState(null, '', '#/' + curView + (s ? '?' + s : '')); }
-function drawResults() { $('dres').innerHTML = VIEWS[curView].render(curP); }
+function drawResults() { $('dres').innerHTML = VIEWS[curView].render(curP); if (VIEWS[curView].after) VIEWS[curView].after(curP); }
 function drawBar() {
   const v = VIEWS[curView], P = curP, host = $('fbar'), sel = (k, x) => (P.get(k) || '') === x;
   host.innerHTML = v.defs.map((d) => {

@@ -194,6 +194,11 @@ const server = http.createServer(async (req, res) => {
       if (!fs.existsSync(DASH_HTML)) await atualizaPainel();
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }); return res.end(fs.readFileSync(DASH_HTML));
     }
+    if (req.method === 'GET' && (u.pathname === '/mapa' || u.pathname === '/mapa.pdf')) {
+      const pdf = u.pathname.endsWith('.pdf'), arq = path.join(raiz, 'English', '5 - Meus Erros', 'Mapa Mental', 'Mapa Mental dos Erros.' + (pdf ? 'pdf' : 'html'));
+      if (!fs.existsSync(arq)) { res.writeHead(404); return res.end('Rode o /english-drill para gerar o mapa.'); }
+      res.writeHead(200, { 'content-type': pdf ? 'application/pdf' : 'text/html; charset=utf-8', 'cache-control': 'no-store' }); return res.end(fs.readFileSync(arq));
+    }
     if (req.method === 'GET' && u.pathname === '/api/audio') return servirAudio(req, res, u);
     const mf = u.pathname.match(/^\/api\/midia\/(\w+)\/fim$/);
     if (req.method === 'POST' && mf) {
