@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Dashboard</title>
+<!-- GERADO por .claude/skills/english-drill/scripts/dashboard.mjs. Não edite à mão: rode o script. -->
+<style>
+:root{--bg:#080a14;--bg2:#0e1224;--card:rgba(255,255,255,.045);--bd:rgba(255,255,255,.09);--tx:#e8ebf5;--mu:#8a91ab;--v:#8b5cf6;--c:#22d3ee;--g:#34d399;--a:#fbbf24;--r:#fb7185;--b:#60a5fa;--sh:0 10px 40px rgba(0,0,0,.35);--grid:rgba(255,255,255,.07);--l0:rgba(255,255,255,.06)}
+[data-theme=light]{--bg:#f3f5fb;--bg2:#e9edf8;--card:rgba(255,255,255,.85);--bd:rgba(20,30,70,.1);--tx:#161a2e;--mu:#5d6585;--sh:0 8px 30px rgba(40,50,100,.12);--grid:rgba(20,30,70,.09);--l0:rgba(20,30,70,.07)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:15px/1.5 Inter,"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--tx);background:radial-gradient(1100px 600px at 85% -10%,rgba(139,92,246,.22),transparent 60%),radial-gradient(900px 500px at -10% 10%,rgba(34,211,238,.14),transparent 55%),var(--bg);min-height:100vh}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;padding:26px 18px;border-right:1px solid var(--bd);background:linear-gradient(180deg,var(--bg2),transparent);display:flex;flex-direction:column;gap:6px}
+.logo{display:flex;gap:11px;align-items:center;margin-bottom:22px}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--v),var(--c));display:grid;place-items:center;font-style:normal;font-weight:800;box-shadow:0 6px 20px rgba(139,92,246,.45);color:#fff}
+.logo b{display:block;font-size:15px;letter-spacing:.2px}.logo small{color:var(--mu);font-size:12px}
+nav a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;color:var(--mu);text-decoration:none;font-size:14px;transition:.15s}
+nav a:hover,nav a.on{background:var(--card);color:var(--tx)}nav a.on{box-shadow:inset 3px 0 0 var(--v)}
+.side-f{margin-top:auto;font-size:12px;color:var(--mu);display:flex;flex-direction:column;gap:10px}
+button.th{background:var(--card);border:1px solid var(--bd);color:var(--tx);border-radius:10px;padding:8px;cursor:pointer;font:inherit;font-size:13px}
+main{padding:30px 34px 60px;max-width:1500px;width:100%}
+header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+h1{font-size:30px;letter-spacing:-.5px}h1 span{background:linear-gradient(90deg,var(--v),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mu);margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;background:var(--card);border:1px solid var(--bd);font-size:12.5px;color:var(--mu)}
+.pill b{color:var(--tx)}.dot{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g)}
+section{margin-top:34px;scroll-margin-top:20px}
+section>h2{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}section>h2 small{font-weight:400;color:var(--mu);font-size:13px}
+.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g21{grid-template-columns:2fr 1fr}.g12{grid-template-columns:1fr 2fr}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh);backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.card h3{font-size:13px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.8px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
+.card h3 em{font-style:normal;text-transform:none;letter-spacing:0;font-weight:400;font-size:12px}
+.kpi{padding:18px 20px}.kpi .v{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1.1}.kpi .l{color:var(--mu);font-size:13px;margin-top:4px}.kpi .d{font-size:12px;margin-top:8px;color:var(--mu)}
+.kpi::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--k,var(--v));opacity:.16;filter:blur(8px)}
+.up{color:var(--g)}.dn{color:var(--r)}
+.hero{display:grid;grid-template-columns:1.1fr 1.4fr;gap:16px}
+.hero .card{min-height:260px}
+.gauge{display:flex;align-items:center;gap:22px}.gauge .big{font-size:58px;font-weight:800;letter-spacing:-2px;background:linear-gradient(135deg,var(--v),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.bar{height:9px;border-radius:9px;background:var(--l0);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--v),var(--c))}
+.list{display:flex;flex-direction:column;gap:10px}
+.it{display:flex;gap:12px;padding:12px 14px;border-radius:13px;background:var(--l0);border:1px solid transparent}
+.it .ic{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:15px}
+.it b{display:block;font-size:14px}.it span{color:var(--mu);font-size:12.5px}.it .tg{font-size:10.5px;text-transform:uppercase;letter-spacing:.7px;color:var(--mu);margin-top:3px;display:block}
+.bad .ic{background:rgba(251,113,133,.16)}.good .ic{background:rgba(52,211,153,.16)}.next .ic{background:rgba(139,92,246,.2)}
+.bad.alto{border-color:rgba(251,113,133,.35)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mu);margin-top:10px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+svg text{font-family:inherit;fill:var(--mu);font-size:11px}svg .t{fill:var(--tx)}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:13px}
+.x{color:var(--r);text-decoration:line-through;text-decoration-color:rgba(251,113,133,.5)}.ok{color:var(--g)}
+.err{padding:12px 0;border-bottom:1px solid var(--bd)}.err:last-child{border:0}.err small{color:var(--mu);display:block;margin-top:3px}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:11px;background:var(--l0);color:var(--mu);margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--mu);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--bd)}td{padding:8px;border-bottom:1px solid var(--bd)}tr:last-child td{border:0}
+.tip{position:fixed;pointer-events:none;background:#0b0f1f;color:#e8ebf5;border:1px solid rgba(255,255,255,.15);padding:7px 10px;border-radius:9px;font-size:12px;z-index:50;display:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.empty{color:var(--mu);font-size:13px;padding:20px 0;text-align:center}
+[hidden]{display:none!important}
+[data-go]{cursor:pointer;transition:transform .15s,border-color .15s}.card[data-go]:hover{transform:translateY(-2px);border-color:rgba(139,92,246,.55)}
+div[data-go]:hover{filter:brightness(1.25)}
+a.more{font-size:12px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--c);text-decoration:none;white-space:nowrap}a.more:hover{text-decoration:underline}
+.nl{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--mu);margin:16px 12px 4px}
+a.back{display:inline-flex;gap:6px;color:var(--c);text-decoration:none;font-size:14px;margin-bottom:12px}a.back:hover{text-decoration:underline}
+.dh{font-size:28px}#detail .grid{align-items:start}
+.fbar{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;margin:18px 0 18px;padding:16px 18px;position:sticky;top:8px;z-index:20;backdrop-filter:blur(18px);background:var(--bg2)}
+.f{display:flex;flex-direction:column;gap:5px;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--mu)}.f.grow{flex:1;min-width:190px}
+.f select,.f input[type=search]{background:var(--l0);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;text-transform:none;letter-spacing:0;min-width:140px;outline:none}
+.f select:focus,.f input:focus{border-color:var(--v)}.f select option{background:var(--bg2);color:var(--tx)}
+.f.tg{flex-direction:row;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:13px;color:var(--tx);padding-bottom:8px;cursor:pointer}.f.tg input{accent-color:var(--v);width:16px;height:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button,.clear,.ctx{background:var(--l0);color:var(--mu);border:1px solid var(--bd);border-radius:99px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;text-transform:none;letter-spacing:0}
+.chips button:hover,.clear:hover{color:var(--tx)}.chips button.on{background:linear-gradient(135deg,var(--v),#6d5cf0);color:#fff;border-color:transparent}
+.clear{margin-left:auto;margin-bottom:2px}.ctx{color:var(--c);border-color:rgba(34,211,238,.4)}
+.mini{padding:14px 18px}.mini .v{font-size:26px;font-weight:800;letter-spacing:-.5px}.mini .l{font-size:12px;color:var(--mu)}
+.cnt{color:var(--mu);font-size:13px;margin:6px 2px 12px}
+.erritem{display:grid;grid-template-columns:1.2fr 1fr;gap:6px 20px;padding:14px 16px;border-radius:14px;background:var(--l0);margin-bottom:10px;font-size:14px}.erritem .meta{grid-column:1/-1;color:var(--mu);font-size:12.5px}
+.venc{color:var(--r)!important}.stt{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11.5px;font-weight:600;color:#0a0d18}
+button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:9px 20px;font:inherit;cursor:pointer}
+@media(max-width:900px){.erritem{grid-template-columns:1fr}.fbar{position:static}}
+@media(max-width:1100px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;border:0;padding:16px}.side-f{display:none}nav{display:flex;flex-wrap:wrap}.g4{grid-template-columns:repeat(2,1fr)}.g3,.g21,.g12,.hero,.g2{grid-template-columns:1fr}main{padding:18px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="logo"><i>EN</i><div><b>English Hub</b><small>Painel de estudos</small></div></div>
+  <nav id="nav">
+    <a href="#visao">◎ Visão geral</a><a href="#const">▦ Constância</a><a href="#desemp">↗ Desempenho</a><a href="#hab">✦ Habilidades</a>
+    <a href="#erros">⚠ Erros e padrões</a><a href="#vocab">Aa Vocabulário</a><a href="#livro">▤ Livro e aulas</a><a href="#fluxo">⇢ Fluxogramas</a>
+  <div class="nl">Detalhes</div>
+    <a href="#/sessoes">◷ Sessões</a><a href="#/erros">✎ Erros</a><a href="#/vocab">Aa Palavras</a><a href="#/livro">▥ Unidades do livro</a>
+  </nav>
+  <div class="side-f"><div id="gen"></div><button class="th" id="th">☾ / ☀ Tema</button></div>
+</aside>
+<main>
+  <div id="detail" hidden></div>
+  <div id="dash">
+  <header class="top">
+    <div><h1>Meu inglês, <span>em números</span></h1><p class="sub" id="sub"></p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap" id="pills"></div>
+  </header>
+
+  <section id="visao" style="margin-top:0">
+    <div class="grid g4" id="kpis"></div>
+    <div class="hero" style="margin-top:16px">
+      <div class="card"><h3>Meu nível <em>média das 8 habilidades</em></h3><div id="nivel"></div></div>
+      <div class="card"><h3>Radar de habilidades <em>meta B2</em></h3><div id="radar"></div></div>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <div class="card"><h3>🔴 Pontos a melhorar</h3><div class="list" id="melhorar"></div></div>
+      <div class="card"><h3>🟢 Pontos fortes</h3><div class="list" id="bons"></div></div>
+      <div class="card"><h3>🎯 Próximas ações</h3><div class="list" id="proximos"></div></div>
+    </div>
+  </section>
+
+  <section id="const"><h2>Constância <small id="constSub"></small></h2>
+    <div class="grid g21">
+      <div class="card"><h3>Calendário de estudo <em>últimas 26 semanas</em></h3><div id="heat"></div><div class="legend"><span>menos</span><span id="heatLeg"></span><span>mais</span></div></div>
+      <div class="card"><h3>Sequência</h3><div id="streak"></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Questões por dia <em>acertos x erros</em></h3><div id="qdia"></div></div>
+      <div class="card"><h3>Atividade registrada por dia <em>erros novos e palavras</em></h3><div id="atv"></div></div>
+    </div>
+  </section>
+
+  <section id="desemp"><h2>Desempenho</h2>
+    <div class="grid g21">
+      <div class="card"><h3>Taxa de acerto por dia <em>meta 80%</em></h3><div id="linha"></div></div>
+      <div class="card"><h3>Tipos de sessão</h3><div id="donut"></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Acerto por tópico <a class="more" href="#/sessoes">Detalhar →</a></h3><div id="topicos"></div></div>
+      <div class="card"><h3>Sessões recentes <a class="more" href="#/sessoes">Ver tudo →</a></h3><div id="recentes"></div></div>
+    </div>
+  </section>
+
+  <section id="hab"><h2>Habilidades <small>escala CEFR: 1 = A1 · 2 = A2 · 3 = B1 · 4 = B2 · 5 = C1</small></h2>
+    <div class="grid g12">
+      <div class="card"><h3>Distância até a meta</h3><div id="skbars"></div></div>
+      <div class="card"><h3>Evidências <em>medido x estimado</em></h3><div id="sktab"></div></div>
+    </div>
+  </section>
+
+  <section id="erros"><h2>Erros e padrões</h2>
+    <div class="grid g21">
+      <div class="card"><h3>Padrões de erro <a class="more" href="#/erros">Ver todos os erros →</a></h3><div id="pad"></div><div class="legend"><span><i style="background:var(--g)"></i>resolvidos</span><span><i style="background:var(--r)"></i>abertos</span></div></div>
+      <div class="card"><h3>Memória: caixas de revisão <em>1 = novo · 5 = fixo</em></h3><div id="caixas"></div><div class="legend"><span><i style="background:var(--v)"></i>erros ativos</span><span><i style="background:var(--c)"></i>palavras</span></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Erros que mais se repetem <a class="more" href="#/erros?tipo=ativo">Ver todos →</a></h3><div id="top"></div></div>
+      <div class="card"><h3>Candidatos a novos padrões & verbos</h3><div id="cand"></div></div>
+    </div>
+  </section>
+
+  <section id="vocab"><h2>Vocabulário</h2>
+    <div class="grid g3">
+      <div class="card"><h3>Banco de palavras <a class="more" href="#/vocab">Ver palavras →</a></h3><div id="pal"></div></div>
+      <div class="card" style="grid-column:span 2"><h3>Palavras aprendidas ao longo do tempo <em>acumulado</em></h3><div id="palTempo"></div></div>
+    </div>
+  </section>
+
+  <section id="livro"><h2>Livro e aulas <small>Essential Grammar in Use · 115 unidades</small></h2>
+    <div class="grid g21">
+      <div class="card"><h3>Trilha do livro <span><em id="livroSub"></em> <a class="more" href="#/livro">Ver unidades →</a></span></h3><div id="trilha"></div><div class="legend" id="trilhaLeg"></div></div>
+      <div class="card"><h3>Aulas da professora</h3><div id="aulas"></div></div>
+    </div>
+  </section>
+
+  <section id="fluxo"><h2>Fluxogramas <small>como o seu estudo funciona, com números reais</small></h2>
+    <div class="grid" style="gap:16px">
+      <div class="card"><h3>1 · Seu dia de estudo</h3><div id="f1"></div></div>
+      <div class="card"><h3>2 · Ciclo do erro e repetição espaçada</h3><div id="f2"></div></div>
+      <div class="card"><h3>3 · Como este painel se atualiza</h3><div id="f3"></div></div>
+    </div>
+  </section>
+  </div>
+</main>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const D = /*__DATA__*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const K = D.kpi, nf = (n) => (n ?? 0).toLocaleString('pt-BR');
+const toDay = (s) => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d) / 86400000; };
+const fromDay = (n) => new Date(n * 86400000).toISOString().slice(0, 10);
+const br = (s) => s.slice(8, 10) + '/' + s.slice(5, 7);
+const empty = (t) => `<div class="empty">${t}</div>`;
+const pctColor = (p) => (p >= 80 ? 'var(--g)' : p >= 60 ? 'var(--a)' : 'var(--r)');
+const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const lvl = (x) => CEFR[Math.min(4, Math.max(0, Math.floor(x + 1e-9) - 1))] + (x % 1 >= 0.5 ? '+' : '');
+
+// tooltip
+const tip = $('tip');
+document.addEventListener('mousemove', (e) => {
+  const t = e.target.closest('[data-tip]');
+  if (!t) { tip.style.display = 'none'; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = 'block';
+  tip.style.left = Math.min(innerWidth - tip.offsetWidth - 10, e.clientX + 14) + 'px'; tip.style.top = e.clientY + 14 + 'px';
+});
+
+// header
+$('sub').textContent = `Dados acumulados desde ${br(D.inicio)} · ${nf(K.sessoes)} sessões · ${nf(K.questoes)} questões`;
+$('pills').innerHTML = `<span class="pill"><span class="dot"></span>Atualizado <b>${esc(D.gerado.slice(0, 16).replace('T', ' '))}</b></span>` +
+  (D.topicoSemana ? `<span class="pill">Tópico da semana <b>${esc(D.topicoSemana)}</b></span>` : '') + `<span class="pill">Meta <b>${esc(K.metaRotulo)}</b></span>`;
+$('gen').textContent = 'Gerado por dashboard.mjs ao fim de cada sessão.';
+
+// KPIs
+const kp = [
+  ['🔥', 'Sequência atual', K.sequencia + (K.sequencia === 1 ? ' dia' : ' dias'), `Maior: ${K.maior} dias`, 'var(--a)'],
+  ['📅', 'Dias estudados', `${K.diasCumpridos}/${K.diasDecorridos}`, `${Math.round((K.diasCumpridos / K.diasDecorridos) * 100)}% de constância`, 'var(--g)'],
+  ['🎯', 'Taxa de acerto', (K.pct ?? 0) + '%', K.tendencia === null ? `${nf(K.acertos)} acertos` : `<span class="${K.tendencia >= 0 ? 'up' : 'dn'}">${K.tendencia >= 0 ? '▲' : '▼'} ${Math.abs(K.tendencia)} pts</span> vs início`, 'var(--c)'],
+  ['🧠', 'Nível médio', K.nivelRotulo, `Meta ${K.metaRotulo} · faltam ${Math.max(0, K.meta - K.nivelMedio).toFixed(1)} nível`, 'var(--v)'],
+  ['⚠️', 'Erros abertos', nf(K.abertos), `${K.ativos} ativos · ${K.fila} na fila`, 'var(--r)'],
+  ['⏰', 'Revisões vencidas', nf(K.vencidos + K.palavrasVenc), `${K.vencidos} erros · ${K.palavrasVenc} palavras`, 'var(--a)'],
+  ['📘', 'Vocabulário', nf(K.palavras), `${K.palavrasConhecidas} conhecidas · ${K.palavrasAprendendo} aprendendo`, 'var(--b)'],
+  ['🏆', 'Dominados', nf(K.dominados), `${nf(K.vezes)} erros registrados no total`, 'var(--g)'],
+];
+$('kpis').innerHTML = kp.map(([i, l, v, d, c]) => `<div class="card kpi" style="--k:${c}"><div class="l">${i} ${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join('');
+
+// nível
+{
+  const p = Math.min(100, (K.nivelMedio / K.meta) * 100);
+  $('nivel').innerHTML = `<div class="gauge"><div class="big">${esc(K.nivelRotulo)}</div><div style="flex:1"><div style="font-size:13px;color:var(--mu);margin-bottom:6px">Rumo ao <b style="color:var(--tx)">${esc(K.metaRotulo)}</b> (meta Forward Deployed Engineer)</div><div class="bar"><i style="width:${p}%"></i></div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:5px"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div></div></div>
+  <div class="list" style="margin-top:20px">${D.skills.slice().sort((a, b) => b.nivel - a.nivel).slice(0, 3).map((s) => `<div class="it"><div class="ic" style="background:rgba(139,92,246,.18)">✦</div><div><b>${esc(s.nome)} · ${s.rotulo}</b><span>${esc(s.evidencia)}</span></div></div>`).join('')}</div>`;
+}
+
+// radar
+{
+  const S = D.skills, n = S.length, W = 460, H = 330, cx = W / 2, cy = H / 2 + 4, R = 118;
+  if (!n) $('radar').innerHTML = empty('Sem habilidades.');
+  else {
+    const pt = (i, v) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / n; return [cx + Math.cos(a) * (R * v) / 5, cy + Math.sin(a) * (R * v) / 5]; };
+    const poly = (f) => S.map((s, i) => pt(i, f(s)).join(',')).join(' ');
+    let g = '';
+    for (let r = 1; r <= 5; r++) g += `<polygon points="${S.map((_, i) => pt(i, r).join(',')).join(' ')}" fill="none" stroke="var(--grid)"/>`;
+    g += S.map((_, i) => `<line x1="${cx}" y1="${cy}" x2="${pt(i, 5)[0]}" y2="${pt(i, 5)[1]}" stroke="var(--grid)"/>`).join('');
+    g += [1, 2, 3, 4, 5].map((r) => `<text x="${cx + 4}" y="${cy - (R * r) / 5 + 3}" font-size="9">${CEFR[r - 1]}</text>`).join('');
+    g += `<polygon points="${poly(() => K.meta)}" fill="none" stroke="var(--g)" stroke-dasharray="5 4" opacity=".8"/>`;
+    g += `<polygon points="${poly((s) => s.nivel)}" fill="rgba(139,92,246,.28)" stroke="var(--v)" stroke-width="2.2"/>`;
+    g += S.map((s, i) => { const [x, y] = pt(i, s.nivel), [lx, ly] = pt(i, 5.9); const m = /medido/i.test(s.origem); return `<circle cx="${x}" cy="${y}" r="4.5" fill="${m ? 'var(--c)' : 'var(--v)'}" stroke="var(--bg)" stroke-width="2" data-tip="<b>${esc(s.nome)}</b><br>${s.rotulo} · ${esc(s.origem)}"/><text x="${lx}" y="${ly + 4}" text-anchor="${lx < cx - 8 ? 'end' : lx > cx + 8 ? 'start' : 'middle'}" class="t" font-size="12">${esc(s.nome)}</text>`; }).join('');
+    $('radar').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="legend"><span><i style="background:var(--v)"></i>estimado</span><span><i style="background:var(--c)"></i>medido</span><span><i style="background:var(--g)"></i>meta ${esc(K.metaRotulo)}</span></div>`;
+  }
+}
+
+// insights
+const item = (cls, ic, t, d, tag, extra = '') => `<div class="it ${cls} ${extra}"><div class="ic">${ic}</div><div><b>${esc(t)}</b><span>${esc(d)}</span>${tag ? `<em class="tg">${esc(tag)}</em>` : ''}</div></div>`;
+$('melhorar').innerHTML = D.insights.melhorar.map((i) => item('bad', '▼', i.t, i.d, i.tag, i.nivel)).join('') || empty('Nada crítico agora. 🎉');
+$('bons').innerHTML = D.insights.bons.map((i) => item('good', '▲', i.t, i.d, i.tag)).join('') || empty('Estude mais alguns dias para ver seus pontos fortes.');
+$('proximos').innerHTML = D.insights.proximos.map((i) => item('next', '➜', i.t, i.d, '')).join('');
+
+// heatmap
+{
+  const WK = 26, C = 14, P = 18, X0 = 30, Y0 = 22, td = toDay(D.hoje);
+  const dom = td - ((td + 4) % 7), d0 = dom - (WK - 1) * 7, map = {};
+  D.dias.forEach((d) => (map[d.data] = d));
+  const mes = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const col = (n) => ['var(--l0)', 'rgba(52,211,153,.35)', 'rgba(52,211,153,.6)', 'rgba(52,211,153,.82)', '#34d399'][n];
+  const lv = (d) => (!d ? 0 : d.sessoes >= 4 ? 4 : d.sessoes === 3 ? 3 : d.sessoes === 2 ? 2 : 1);
+  let g = '', lab = '', mA = -1;
+  for (let w = 0; w < WK; w++) {
+    const m = new Date((d0 + w * 7 + 3) * 864e5).getUTCMonth();
+    if (m !== mA && w > 0) lab += `<text x="${X0 + w * P}" y="12">${mes[m]}</text>`; mA = m;
+    for (let i = 0; i < 7; i++) {
+      const d = d0 + w * 7 + i; if (d > td) continue;
+      const k = map[fromDay(d)], s = fromDay(d);
+      g += `<rect x="${X0 + w * P}" y="${Y0 + i * P}" width="${C}" height="${C}" rx="4" fill="${col(lv(k))}" ${d === td ? 'stroke="var(--v)" stroke-width="1.6"' : ''} ${k ? `data-go="#/sessoes?data=${s}" style="cursor:pointer"` : ''} data-tip="<b>${br(s)}</b><br>${k ? `${k.sessoes} sessão(ões) · ${k.ac}/${k.total} acertos` : 'sem estudo'}"/>`;
+    }
+  }
+  const dl = [[0, 'dom'], [2, 'ter'], [4, 'qui'], [6, 'sáb']].map(([i, s]) => `<text x="0" y="${Y0 + i * P + 11}">${s}</text>`).join('');
+  $('heat').innerHTML = `<svg viewBox="0 0 ${X0 + WK * P + 4} ${Y0 + 7 * P + 4}" width="100%">${lab}${dl}${g}</svg>`;
+  $('heatLeg').innerHTML = [0, 1, 2, 3, 4].map((n) => `<i style="background:${col(n)};margin:0 2px;width:12px;height:12px;border-radius:4px;display:inline-block;vertical-align:-2px"></i>`).join('');
+  $('constSub').textContent = `${K.diasCumpridos} de ${K.diasDecorridos} dias cumpridos`;
+}
+
+// streak
+{
+  const dias7 = []; for (let i = 6; i >= 0; i--) { const s = fromDay(toDay(D.hoje) - i); dias7.push([s, D.dias.find((d) => d.data === s)]); }
+  const nm = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
+  $('streak').innerHTML = `<div style="text-align:center"><div style="font-size:64px;font-weight:800;line-height:1;background:linear-gradient(135deg,var(--a),var(--r));-webkit-background-clip:text;background-clip:text;color:transparent">${K.sequencia}</div><div style="color:var(--mu);margin:4px 0 18px">dias seguidos 🔥 · recorde ${K.maior}</div>
+  <div style="display:flex;gap:8px;justify-content:center">${dias7.map(([s, d]) => `<div style="text-align:center"><div style="width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:${d ? 'linear-gradient(135deg,var(--g),var(--c))' : 'var(--l0)'};color:${d ? '#06231a' : 'var(--mu)'};font-weight:700" data-tip="${br(s)}">${d ? '✓' : '·'}</div><div style="font-size:11px;color:var(--mu);margin-top:4px">${nm[new Date(toDay(s) * 864e5).getUTCDay()]}</div></div>`).join('')}</div>
+  <div style="margin-top:18px;font-size:13px;color:var(--mu)">${K.semDias === 0 ? 'Hoje já conta. ✅' : K.semDias === 1 ? 'Estude hoje para manter a sequência.' : K.semDias ? `${K.semDias} dias parado. A versão mínima de 10 min já conta.` : ''}</div></div>`;
+}
+
+// helpers de barras verticais
+function cols(rows, W, H, series, fmtTip) {
+  const n = rows.length; if (!n) return empty('Sem dados ainda.');
+  const L = 34, B = 24, T = 10, bw = Math.min(46, ((W - L) / n) * 0.62), gap = (W - L) / n;
+  const mx = Math.max(1, ...rows.map((r) => series.reduce((s, k) => s + (r[k.k] || 0), 0))), step = Math.ceil(mx / 4);
+  const top = step * 4; let g = '';
+  for (let i = 0; i <= 4; i++) { const y = T + (H - T - B) * (1 - i / 4); g += `<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--grid)"/><text x="${L - 6}" y="${y + 3}" text-anchor="end">${i * step}</text>`; }
+  rows.forEach((r, i) => {
+    let y = H - B; const x = L + i * gap + (gap - bw) / 2;
+    series.forEach((k) => { const h = ((r[k.k] || 0) / top) * (H - T - B); y -= h; if (h > 0) g += `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="5" fill="${k.c}" data-tip="${fmtTip(r)}"/>`; });
+    if (n <= 16 || i % Math.ceil(n / 12) === 0) g += `<text x="${x + bw / 2}" y="${H - 7}" text-anchor="middle">${br(r.data)}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+}
+$('qdia').innerHTML = cols(D.dias.map((d) => ({ data: d.data, ok: d.ac, ko: d.total - d.ac, t: d.total, p: d.pct })), 560, 250, [{ k: 'ok', c: 'var(--g)' }, { k: 'ko', c: 'var(--r)' }], (r) => `<b>${br(r.data)}</b><br>${r.ok}/${r.t} acertos (${r.p}%)`) + `<div class="legend"><span><i style="background:var(--g)"></i>acertos</span><span><i style="background:var(--r)"></i>erros</span></div>`;
+{
+  const all = [...new Set([...Object.keys(D.erroPorDia), ...Object.keys(D.palavrasPorDia)])].sort();
+  $('atv').innerHTML = cols(all.map((s) => ({ data: s, e: D.erroPorDia[s] || 0, w: D.palavrasPorDia[s] || 0 })), 560, 250, [{ k: 'e', c: 'var(--v)' }, { k: 'w', c: 'var(--c)' }], (r) => `<b>${br(r.data)}</b><br>${r.e} erros novos · ${r.w} palavras novas`) + `<div class="legend"><span><i style="background:var(--v)"></i>erros novos</span><span><i style="background:var(--c)"></i>palavras novas</span></div>`;
+}
+
+// linha de acerto
+{
+  const R = D.dias.filter((d) => d.pct !== null), W = 700, H = 260, L = 36, B = 26, T = 12;
+  if (R.length < 2) $('linha').innerHTML = empty('Precisa de pelo menos 2 dias de estudo.');
+  else {
+    const x = (i) => L + (i * (W - L - 14)) / (R.length - 1), y = (p) => T + (H - T - B) * (1 - p / 100);
+    let g = [0, 25, 50, 75, 100].map((p) => `<line x1="${L}" x2="${W}" y1="${y(p)}" y2="${y(p)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(p) + 3}" text-anchor="end">${p}%</text>`).join('');
+    g += `<line x1="${L}" x2="${W}" y1="${y(80)}" y2="${y(80)}" stroke="var(--g)" stroke-dasharray="5 4" opacity=".7"/>`;
+    const pts = R.map((d, i) => [x(i), y(d.pct)]);
+    const path = pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ');
+    g += `<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient></defs><path d="${path} L${pts[pts.length - 1][0]} ${y(0)} L${pts[0][0]} ${y(0)}Z" fill="url(#ga)"/><path d="${path}" fill="none" stroke="var(--v)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+    g += R.map((d, i) => `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="5.5" fill="${pctColor(d.pct)}" stroke="var(--bg)" stroke-width="2.5" data-tip="<b>${br(d.data)}</b><br>${d.pct}% · ${d.ac}/${d.total} em ${d.sessoes} sessão(ões)"/>${R.length <= 14 || i % Math.ceil(R.length / 12) === 0 ? `<text x="${pts[i][0]}" y="${H - 8}" text-anchor="middle">${br(d.data)}</text>` : ''}`).join('');
+    $('linha').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+  }
+}
+
+// donut
+{
+  const G = D.porGrupo.filter((g) => g.sessoes > 0), tot = G.reduce((s, g) => s + g.sessoes, 0), cs = ['var(--v)', 'var(--c)', 'var(--g)', 'var(--a)', 'var(--r)', 'var(--b)', '#f472b6', '#a3e635'];
+  if (!tot) $('donut').innerHTML = empty('Sem sessões.');
+  else {
+    const r = 62, c = 2 * Math.PI * r; let off = 0;
+    const arcs = G.map((g, i) => { const l = (g.sessoes / tot) * c; const a = `<circle r="${r}" cx="90" cy="90" fill="none" stroke="${cs[i % 8]}" stroke-width="22" stroke-dasharray="${l - 2} ${c - l + 2}" stroke-dashoffset="${-off}" transform="rotate(-90 90 90)" data-tip="<b>${esc(g.grupo)}</b><br>${g.sessoes} sessões · ${g.pct}% de acerto"/>`; off += l; return a; }).join('');
+    $('donut').innerHTML = `<div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><svg viewBox="0 0 180 180" width="170">${arcs}<text x="90" y="88" text-anchor="middle" class="t" style="font-size:28px;font-weight:800">${tot}</text><text x="90" y="106" text-anchor="middle">sessões</text></svg><div class="list" style="gap:7px;flex:1;min-width:130px">${G.map((g, i) => `<div style="display:flex;justify-content:space-between;font-size:13px;gap:8px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${cs[i % 8]};margin-right:8px"></i>${esc(g.grupo)}</span><b>${g.sessoes}</b></div>`).join('')}</div></div>`;
+  }
+}
+
+// tópicos
+$('topicos').innerHTML = D.topicos.length ? D.topicos.slice(0, 9).map((t) => `<div style="margin-bottom:12px" data-go="#/sessoes?topico=${encodeURIComponent(t.topico)}" data-tip="${t.ac}/${t.total} acertos em ${t.sessoes} sessões"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>${esc(t.topico)}</span><b style="color:${pctColor(t.pct)}">${t.pct}% <small style="color:var(--mu);font-weight:400">(${t.total})</small></b></div><div class="bar"><i style="width:${t.pct}%;background:${pctColor(t.pct)}"></i></div></div>`).join('') : empty('Sem tópicos ainda.');
+$('recentes').innerHTML = `<table><tr><th>Data</th><th>Sessão</th><th>Acerto</th></tr>${D.sessoes.slice(0, 9).map((s) => `<tr><td>${br(s.data)}</td><td>${esc(s.raw.length > 38 ? s.raw.slice(0, 36) + '…' : s.raw)}</td><td style="color:${s.total ? pctColor((s.ac / s.total) * 100) : 'var(--mu)'}">${s.total ? `${s.ac}/${s.total}` : '–'}</td></tr>`).join('')}</table>`;
+
+// habilidades
+{
+  $('skbars').innerHTML = D.skills.map((s) => { const p = (s.nivel / 5) * 100, mt = (K.meta / 5) * 100, m = /medido/i.test(s.origem); return `<div style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px"><span>${esc(s.nome)}</span><b>${s.rotulo} <small style="color:var(--mu);font-weight:400">${s.nivel}</small></b></div><div class="bar" style="position:relative;overflow:visible"><i style="width:${p}%;background:${m ? 'linear-gradient(90deg,var(--c),var(--b))' : 'linear-gradient(90deg,var(--v),#c084fc)'}"></i><span style="position:absolute;left:${mt}%;top:-4px;width:2px;height:17px;background:var(--g);border-radius:2px" data-tip="Meta ${esc(K.metaRotulo)}"></span></div></div>`; }).join('');
+  $('sktab').innerHTML = `<table><tr><th>Habilidade</th><th>Nível</th><th>Origem</th><th>Evidência</th></tr>${D.skills.map((s) => `<tr><td>${esc(s.nome)}</td><td><b>${s.rotulo}</b></td><td><span class="badge" style="${/medido/i.test(s.origem) ? 'color:var(--c)' : ''}">${esc(s.origem)}</span></td><td style="color:var(--mu)">${esc(s.evidencia)}</td></tr>`).join('')}</table>` +
+    (D.skillHist.length ? `<h3 style="margin-top:18px">Histórico de mudanças</h3>${D.skillHist.slice(-4).map((h) => `<div style="font-size:12.5px;color:var(--mu);padding:4px 0">${br(h.data)} · <b style="color:var(--tx)">${esc(h.skill)}</b> ${esc(h.de)} → ${esc(h.para)} · ${esc(h.motivo)}</div>`).join('')}` : '');
+}
+
+// padrões
+{
+  const P = D.padroes.slice().sort((a, b) => b.abertos - a.abertos || b.vezes - a.vezes), mx = Math.max(1, ...P.map((p) => p.vezes));
+  $('pad').innerHTML = P.length ? P.map((p) => `<div style="margin-bottom:11px" data-go="#/erros?padrao=${p.n}" data-tip="<b>#${p.n} ${esc(p.nome)}</b><br>${p.vezes} ocorrências · ${p.abertos} abertas"><div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:4px"><span><span class="badge">#${p.n}</span>${esc(p.curto)}</span><b>${p.abertos}<small style="color:var(--mu);font-weight:400"> / ${p.vezes}</small></b></div><div class="bar" style="display:flex;background:transparent;gap:2px"><i style="width:${((p.vezes - p.abertos) / mx) * 100}%;background:var(--g);border-radius:4px"></i><i style="width:${(p.abertos / mx) * 100}%;background:var(--r);border-radius:4px"></i></div></div>`).join('') : empty('Sem padrões.');
+}
+{
+  const a = D.caixas.erros, b = D.caixas.palavras, W = 380, H = 230, L = 28, B = 28, T = 10, mx = Math.max(1, ...a, ...b), gap = (W - L) / 5, bw = 20;
+  let g = [0, 1, 2, 3, 4].map((i) => { const y = T + (H - T - B) * (1 - i / 4); return `<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--grid)"/><text x="${L - 6}" y="${y + 3}" text-anchor="end">${Math.round((mx * i) / 4)}</text>`; }).join('');
+  for (let i = 0; i < 5; i++) {
+    const x = L + i * gap + (gap - bw * 2 - 4) / 2, h1 = (a[i] / mx) * (H - T - B), h2 = (b[i] / mx) * (H - T - B);
+    g += `<rect x="${x}" y="${H - B - h1}" width="${bw}" height="${h1}" rx="5" fill="var(--v)" data-tip="Caixa ${i + 1}: ${a[i]} erros"/><rect x="${x + bw + 4}" y="${H - B - h2}" width="${bw}" height="${h2}" rx="5" fill="var(--c)" data-tip="Caixa ${i + 1}: ${b[i]} palavras"/><text x="${x + bw + 2}" y="${H - 9}" text-anchor="middle">caixa ${i + 1}</text>`;
+  }
+  $('caixas').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div style="font-size:12.5px;color:var(--mu);margin-top:6px">Quanto mais à direita, mais a memória está fixa e mais espaçada é a revisão.</div>`;
+}
+$('top').innerHTML = D.topErros.length ? D.topErros.map((e) => `<div class="err"><div class="ex"><span class="x">${esc(e.ruim)}</span><span class="ok">${esc(e.bom)}</span></div><small><span class="badge">×${e.n}</span><span class="badge">${esc(e.topico)}</span>${esc(e.dica)}</small></div>`).join('') : empty('Sem erros ativos.');
+$('cand').innerHTML = (D.candidatos.length ? `<div class="list" style="gap:7px">${D.candidatos.map((c) => `<div style="display:flex;justify-content:space-between;gap:12px;font-size:13px"><span>${esc(c.ideia)}</span><span class="badge" style="margin:0">${c.vezes}×</span></div>`).join('')}</div>` : empty('Sem candidatos.')) +
+  (D.verbosIrr.length ? `<h3 style="margin:18px 0 10px">Verbos irregulares que mais erro</h3><div style="display:flex;flex-wrap:wrap;gap:7px">${D.verbosIrr.map((v) => `<span class="badge" style="padding:5px 11px;font-size:12px;color:var(--tx)">${esc(v)}</span>`).join('')}</div>` : '');
+
+// vocabulário
+$('pal').innerHTML = `<div style="text-align:center"><div style="font-size:54px;font-weight:800;line-height:1">${K.palavras}</div><div style="color:var(--mu);margin-bottom:16px">palavras no banco</div></div>
+ <div class="bar" style="display:flex;background:transparent;gap:3px"><i style="width:${(K.palavrasConhecidas / Math.max(1, K.palavras)) * 100}%;background:var(--g)"></i><i style="width:${(K.palavrasAprendendo / Math.max(1, K.palavras)) * 100}%;background:var(--c)"></i></div>
+ <div class="legend"><span><i style="background:var(--g)"></i>${K.palavrasConhecidas} conhecidas</span><span><i style="background:var(--c)"></i>${K.palavrasAprendendo} aprendendo</span></div>
+ <div style="margin-top:14px;font-size:13px;color:var(--mu)">⏰ ${K.palavrasVenc} com revisão vencida</div>`;
+{
+  const ds = Object.keys(D.palavrasPorDia).sort(), W = 640, H = 190, L = 30, B = 24, T = 10;
+  if (ds.length < 1) $('palTempo').innerHTML = empty('Sem palavras com data.');
+  else {
+    let c = 0; const pts = ds.map((s) => ({ s, v: (c += D.palavrasPorDia[s]) })), mx = c || 1;
+    const x = (i) => (ds.length === 1 ? L + 20 : L + (i * (W - L - 16)) / (ds.length - 1)), y = (v) => T + (H - T - B) * (1 - v / mx);
+    const path = pts.map((p, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(p.v)).join(' ');
+    $('palTempo').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%"><defs><linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".4"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>${[0, 1, 2, 3].map((i) => `<line x1="${L}" x2="${W}" y1="${T + ((H - T - B) * i) / 3}" y2="${T + ((H - T - B) * i) / 3}" stroke="var(--grid)"/>`).join('')}<path d="${path} L${x(ds.length - 1)} ${y(0)} L${x(0)} ${y(0)}Z" fill="url(#gp)"/><path d="${path}" fill="none" stroke="var(--c)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${pts.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.v)}" r="4.5" fill="var(--c)" stroke="var(--bg)" stroke-width="2" data-tip="<b>${br(p.s)}</b><br>${p.v} palavras acumuladas"/><text x="${x(i)}" y="${H - 7}" text-anchor="middle">${br(p.s)}</text>`).join('')}</svg>`;
+  }
+}
+
+// livro
+{
+  const U = D.unidades, cnt = (s) => U.filter((u) => u.status === s).length, cor = { ok: 'var(--g)', treino: 'var(--a)', prioridade: 'var(--r)', pular: 'var(--c)', novo: 'var(--l0)' };
+  const nm = { ok: 'concluída', treino: 'em treino', prioridade: 'prioridade', pular: 'pode pular', novo: 'não vista' };
+  const per = 23, C = 26, P = 31; let g = '';
+  U.forEach((u, i) => { g += `<rect data-go="#/livro?q=${u.n}" style="cursor:pointer" x="${(i % per) * P}" y="${Math.floor(i / per) * P}" width="${C}" height="${C}" rx="7" fill="${cor[u.status]}" ${/Unit (\d+)/.test(D.unidadeAtual) && +D.unidadeAtual.match(/Unit (\d+)/)[1] === u.n ? 'stroke="var(--v)" stroke-width="2.5"' : ''} data-tip="<b>Unit ${u.n}</b> · ${esc(u.tema)}<br>${nm[u.status]}${u.nota ? ' · ' + esc(u.nota) : ''}"/><text x="${(i % per) * P + C / 2}" y="${Math.floor(i / per) * P + 17}" text-anchor="middle" style="font-size:9px;fill:${u.status === 'novo' ? 'var(--mu)' : '#0a0d18'}">${u.n}</text>`; });
+  const rows = Math.ceil(U.length / per), done = cnt('ok') + cnt('pular');
+  $('trilha').innerHTML = U.length ? `<svg viewBox="0 0 ${per * P} ${rows * P}" width="100%">${g}</svg>` : empty('Trilha não encontrada.');
+  $('livroSub').textContent = D.unidadeAtual ? 'atual: ' + D.unidadeAtual.replace(/\(.*$/, '').trim() : '';
+  $('trilhaLeg').innerHTML = Object.keys(cor).map((k) => `<span><i style="background:${cor[k]}"></i>${nm[k]} (${cnt(k)})</span>`).join('') + `<span style="margin-left:auto">${done}/${U.length} resolvidas (${Math.round((done / Math.max(1, U.length)) * 100)}%)</span>`;
+  const A = D.aulas;
+  $('aulas').innerHTML = `<div style="text-align:center"><div style="font-size:54px;font-weight:800;line-height:1">${A.length}</div><div style="color:var(--mu);margin-bottom:14px">aulas de terça gravadas</div></div>${A.length ? `<div style="display:flex;flex-wrap:wrap;gap:7px;justify-content:center">${A.map((a) => `<span class="badge" style="margin:0;padding:5px 10px">${br(a)}</span>`).join('')}</div>` : ''}<div style="font-size:12.5px;color:var(--mu);margin-top:16px">Use <b style="color:var(--tx)">/english-drill aula</b> para treinar o que a professora deu.</div>`;
+}
+
+// fluxogramas
+function flow(nodes, edges, W, H) {
+  const N = Object.fromEntries(nodes.map((n) => [n.id, n]));
+  const ed = edges.map(([a, b, lab]) => {
+    const A = N[a], B = N[b]; let x1, y1, x2, y2;
+    if (Math.abs(A.y + A.h / 2 - (B.y + B.h / 2)) < 12) { const r = B.x > A.x; x1 = A.x + (r ? A.w : 0); x2 = B.x + (r ? 0 : B.w); y1 = y2 = A.y + A.h / 2; }
+    else if (Math.abs(A.x + A.w / 2 - (B.x + B.w / 2)) < 12) { const dn = B.y > A.y; x1 = x2 = A.x + A.w / 2; y1 = A.y + (dn ? A.h : 0); y2 = B.y + (dn ? 0 : B.h); }
+    else { x1 = A.x + A.w / 2; y1 = A.y + A.h; x2 = B.x + B.w / 2; y2 = B.y; }
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, straight = x1 === x2 || y1 === y2;
+    const d = straight ? `M${x1} ${y1} L${x2} ${y2}` : `M${x1} ${y1} C${x1} ${my},${x2} ${my},${x2} ${y2}`;
+    return `<path d="${d}" fill="none" stroke="var(--mu)" stroke-width="1.8" marker-end="url(#ar)" opacity=".7"/>${lab ? `<text x="${straight && x1 === x2 ? mx + 8 : mx}" y="${straight && x1 === x2 ? my + 4 : my - 7}" text-anchor="${straight && x1 === x2 ? 'start' : 'middle'}" style="font-size:10.5px">${esc(lab)}</text>` : ''}`;
+  }).join('');
+  const nd = nodes.map((n) => `<g><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="14" fill="${n.c}" fill-opacity=".16" stroke="${n.c}" stroke-width="1.6"/><text x="${n.x + n.w / 2}" y="${n.y + n.h / 2 - (n.s ? 6 : -4)}" text-anchor="middle" class="t" style="font-size:13px;font-weight:700">${esc(n.t)}</text>${n.s ? `<text x="${n.x + n.w / 2}" y="${n.y + n.h / 2 + 12}" text-anchor="middle" style="font-size:11px">${esc(n.s)}</text>` : ''}</g>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mu)"/></marker></defs>${ed}${nd}</svg>`;
+}
+{
+  const pl = D.plano.data === D.hoje ? D.plano.blocos : [], st = (n) => { const b = pl.find((x) => x.nome.toLowerCase().startsWith(n)); return b ? (b.ok ? 'feito hoje ✅' : 'pendente ⬜') : ''; };
+  const b2 = pl.find((x) => /escuta|texto/i.test(x.nome)), b3 = pl.find((x) => /fala|escrita|conversa/i.test(x.nome));
+  $('f1').innerHTML = flow([
+    { id: 'a', x: 10, y: 60, w: 130, h: 62, t: '▶ /english-drill', s: 'sem argumento', c: '#8b5cf6' },
+    { id: 'b', x: 180, y: 60, w: 150, h: 62, t: '1 · Revisão', s: [`${K.vencidos} vencidos`, st('rev')].filter(Boolean).join(' · '), c: '#34d399' },
+    { id: 'p1', x: 365, y: 70, w: 62, h: 42, t: '☕ 5 min', c: '#8a91ab' },
+    { id: 'c', x: 462, y: 60, w: 150, h: 62, t: '2 · Entender', s: ['escuta ou texto', b2 ? (b2.ok ? '✅' : '⬜') : ''].filter(Boolean).join(' · '), c: '#22d3ee' },
+    { id: 'p2', x: 647, y: 70, w: 62, h: 42, t: '☕ 5 min', c: '#8a91ab' },
+    { id: 'd', x: 744, y: 60, w: 150, h: 62, t: '3 · Produzir', s: ['fala ou escrita', b3 ? (b3.ok ? '✅' : '⬜') : ''].filter(Boolean).join(' · '), c: '#fbbf24' },
+    { id: 'e', x: 744, y: 190, w: 150, h: 62, t: 'Grava tudo', s: 'Caderno · Perfil · Histórico', c: '#fb7185' },
+    { id: 'f', x: 462, y: 190, w: 150, h: 62, t: 'Gera os painéis', s: 'mapa · constância · octógono', c: '#60a5fa' },
+    { id: 'g', x: 180, y: 190, w: 150, h: 62, t: '📊 Este dashboard', s: 'atualizado sozinho', c: '#8b5cf6' },
+  ], [['a', 'b'], ['b', 'p1'], ['p1', 'c'], ['c', 'p2'], ['p2', 'd'], ['d', 'e'], ['e', 'f'], ['f', 'g']], 910, 280);
+  $('f2').innerHTML = flow([
+    { id: 'a', x: 10, y: 50, w: 140, h: 62, t: '❌ Erro na sessão', s: `${nf(K.vezes)} registrados`, c: '#fb7185' },
+    { id: 'b', x: 190, y: 50, w: 150, h: 62, t: 'Ciclo do erro', s: 'tentar · explicar · relâmpago', c: '#fbbf24' },
+    { id: 'c', x: 380, y: 50, w: 150, h: 62, t: 'Fila de espera', s: `${K.fila} itens`, c: '#8a91ab' },
+    { id: 'd', x: 570, y: 50, w: 150, h: 62, t: 'Lista ativa (≤ 20)', s: `${K.ativos} itens · ${K.vencidos} vencidos`, c: '#8b5cf6' },
+    { id: 'e', x: 570, y: 180, w: 150, h: 62, t: 'Revisão espaçada', s: `caixas 1→5 · ${D.caixas.erros.join('/')}`, c: '#22d3ee' },
+    { id: 'f', x: 760, y: 180, w: 130, h: 62, t: '🏆 Dominado', s: `${K.dominados} · acertou 3×`, c: '#34d399' },
+    { id: 'g', x: 190, y: 180, w: 150, h: 62, t: 'Padrões (#p1…)', s: `${D.padroes.length} padrões · ${K.abertos} abertos`, c: '#60a5fa' },
+    { id: 'h', x: 380, y: 180, w: 150, h: 62, t: 'Mais peso nas sessões', s: 'erra mais → treina mais', c: '#fbbf24' },
+  ], [['a', 'b'], ['b', 'c'], ['c', 'd'], ['d', 'e', 'revisa na data certa'], ['e', 'f'], ['b', 'g'], ['g', 'h']], 910, 270);
+  $('f3').innerHTML = flow([
+    { id: 'a', x: 10, y: 60, w: 130, h: 62, t: 'Sessão termina', c: '#8b5cf6' },
+    { id: 'b', x: 180, y: 60, w: 150, h: 62, t: 'Skill grava', s: 'Caderno · Vocabulário', c: '#fb7185' },
+    { id: 'c', x: 370, y: 60, w: 150, h: 62, t: 'Scripts leem', s: 'padroes · mapa · constancia', c: '#fbbf24' },
+    { id: 'd', x: 560, y: 60, w: 150, h: 62, t: 'dashboard.mjs', s: 'lê todas as fontes', c: '#22d3ee' },
+    { id: 'e', x: 750, y: 60, w: 150, h: 62, t: '📊 HTML atualizado', s: 'Dashboard/…html', c: '#34d399' },
+  ], [['a', 'b'], ['b', 'c'], ['c', 'd'], ['d', 'e']], 910, 160);
+}
+
+// tema + menu ativo
+$('th').onclick = () => { const t = document.documentElement; t.dataset.theme = t.dataset.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('en-theme', t.dataset.theme); };
+if (localStorage.getItem('en-theme')) document.documentElement.dataset.theme = localStorage.getItem('en-theme');
+const links = [...document.querySelectorAll('#nav a')];
+new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }).observe && document.querySelectorAll('main section').forEach((s) => new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }).observe(s));
+
+// ═════════ TELAS DE DETALHE (com filtros) ═════════
+const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const uniq = (a) => [...new Set(a.filter(Boolean))];
+const ST_NM = { ok: 'Concluída', treino: 'Em treino', prioridade: 'Prioridade', pular: 'Pode pular', novo: 'Não vista' };
+const ST_COR = { ok: 'var(--g)', treino: 'var(--a)', prioridade: 'var(--r)', pular: 'var(--c)', novo: 'rgba(138,145,171,.5)' };
+const pad = D.padroes.slice().sort((a, b) => a.n - b.n);
+const mini = (rows) => `<div class="grid g4" style="margin-bottom:16px">${rows.map(([l, v, c]) => `<div class="card mini" style="border-left:3px solid ${c || 'var(--v)'}"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('')}</div>`;
+const caixaBadge = (c) => (c ? `<span class="badge" style="margin:0">caixa ${c}</span>` : '');
+const dtxt = (s, venc) => (s ? `<span class="${venc ? 'venc' : ''}">${br(s)}</span>` : '–');
+
+// gráficos reutilizáveis
+function lineSvg(pts, target) {
+  if (pts.length < 2) return empty(pts.length ? 'Só 1 dia nos filtros atuais.' : 'Nenhum dado nos filtros atuais.');
+  const W = 700, H = 210, L = 36, B = 26, T = 12, x = (i) => L + (i * (W - L - 14)) / (pts.length - 1), y = (p) => T + (H - T - B) * (1 - p / 100);
+  let g = [0, 50, 100].map((p) => `<line x1="${L}" x2="${W}" y1="${y(p)}" y2="${y(p)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(p) + 3}" text-anchor="end">${p}%</text>`).join('');
+  if (target) g += `<line x1="${L}" x2="${W}" y1="${y(target)}" y2="${y(target)}" stroke="var(--g)" stroke-dasharray="5 4" opacity=".7"/>`;
+  const q = pts.map((p, i) => [x(i), y(p.v)]), path = q.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ');
+  g += `<path d="${path}" fill="none" stroke="var(--v)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>` + pts.map((p, i) => `<circle cx="${q[i][0]}" cy="${q[i][1]}" r="5" fill="${pctColor(p.v)}" stroke="var(--bg)" stroke-width="2.5" data-tip="${p.tip}"/>${pts.length <= 14 || i % Math.ceil(pts.length / 12) === 0 ? `<text x="${q[i][0]}" y="${H - 8}" text-anchor="middle">${p.l}</text>` : ''}`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+}
+function hbars(rows, fmt) {
+  if (!rows.length) return empty('Nenhum dado nos filtros atuais.');
+  const mx = Math.max(1, ...rows.map((r) => r.v));
+  return rows.map((r) => `<div style="margin-bottom:11px" data-tip="${esc(r.tip || '')}"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>${esc(r.l)}</span><b style="${r.c ? 'color:' + r.c : ''}">${fmt ? fmt(r) : r.v}</b></div><div class="bar"><i style="width:${(r.v / mx) * 100}%;${r.c ? 'background:' + r.c : ''}"></i></div></div>`).join('');
+}
+const caixasSvg = (arr, cor) => { const mx = Math.max(1, ...arr); return `<svg viewBox="0 0 330 150" width="100%" style="max-width:460px;display:block;margin:0 auto">${arr.map((v, i) => { const h = (v / mx) * 100; return `<rect x="${i * 64 + 14}" y="${116 - h}" width="40" height="${h}" rx="7" fill="${cor}" data-tip="Caixa ${i + 1}: ${v}"/><text x="${i * 64 + 34}" y="${108 - h}" text-anchor="middle" class="t">${v}</text><text x="${i * 64 + 34}" y="138" text-anchor="middle">caixa ${i + 1}</text>`; }).join('')}</svg>`; };
+
+// ─── Sessões ───
+const GR = uniq(D.sessoesAll.map((s) => s.grupo)), TP = uniq(D.sessoesAll.map((s) => s.topic)).sort();
+const VIEWS = {};
+VIEWS.sessoes = {
+  title: '◷ Sessões de estudo', sub: 'Histórico completo: filtre por período, tipo, tópico e taxa de acerto.',
+  defs: [
+    { k: 'periodo', t: 'select', l: 'Período', o: [['', 'Todo o período'], ['7', 'Últimos 7 dias'], ['14', 'Últimos 14 dias'], ['30', 'Últimos 30 dias']] },
+    { k: 'grupo', t: 'select', l: 'Tipo de sessão', o: [['', 'Todos'], ...GR.map((g) => [g, g])] },
+    { k: 'topico', t: 'select', l: 'Tópico', o: [['', 'Todos'], ...TP.map((g) => [g, g])] },
+    { k: 'acerto', t: 'chips', l: 'Acerto', o: [['', 'Todos'], ['alto', '≥ 80%'], ['medio', '60–79%'], ['baixo', '< 60%']] },
+    { k: 'completas', t: 'toggle', l: 'Ocultar interrompidas' },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'ex.: modals, escuta…' },
+    { k: 'ord', t: 'select', l: 'Ordenar', o: [['', 'Mais recentes'], ['pct', 'Menor acerto'], ['total', 'Mais questões']] },
+  ],
+  ctx: { data: (v) => `Dia ${br(v)}` },
+  render(P) {
+    const lim = P.get('periodo') ? toDay(D.hoje) - +P.get('periodo') : -1e9, ac = P.get('acerto'), q = norm(P.get('q'));
+    let L = D.sessoesAll.filter((s) => {
+      const p = s.total ? (s.ac / s.total) * 100 : null;
+      return toDay(s.data) >= lim && (!P.get('data') || s.data === P.get('data')) && (!P.get('grupo') || s.grupo === P.get('grupo')) && (!P.get('topico') || s.topic === P.get('topico'))
+        && (!P.get('completas') || !s.parou) && (!q || norm(s.raw + ' ' + s.grupo).includes(q))
+        && (!ac || (p !== null && (ac === 'alto' ? p >= 80 : ac === 'medio' ? p >= 60 && p < 80 : p < 60)));
+    });
+    const tq = L.reduce((s, x) => s + x.total, 0), ta = L.reduce((s, x) => s + x.ac, 0), dias = uniq(L.map((s) => s.data));
+    const ord = P.get('ord');
+    const T = L.slice().sort((a, b) => ord === 'pct' ? (a.total ? a.ac / a.total : 9) - (b.total ? b.ac / b.total : 9) : ord === 'total' ? b.total - a.total : b.data.localeCompare(a.data));
+    const byDay = {}; L.forEach((s) => { const o = (byDay[s.data] ||= { a: 0, t: 0 }); o.a += s.ac; o.t += s.total; });
+    const pts = Object.keys(byDay).sort().filter((d) => byDay[d].t).map((d) => ({ l: br(d), v: Math.round((byDay[d].a / byDay[d].t) * 100), tip: `<b>${br(d)}</b><br>${byDay[d].a}/${byDay[d].t}` }));
+    const gr = {}; L.forEach((s) => { const o = (gr[s.topic || s.grupo] ||= { a: 0, t: 0, n: 0 }); o.a += s.ac; o.t += s.total; o.n++; });
+    const bars = Object.entries(gr).filter(([, o]) => o.t).map(([k, o]) => ({ l: k, v: Math.round((o.a / o.t) * 100), c: pctColor((o.a / o.t) * 100), tip: `${o.a}/${o.t} em ${o.n} sessões` })).sort((a, b) => a.v - b.v).slice(0, 10);
+    return mini([['sessões', L.length], ['dias de estudo', dias.length, 'var(--c)'], ['questões', tq, 'var(--b)'], ['taxa de acerto', tq ? Math.round((ta / tq) * 100) + '%' : '–', pctColor(tq ? (ta / tq) * 100 : 0)]]) +
+      `<div class="grid g21"><div class="card"><h3>Acerto por dia <em>meta 80%</em></h3>${lineSvg(pts, 80)}</div><div class="card"><h3>Acerto por tópico <em>do pior ao melhor</em></h3>${hbars(bars, (r) => r.v + '%')}</div></div>` +
+      `<div class="card" style="margin-top:16px"><h3>Sessões <em>${T.length} resultado(s)</em></h3>${T.length ? `<table><tr><th>Data</th><th>Sessão</th><th>Tipo</th><th>Tópico</th><th>Acertos</th><th>%</th></tr>${T.map((s) => { const p = s.total ? Math.round((s.ac / s.total) * 100) : null; return `<tr><td>${br(s.data)}</td><td>${esc(s.raw)}</td><td><span class="badge" style="margin:0">${esc(s.grupo)}</span></td><td>${esc(s.topic) || '–'}</td><td>${s.total ? `${s.ac}/${s.total}` : '–'}</td><td style="color:${p === null ? 'var(--mu)' : pctColor(p)};font-weight:700">${p === null ? '–' : p + '%'}</td></tr>`; }).join('')}</table>` : empty('Nenhuma sessão com esses filtros.')}</div>`;
+  },
+};
+
+// ─── Erros ───
+VIEWS.erros = {
+  title: '✎ Caderno de erros', sub: 'Todos os erros registrados: filtre por padrão, tópico, situação, caixa de revisão e vencimento.',
+  defs: [
+    { k: 'tipo', t: 'chips', l: 'Situação', o: [['', 'Todos'], ['ativo', 'Ativos'], ['fila', 'Fila de espera'], ['dominado', 'Dominados']] },
+    { k: 'padrao', t: 'select', l: 'Padrão de erro', o: [['', 'Todos'], ...pad.map((p) => [String(p.n), `#${p.n} ${p.curto} (${p.abertos})`]), ['novo', '#novo (sem padrão)']] },
+    { k: 'topico', t: 'select', l: 'Tópico', o: [['', 'Todos'], ...uniq(D.itens.map((i) => i.topico)).sort().map((t) => [t, t])] },
+    { k: 'caixa', t: 'chips', l: 'Caixa', o: [['', 'Todas'], ['1', '1'], ['2', '2'], ['3', '3'], ['4', '4'], ['5', '5']] },
+    { k: 'venc', t: 'toggle', l: 'Só vencidos' },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'palavra, erro ou dica…' },
+    { k: 'ord', t: 'select', l: 'Ordenar', o: [['', 'Mais repetidos'], ['data', 'Mais recentes'], ['revisar', 'Revisão mais próxima']] },
+  ],
+  render(P) {
+    const q = norm(P.get('q')), lim = +P.get('lim') || 30;
+    const L = D.itens.filter((i) => (!P.get('tipo') || i.tipo === P.get('tipo')) && (!P.get('padrao') || i.tags.includes(P.get('padrao') === 'novo' ? 'novo' : 'p' + P.get('padrao')))
+      && (!P.get('topico') || i.topico === P.get('topico')) && (!P.get('caixa') || String(i.caixa) === P.get('caixa')) && (!P.get('venc') || i.venc)
+      && (!q || norm([i.ruim, i.bom, i.dica, i.chave, i.topico].join(' ')).includes(q)));
+    const ord = P.get('ord');
+    L.sort((a, b) => ord === 'data' ? b.data.localeCompare(a.data) : ord === 'revisar' ? (a.revisar || '9').localeCompare(b.revisar || '9') : b.n - a.n);
+    const porPad = {}; L.forEach((i) => i.tags.forEach((t) => { if (/^p\d+$/.test(t)) porPad[t.slice(1)] = (porPad[t.slice(1)] || 0) + 1; }));
+    const bars = Object.entries(porPad).map(([n, v]) => ({ l: `#${n} ${(pad.find((p) => p.n === +n) || {}).curto || ''}`, v })).sort((a, b) => b.v - a.v).slice(0, 8);
+    const cx = [1, 2, 3, 4, 5].map((c) => L.filter((i) => i.caixa === c).length);
+    return mini([['erros nos filtros', L.length], ['ocorrências (×)', L.reduce((s, i) => s + i.n, 0), 'var(--r)'], ['revisão vencida', L.filter((i) => i.venc).length, 'var(--a)'], ['dominados', L.filter((i) => i.tipo === 'dominado').length, 'var(--g)']]) +
+      `<div class="grid g2"><div class="card"><h3>Por padrão <em>itens filtrados</em></h3>${hbars(bars)}</div><div class="card"><h3>Caixas de revisão <em>só itens ativos</em></h3>${caixasSvg(cx, 'var(--v)')}</div></div>` +
+      `<div class="card" style="margin-top:16px"><h3>Erros <em>${Math.min(lim, L.length)} de ${L.length}</em></h3>${L.slice(0, lim).map((i) => `<div class="erritem"><div><b>${esc(i.chave)}</b> <span class="x">${esc(i.ruim)}</span></div><div class="ok">${esc(i.bom)}</div><div class="meta">${i.tags.map((t) => `<span class="badge">#${esc(t)}</span>`).join('')}<span class="badge">${esc(i.topico)}</span><span class="badge">${esc(({ ativo: 'ativo', fila: 'fila', dominado: 'dominado' })[i.tipo])}</span>${i.n > 1 ? `<span class="badge">×${i.n}</span>` : ''}${caixaBadge(i.caixa)}${i.revisar ? ` revisar ${dtxt(i.revisar, i.venc)}` : ''}${i.dica ? `<br>💡 ${esc(i.dica)}` : ''}</div></div>`).join('') || empty('Nenhum erro com esses filtros.')}${L.length > lim ? `<button class="mais" data-more="lim">Mostrar mais 30</button>` : ''}</div>`;
+  },
+};
+
+// ─── Vocabulário ───
+VIEWS.vocab = {
+  title: 'Aa Vocabulário', sub: 'Todas as palavras do banco: filtre por situação, caixa e vencimento, ou busque por palavra e significado.',
+  defs: [
+    { k: 'st', t: 'chips', l: 'Situação', o: [['', 'Todas'], ['a', 'Aprendendo'], ['c', 'Conhecidas']] },
+    { k: 'caixa', t: 'chips', l: 'Caixa', o: [['', 'Todas'], ['1', '1'], ['2', '2'], ['3', '3'], ['4', '4'], ['5', '5']] },
+    { k: 'venc', t: 'toggle', l: 'Só vencidas' },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'palavra ou significado…' },
+    { k: 'ord', t: 'select', l: 'Ordenar', o: [['', 'Mais recentes'], ['az', 'A → Z'], ['revisar', 'Revisão mais próxima'], ['caixa', 'Menor caixa']] },
+  ],
+  render(P) {
+    const q = norm(P.get('q')), lim = +P.get('lim') || 40;
+    const L = D.palavrasAll.filter((p) => (!P.get('st') || (P.get('st') === 'c') === p.conhecida) && (!P.get('caixa') || String(p.caixa) === P.get('caixa')) && (!P.get('venc') || p.venc) && (!q || norm(p.w + ' ' + p.sig + ' ' + p.ex).includes(q)));
+    const ord = P.get('ord');
+    L.sort((a, b) => ord === 'az' ? a.w.localeCompare(b.w) : ord === 'revisar' ? (a.revisar || '9').localeCompare(b.revisar || '9') : ord === 'caixa' ? a.caixa - b.caixa : (b.data || '').localeCompare(a.data || ''));
+    const cx = [1, 2, 3, 4, 5].map((c) => L.filter((p) => p.caixa === c).length), media = L.filter((p) => p.caixa).length ? (L.reduce((s, p) => s + p.caixa, 0) / L.filter((p) => p.caixa).length).toFixed(1) : '–';
+    return mini([['palavras nos filtros', L.length], ['revisão vencida', L.filter((p) => p.venc).length, 'var(--a)'], ['caixa 3 ou mais', L.filter((p) => p.caixa >= 3).length, 'var(--g)'], ['caixa média', media, 'var(--c)']]) +
+      `<div class="card" style="margin-bottom:16px"><h3>Distribuição por caixa</h3>${caixasSvg(cx, 'var(--c)')}</div>` +
+      `<div class="card"><h3>Palavras <em>${Math.min(lim, L.length)} de ${L.length}</em></h3>${L.length ? `<table><tr><th>Palavra</th><th>Pronúncia</th><th>Significado</th><th>Exemplo</th><th>Caixa</th><th>Revisar</th></tr>${L.slice(0, lim).map((p) => `<tr><td><b>${esc(p.w)}</b></td><td style="color:var(--mu)">${esc(p.pron)}</td><td>${esc(p.sig)}</td><td style="color:var(--mu)">${esc(p.ex)}</td><td>${p.conhecida ? '<span class="badge" style="margin:0;color:var(--g)">conhecida</span>' : caixaBadge(p.caixa)}</td><td>${dtxt(p.revisar, p.venc)}</td></tr>`).join('')}</table>` : empty('Nenhuma palavra com esses filtros.')}${L.length > lim ? `<button class="mais" data-more="lim">Mostrar mais 40</button>` : ''}</div>`;
+  },
+};
+
+// ─── Livro ───
+VIEWS.livro = {
+  title: '▥ Unidades do livro', sub: 'Essential Grammar in Use: status de cada uma das 115 unidades.',
+  defs: [
+    { k: 'secao', t: 'select', l: 'Seção', o: [['', 'Todas'], ...uniq(D.unidades.map((u) => u.secao)).map((s) => [s, s])] },
+    { k: 'status', t: 'chips', l: 'Status', o: [['', 'Todos'], ...Object.entries(ST_NM)] },
+    { k: 'q', t: 'search', l: 'Buscar', p: 'número, tema ou tópico…' },
+  ],
+  render(P) {
+    const q = norm(P.get('q'));
+    const L = D.unidades.filter((u) => (!P.get('secao') || u.secao === P.get('secao')) && (!P.get('status') || u.status === P.get('status')) && (!q || norm(`${u.n} ${u.tema} ${u.topico}`).includes(q)));
+    const secs = uniq(L.map((u) => u.secao)), cnt = (s) => L.filter((u) => u.status === s).length;
+    return mini([['unidades nos filtros', L.length], ['concluídas', cnt('ok'), 'var(--g)'], ['prioridade', cnt('prioridade'), 'var(--r)'], ['podem pular', cnt('pular'), 'var(--c)']]) +
+      `<div class="card" style="margin-bottom:16px"><h3>Progresso por seção</h3>${secs.map((s) => { const U = L.filter((u) => u.secao === s); return `<div style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>${esc(s)}</span><span style="color:var(--mu)">${U.length} unidades</span></div><div class="bar" style="display:flex;gap:2px;background:transparent">${Object.keys(ST_NM).map((k) => { const c = U.filter((u) => u.status === k).length; return c ? `<i style="width:${(c / U.length) * 100}%;background:${ST_COR[k]};border-radius:4px" data-tip="${ST_NM[k]}: ${c}"></i>` : ''; }).join('')}</div></div>`; }).join('') || empty('Nada nos filtros.')}<div class="legend">${Object.entries(ST_NM).map(([k, n]) => `<span><i style="background:${ST_COR[k]}"></i>${n}</span>`).join('')}</div></div>` +
+      `<div class="card"><h3>Unidades <em>${L.length}</em></h3>${L.length ? `<table><tr><th>Unit</th><th>Tema</th><th>Tópico</th><th>Seção</th><th>Status</th><th>Nota</th></tr>${L.map((u) => `<tr><td><b>${u.n}</b></td><td>${esc(u.tema)}</td><td style="color:var(--mu)">${esc(u.topico)}</td><td style="color:var(--mu)">${esc(u.secao)}</td><td><span class="stt" style="background:${ST_COR[u.status]}">${ST_NM[u.status]}</span></td><td>${esc(u.nota) || '–'}</td></tr>`).join('')}</table>` : empty('Nenhuma unidade com esses filtros.')}</div>`;
+  },
+};
+
+// ─── infraestrutura: roteador, barra de filtros, cliques ───
+let curView = '', curP = null;
+function sync() { const s = curP.toString(); history.replaceState(null, '', '#/' + curView + (s ? '?' + s : '')); }
+function drawResults() { $('dres').innerHTML = VIEWS[curView].render(curP); }
+function drawBar() {
+  const v = VIEWS[curView], P = curP, host = $('fbar'), sel = (k, x) => (P.get(k) || '') === x;
+  host.innerHTML = v.defs.map((d) => {
+    if (d.t === 'select') return `<label class="f"><span>${d.l}</span><select data-k="${d.k}">${d.o.map(([x, l]) => `<option value="${esc(x)}"${sel(d.k, x) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
+    if (d.t === 'chips') return `<div class="f"><span>${d.l}</span><div class="chips">${d.o.map(([x, l]) => `<button data-k="${d.k}" data-v="${esc(x)}" class="${sel(d.k, x) ? 'on' : ''}">${esc(l)}</button>`).join('')}</div></div>`;
+    if (d.t === 'toggle') return `<label class="f tg"><input type="checkbox" data-k="${d.k}" ${P.get(d.k) === '1' ? 'checked' : ''}><span>${d.l}</span></label>`;
+    return `<label class="f grow"><span>${d.l}</span><input type="search" data-k="${d.k}" placeholder="${esc(d.p || '')}" value="${esc(P.get(d.k) || '')}"></label>`;
+  }).join('') + Object.entries(v.ctx || {}).filter(([k]) => P.get(k)).map(([k, f]) => `<button class="ctx" data-k="${k}" data-v="">${esc(f(P.get(k)))} ✕</button>`).join('') + `<button class="clear" data-clear="1">Limpar filtros</button>`;
+}
+function setP(k, val) { if (val === '' || val == null) curP.delete(k); else curP.set(k, val); curP.delete('lim'); sync(); drawBar(); drawResults(); }
+function openView(name, P) {
+  curView = name; curP = P; const v = VIEWS[name];
+  $('detail').innerHTML = `<a class="back" href="#visao">← Voltar ao painel</a><h1 class="dh">${v.title}</h1><p class="sub">${v.sub}</p><div class="card fbar" id="fbar"></div><div id="dres"></div>`;
+  const bar = $('fbar');
+  bar.addEventListener('input', (e) => { const el = e.target; if (el.type === 'search') { if (el.value) curP.set(el.dataset.k, el.value); else curP.delete(el.dataset.k); curP.delete('lim'); sync(); drawResults(); } });
+  bar.addEventListener('change', (e) => { const el = e.target; if (el.tagName === 'SELECT') setP(el.dataset.k, el.value); else if (el.type === 'checkbox') setP(el.dataset.k, el.checked ? '1' : ''); });
+  bar.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.clear) { [...curP.keys()].forEach((k) => curP.delete(k)); sync(); drawBar(); drawResults(); } else if (b.dataset.k) setP(b.dataset.k, b.dataset.v); });
+  $('dres').addEventListener('click', (e) => { const b = e.target.closest('[data-more]'); if (b) { curP.set('lim', String((+curP.get('lim') || (name === 'vocab' ? 40 : 30)) + (name === 'vocab' ? 40 : 30))); sync(); drawResults(); } });
+  drawBar(); drawResults(); document.title = 'English Dashboard · ' + v.title.replace(/^\S+\s/, '');
+}
+function route() {
+  const h = location.hash, m = h.match(/^#\/(\w+)(?:\?(.*))?$/);
+  if (m && VIEWS[m[1]]) {
+    $('dash').hidden = true; $('detail').hidden = false; openView(m[1], new URLSearchParams(m[2] || ''));
+    links.forEach((a) => a.classList.toggle('on', a.getAttribute('href').split('?')[0] === '#/' + m[1])); window.scrollTo(0, 0); return;
+  }
+  const estava = !$('detail').hidden; $('detail').hidden = true; $('dash').hidden = false; document.title = 'English Dashboard';
+  if (estava) { const el = document.getElementById(h.slice(1)); if (el) el.scrollIntoView(); }
+}
+document.addEventListener('click', (e) => { const g = e.target.closest('[data-go]'); if (g && !e.target.closest('a')) location.hash = g.dataset.go; });
+['sessoes', 'sessoes', 'sessoes', null, '/erros?tipo=ativo', '/erros?venc=1', 'vocab', '/erros?tipo=dominado'].forEach((r, i) => { const c = $('kpis').children[i]; if (c && r) c.dataset.go = '#' + (r.startsWith('/') ? r : '/' + r); });
+addEventListener('hashchange', route); route();
+</script>
+</body>
+</html>

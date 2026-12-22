@@ -25,6 +25,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True  # não criar __pycache__ dentro do vault
 from fala import RAIZ, Argumentos, Falha, avisar, comparar, relativo
+import hub
 
 VOZES = ["en-US-AriaNeural", "en-US-GuyNeural", "en-GB-SoniaNeural", "en-GB-RyanNeural"]
 LENTO = 0.8                # velocidade da versão lenta
@@ -394,9 +395,22 @@ def conferir_saida_de_som():
 def tocar(args):
     pasta, dados = carregar(args.pasta)
     normal, lento = arquivos_de(frase_de(dados, args.frase), "arquivo", "arquivo_lento")
-    conferir_saida_de_som()
     maximo = max(1, min(args.max, MAX_TOCAR))
     inicio = time.monotonic()
+    if hub.ativo():  # no app: o player aparece no navegador
+        try:
+            r = hub.pedir("/interno/escuta", {
+                "modo": "frase", "titulo": f"Frase {args.frase}/{len(dados['frases'])}",
+                "normal": relativo(normal), "lento": relativo(lento), "max": maximo},
+                timeout=maximo + 60)
+            return {"frase": args.frase, "vezes_tocada": r.get("vezes_tocada", 0),
+                    "usou_lento": r.get("usou_lento", False),
+                    "segundos": round(time.monotonic() - inicio), "terminou": r.get("terminou", False)}
+        except hub.HubIndisponivel:
+            pass
+        except RuntimeError as e:
+            raise Falha(str(e))
+    conferir_saida_de_som()
     janela = JanelaFrase(f"Frase {args.frase}/{len(dados['frases'])}", normal, lento, maximo)
     janela.abrir()
     return {"frase": args.frase, "vezes_tocada": janela.vezes, "usou_lento": janela.usou_lento,
@@ -406,14 +420,25 @@ def tocar(args):
 def ouvir(args):
     """Abre a janela em outro processo e devolve o JSON na hora."""
     pasta, dados = carregar(args.pasta)
-    arquivos_de(dados, "completo", "completo_lento")
-    conferir_saida_de_som()
+    normal, lento = arquivos_de(dados, "completo", "completo_lento")
     resultado = (Path(args.resultado).resolve() if args.resultado
                  else pasta.resolve() / "ouvir.json")
     resultado.parent.mkdir(parents=True, exist_ok=True)
     aberta = resultado.with_name(resultado.name + ".aberta")
     for velho in (resultado, aberta):
         velho.unlink(missing_ok=True)
+    if hub.ativo():  # no app: o player aparece no navegador e grava o resultado no arquivo
+        try:
+            hub.pedir("/interno/escuta", {
+                "modo": "completo", "titulo": "Escute com atenção",
+                "normal": relativo(normal), "lento": relativo(lento),
+                "resultado": str(resultado)}, timeout=30)
+            return {"pasta": relativo(pasta), "resultado": relativo(resultado), "aberta": True}
+        except hub.HubIndisponivel:
+            pass
+        except RuntimeError as e:
+            raise Falha(str(e))
+    conferir_saida_de_som()
 
     python = Path(sys.executable)
     sem_console = python.with_name("pythonw.exe")

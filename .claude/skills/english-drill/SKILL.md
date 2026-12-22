@@ -11,6 +11,7 @@ description: >-
   Cansaço durante o estudo de inglês: "estou cansado", "quero parar".
   Livro da professora (Essential Grammar in Use): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila", "progresso", "corrigir meus exercícios".
   Anki: "deck", "meus decks", "cartas difíceis".
+  Painel visual de progresso: "dashboard", "painel", "meu progresso", "meus gráficos".
   Ou quando citar um tópico de gramática inglesa (passado, irregulares, do/does/did, artigos, to be, plural, preposições, phrasal verbs, continuous, futuro, perguntas, comparativos, pronomes, present perfect, modais, there is, passiva, discurso indireto, advérbios, if).
   Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
@@ -70,6 +71,7 @@ Modos especiais:
 - **corrigir** — o aluno cola exercícios que fez (do livro ou de outro lugar) com as respostas dele, e a skill corrige tudo (seção 7)
 - **deck [nome]** — questões feitas a partir das cartas difíceis de um deck do Anki do aluno (ou de todos, sem nome) (seção 8)
 - **aula** — questões sobre o que a professora deu nas aulas de terça, com o vocabulário e os erros vistos em aula (`references/aulas.md`)
+- **dashboard** — gera e abre o painel visual com todos os dados do estudo (seção 5b, passo 11), sem dar aula
 - **octogono** — mostra os níveis das 8 habilidades e atualiza o gráfico `Octógono de Inglês.svg` (seção 5b, passo 9), sem dar aula
 
 Argumentos recebidos: `$ARGUMENTS`
@@ -268,7 +270,7 @@ Bloco 1/3 · Questão 1: ...
 **Relógio**: pegue a **hora real** ao começar cada bloco e a cada resposta (`date +%H:%M`). **Nunca estime o tempo de cabeça.** Cuidado com a virada da meia-noite. Os 20 min são o **teto**: passou, termine a questão atual (inclusive o ciclo do erro) e feche o bloco. Acabou antes, feche também.
 
 **Fim de cada bloco**
-1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano) e **rode o `constancia.mjs` e o `mapa.mjs`** (seção 5b, passos 8 e 10), porque o aluno pode fechar a sessão a qualquer momento. Assim o calendário e o tracker já saem atualizados em cada bloco, e de novo no fim do dia.
+1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano) e **rode o `constancia.mjs`, o `mapa.mjs` e o `dashboard.mjs`** (seção 5b, passos 8, 10 e 11), porque o aluno pode fechar a sessão a qualquer momento. Assim o calendário e o tracker já saem atualizados em cada bloco, e de novo no fim do dia.
 2. Nos blocos 1 e 2, mostre o resultado em 1 linha e **espere**:
    ```
    ✅ Bloco 1/3: 8/10. ☕ Pausa de 5 minutos: levante e beba água.
@@ -314,6 +316,8 @@ What does Paulo usually do on Sundays?
 ## 2g. Modo `fala` (falar no microfone)
 
 Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e devolve um **JSON**: é ele que você lê. Só funciona no PC do aluno (precisa de microfone e janela). Na nuvem, avise e ofereça outro modo.
+
+**No app English Hub** (chat no navegador) o programa detecta o app sozinho (variáveis `ENGLISH_HUB_URL`/`ENGLISH_HUB_SEGREDO`) e usa o **microfone do navegador**: o painel de gravação aparece embaixo da tela do chat, em vez da janela do PC. O comando, o JSON e o fluxo são os mesmos; só troque "janela" por "painel" nos avisos. Sem o app, abre a janela de sempre.
 
 **Limite** (diga 1 vez, na 1ª sessão de `fala` do Histórico): o Whisper mostra se **você foi entendido**, não se o sotaque está perfeito. Ele tende a "adivinhar" palavras, então é mais tolerante que um nativo.
 
@@ -364,6 +368,8 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
 ## 2h. Modo `escuta` (ouvir e ditado)
 
 Este modo treina **ouvir**. Você não escuta o áudio: o `scripts/escuta.py` gera e toca no PC e devolve um **JSON**. Só funciona no PC do aluno (precisa de som e janela). Na nuvem, avise e ofereça outro modo.
+
+**No app English Hub**, o `tocar` e o `ouvir` mostram o **player no navegador** (embaixo da tela do chat) e devolvem o mesmo JSON; nos avisos, diga "painel" em vez de "janela". Sem o app, abre a janela do PC.
 
 ### Como chamar o programa
 Bash, com o mesmo Python da fala (sem ele, `python` ou `py`):
@@ -720,6 +726,8 @@ Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
    - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
 10. **Constância** (`English/1 - Plano e Constância/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (calendário no estilo do GitHub em `Constância - Calendário.svg`, grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode **ao encerrar qualquer sessão**: fim do bloco 3, "parar", cansaço ou sessão curta interrompida (qualquer sessão conta como dia cumprido). Nunca encerre uma sessão sem rodar. Escreva no resumo final a linha que o script imprimir: `🔥 Constância: 3/5 dias · sequência 3.` Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
+
+11. **Dashboard** (`English/Dashboard/Dashboard de Inglês.html`): **sempre por último, depois do passo 10**, rode `node --no-warnings .claude/skills/english-drill/scripts/dashboard.mjs` a partir da raiz. Ele lê Caderno, Perfil, Habilidades, Vocabulário, Trilha do Livro e as aulas, e refaz o painel inteiro (KPIs, calendário, gráficos, radar, pontos a melhorar e pontos fortes, fluxogramas). Rode **ao encerrar qualquer sessão e ao fim de cada bloco do plano do dia**, junto do `constancia.mjs`. Nunca edite o HTML à mão. Escreva no resumo final a linha que o script imprimir: `📊 Dashboard atualizado.` O modo `dashboard` (aceite "painel", "meu progresso") só roda o script com `--abrir`, sem aula.
 
 No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
 

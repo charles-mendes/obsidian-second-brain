@@ -12,3 +12,7 @@ English/6 - Prática/Escuta/**/*.json
 
 # Vídeos das aulas de terça (material privado da professora; não subir)
 English/2 - Aulas da Professora/Vídeos das Aulas/
+
+# English Hub (chat local): histórico e sessão ficam só no PC
+English/App/.chat/
+English/Dashboard/dados.json

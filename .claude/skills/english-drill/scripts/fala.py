@@ -16,6 +16,7 @@ import wave
 from datetime import datetime
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # não criar __pycache__ dentro do vault
 TAXA = 16000               # Hz, mono
 LIMITE_CONFIANCA = 0.6     # abaixo disso a palavra entra em "baixa_confianca"
 PAUSA_LONGA = 1.0          # segundos entre palavras para contar como pausa
@@ -86,6 +87,12 @@ class Modelo(threading.Thread):
     def __init__(self, nome):
         super().__init__(daemon=True)
         self.nome, self.modelo, self.erro = nome, None, None
+        self.comecou = False
+
+    def iniciar(self):
+        if not self.comecou:
+            self.comecou = True
+            self.start()
 
     def baixado(self):
         if Path(self.nome).is_dir():
@@ -180,14 +187,14 @@ class Janela:
 
     def preparar(self):
         # Na 1ª vez, baixa o modelo antes de gravar.
-        if not self.modelo.is_alive() and self.modelo.modelo is None:
+        if not self.modelo.comecou:
             if not self.modelo.baixado():
                 avisar("Baixando modelo (só na 1ª vez)…")
                 self.estado.config(text="Baixando modelo (só na 1ª vez)…")
-                self.modelo.start()
+                self.modelo.iniciar()
                 self.tk.after(500, self.esperar_download)
                 return
-            self.modelo.start()
+            self.modelo.iniciar()
         self.gravar()
 
     def esperar_download(self):
@@ -297,6 +304,41 @@ def relativo(caminho):
         return str(caminho)
 
 
+def ler_wav(caminho):
+    """Lê o WAV (16 kHz, mono) que o navegador do app enviou."""
+    import numpy as np
+    with wave.open(str(caminho), "rb") as w:
+        if w.getframerate() != TAXA or w.getnchannels() != 1 or w.getsampwidth() != 2:
+            raise Falha("O áudio do navegador veio num formato inesperado.")
+        dados = w.readframes(w.getnframes())
+    return np.frombuffer(dados, dtype="<i2").astype("float32") / 32768
+
+
+def gravar_no_app(args, modelo, resultado):
+    """Grava pelo navegador do English Hub. Devolve o áudio, ou None para usar a janela do PC."""
+    import hub
+    if not hub.ativo():
+        return None
+    modelo.iniciar()  # carrega o Whisper enquanto o aluno fala
+    try:
+        r = hub.pedir("/interno/fala", {"esperado": args.esperado or "", "max": args.max,
+                                        "silencio": args.silencio}, timeout=args.max + 120)
+    except hub.HubIndisponivel:
+        return None
+    except RuntimeError as e:
+        raise Falha(str(e))
+    if r.get("cancelado"):
+        resultado["cancelado"] = True
+        return False
+    if r.get("erro"):
+        raise Falha(r["erro"])
+    caminho = Path(r["wav"])
+    try:
+        return ler_wav(caminho)
+    finally:
+        caminho.unlink(missing_ok=True)
+
+
 def executar(resultado):
     p = Argumentos(description="Grava e transcreve a fala em inglês.")
     p.add_argument("--esperado", help="texto que o aluno deve ler")
@@ -309,24 +351,32 @@ def executar(resultado):
     resultado["esperado"] = args.esperado
 
     try:
-        import sounddevice as sd
         import faster_whisper  # noqa: F401
     except ImportError as e:
         raise Falha(f"Falta instalar uma dependência ({e.name}). Use o requirements.txt.")
-    try:
-        sd.query_devices(kind="input")
-    except Exception:
-        raise Falha("Nenhum microfone encontrado.")
 
     modelo = Modelo(args.modelo)
-    janela = Janela(args, modelo)
-    janela.abrir()
-    if janela.cancelado:
-        resultado["cancelado"] = True
+    audio = gravar_no_app(args, modelo, resultado)  # no app: microfone do navegador
+    if audio is False:
         return
-
-    audio = janela.audio()
-    if len(audio) < TAXA // 2 or not janela.falou:
+    if audio is None:  # terminal (ou app sem navegador): janela do PC
+        try:
+            import sounddevice as sd
+        except ImportError as e:
+            raise Falha(f"Falta instalar uma dependência ({e.name}). Use o requirements.txt.")
+        try:
+            sd.query_devices(kind="input")
+        except Exception:
+            raise Falha("Nenhum microfone encontrado.")
+        janela = Janela(args, modelo)
+        janela.abrir()
+        if janela.cancelado:
+            resultado["cancelado"] = True
+            return
+        audio, falou = janela.audio(), janela.falou
+    else:
+        falou = True
+    if len(audio) < TAXA // 2 or not falou:
         raise Falha("Nada foi gravado.")
     caminho = args.saida / f"{datetime.now():%Y-%m-%d_%H%M%S}.wav"
     salvar_wav(caminho, audio)
