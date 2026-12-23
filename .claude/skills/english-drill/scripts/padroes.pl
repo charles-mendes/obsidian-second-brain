@@ -21,7 +21,7 @@ sub slurp { my ($f) = @_; open(my $h, '<', $f) or die "Não abriu $f: $!\n"; loc
 # ---- 1. Ler os erros do caderno ----
 my (%itens, %vezes, %abertos, %dominados);
 for my $l (split /\r?\n/, slurp($caderno)) {
-    next unless $l =~ /^- \[( |x)\] ((?:#\w+ )+)· (\S+) · \*\*(.+?)\*\* — (.*?) \((\d{4}-\d\d-\d\d)\)( ×(\d+))?(.*)$/;
+    next unless $l =~ /^- \[( |x)\] ((?:#\w+ )+)· (.+?) · \*\*(.+?)\*\* — (.*?) \((\d{4}-\d\d-\d\d)[^)]*\)( ×(\d+))?(.*)$/;
     my ($check, $tags, $kw, $topico, $corpo, $data, $n, $resto) = ($1, $2, $3, $4, $5, $6, $8 // 1, $9);
     my @tags = map { s/^#//r } split ' ', $tags;
     my $dom = $check eq 'x';

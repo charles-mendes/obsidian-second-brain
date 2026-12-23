@@ -2,7 +2,7 @@
 
 Livro: **Essential Grammar in Use** (Raymond Murphy), A1-B1, 115 unidades + 7 apêndices. Sumário original em `Conteudo_Professor_Passou/conteudo-gramatica-ingles.md`.
 
-Lido pela skill /english-drill nos modos `unit`, `próxima`, `nivel`, `apostila` e `progresso` (seção 7 do SKILL.md). Para dar a aula de uma unidade, leia a linha dela aqui e depois o arquivo `topicos/<tópico>.md` indicado — ele traz a regra da unidade (procure "Unit N" no arquivo).
+Lido pela skill /english-drill nos modos `unit`, `próxima`, `nivel`, `apostila` e `progresso` (`references/modos/livro.md`). Para dar a aula de uma unidade, leia a linha dela aqui e depois o arquivo `topicos/<tópico>.md` indicado — ele traz a regra da unidade (procure "Unit N" no arquivo).
 
 🚫 **Direitos autorais**: nunca reproduza textos, quadros ou exercícios do livro. Toda explicação, exemplo e questão é **original**, feita para o aluno (adulto brasileiro: trabalho, família, igreja, programação, negócios, viagens, jogos). O livro é do aluno: ele pode fazer os exercícios lá e conferir no *Key to Exercises* (p. 283).
 
