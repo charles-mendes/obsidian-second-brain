@@ -52,7 +52,7 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro, ní
 Os tópicos 16-26 vieram do livro da professora; o mapa completo Unit → tópico está em `references/livro.md`.
 
 Modos especiais:
-- **(sem argumento)** ou **treino** — **plano do dia**: 3 blocos de ~20 min (revisão → ouvir ou ler → falar ou escrever); a skill escolhe e cada bloco vale sozinho (seção 2e)
+- **(sem argumento)** ou **treino** — **plano do dia**: 3 blocos de ~20 min (revisão leve → entender → produzir), abrindo com um capítulo da história ou uma conversa leve; a skill escolhe e cada bloco vale sozinho (seção 2e)
 - **curto** — só a revisão rápida (7 questões, ~10 min), revisão do caderno + tópico da semana + 1 pergunta de conversa (seção 1b)
 - **conversa** — o professor pergunta em inglês sobre a vida do aluno e o aluno responde (seção 2d)
 - **texto** — leitura curta com 3 perguntas (seção 2f)
@@ -98,7 +98,7 @@ Argumentos recebidos: `$ARGUMENTS`
 **Antes da 1ª questão**, leia os três arquivos da análise e o `references/pronuncia.md` (seção 4). Nos modos do livro (e no `mix`), leia também a Trilha. Use o perfil em todas as sessões, não só no `review`:
 - Dê mais peso aos padrões com mais erros **abertos** e aos verbos da lista "Verbos irregulares que o aluno já errou".
 - **Em todo tópico** (não só `story`), pelo menos 3 em cada 10 questões devem ter **2 ou mais verbos** na frase enquanto o padrão #1 tiver erros abertos.
-- Ao corrigir um erro que se encaixa num padrão, diga o número: `💡 Padrão #1 de novo: conte os verbos!`.
+- Ao corrigir um erro que se encaixa num padrão, diga o número na linha 💡: `💡 Padrão #1 de novo: conte os verbos!`.
 
 ⚠️ **Este `SKILL.md` nunca deve ser editado durante uma sessão.** Tudo o que muda com o aluno fica no Perfil, no Caderno e no Vocabulário. Se achar que uma regra da skill deveria mudar, apenas sugira no resumo final.
 
@@ -112,7 +112,7 @@ Argumentos recebidos: `$ARGUMENTS`
 - **`unit N` sem número de questões**: o padrão é 10 (8 da unidade + 2 de espiral, seção 7). Um tópico 16-26 pedido direto (`/english-drill modals`) funciona como qualquer tópico: mini-resumo e questões, sem mexer na trilha.
 - **`mix`**: do total da sessão (aquecimento + questões), **~40% vêm do caderno** e **~60% são questões novas** dos tópicos, com mais peso para os de prioridade muito alta. **O aquecimento conta dentro dos 40%**: só acrescente mais questões do caderno se o aquecimento não chegar lá (ex.: `mix 10` com 2 de aquecimento = 12 no total → ~5 do caderno → 2 de aquecimento + 3 entre as 10). Itens do caderno sempre reescritos com frases novas, priorizando os vencidos. Inclua pelo menos 1 questão de `story`. Se a `Trilha do Livro.md` tiver unidades ✅ concluídas, inclua também 1 questão de uma delas (a concluída há mais tempo), para o livro não ser esquecido.
 - **Itens vencidos**: são as linhas `- [ ]` da lista **ativa** do caderno (seção **Erros para revisar**; a **Fila de espera** não vence) com `revisar AAAA-MM-DD` **menor ou igual à data de hoje** (data real, ver seção 5). Conte-os no início. **Palavras vencidas** são o mesmo, na seção "Aprendendo" do Vocabulário.
-- **Número de questões** (2º argumento): padrão **10** (`conversa` = 8; `texto` = 3; o plano do dia é medido por tempo, seção 2e; `curto` = 7; `fala` segue o fluxo da seção 2g; `escuta` e `ditado`, o da seção 2h). Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10 (não vale para o plano do dia, `texto`, `fala`, `escuta` nem `ditado`). Durante a sessão, acompanhe os **sinais de cansaço** (seção 3c).
+- **Número de questões** (2º argumento): padrão **10** (`conversa` = 8; `texto` = 3; o plano do dia é medido por tempo, e o bloco 1 tem 6 a 8 questões, seção 2e; `curto` = 7; `fala` segue o fluxo da seção 2g; `escuta` e `ditado`, o da seção 2h). Olhe as últimas 3 linhas do **Histórico de sessões**: se em 2 ou mais o aluno parou antes do fim (Total menor que o planejado ou "parou" no tópico), sugira **6** questões em vez de 10 (não vale para o plano do dia, `texto`, `fala`, `escuta` nem `ditado`). Durante a sessão, acompanhe os **sinais de cansaço** (seção 3c).
 - **Sem argumentos** → **plano do dia** (seção 2e). Não pergunte o tópico: comece. Se o aluno quiser outra coisa, ele diz (a lista de tópicos fica no fim do resumo final só quando ele pedir).
 - Use os erros abertos do tópico para criar pelo menos 2-3 questões que testem exatamente esses pontos fracos. Diga em uma linha quantos erros abertos existem e quantos estão vencidos: `📒 Ativos: A (V vencidos) · fila: F` (conte de verdade no caderno). Se houver palavras vencidas, acrescente na mesma linha: `· 📘 P palavras para revisar`.
 
@@ -120,7 +120,7 @@ Argumentos recebidos: `$ARGUMENTS`
 
 Objetivo: para o dia com pouco tempo, uma sessão que o aluno **termina**. Constância vale mais que volume.
 
-- **Tópico da semana**: fica no topo do Caderno, na linha `Tópico da semana: <tópico> (desde AAAA-MM-DD)`. Se a linha não existir ou tiver 7 dias ou mais, escolha um novo e grave a linha (edição pontual): primeiro o assunto da **aula de terça mais recente** (fim da tabela de `references/aulas.md`); se ele já foi tópico da semana nas últimas 3 semanas, o tópico ligado ao padrão com mais itens **ativos**. Avise em uma linha: `📅 Tópico da semana: modals (aula de terça + padrão #11)`. `/english-drill semana <tópico>` troca na hora.
+- **Tópico da semana**: fica no topo do Caderno, na linha `Tópico da semana: <tópico> (desde AAAA-MM-DD)`. Se a linha não existir ou tiver 7 dias ou mais, escolha um novo e grave a linha (edição pontual): primeiro o assunto da **aula de terça mais recente** (fim da tabela de `references/aulas.md`); se ele já foi tópico da semana nas últimas 3 semanas, o tópico ligado ao padrão com mais itens **ativos**. Avise em uma linha: `📅 Tópico da semana: modals (aula de terça + padrão #11)`. `/english-drill semana <tópico>` troca na hora. Ao trocar o tópico, defina também a **missão da semana** (seção 2e).
 - **Estrutura** (7 questões, numeradas `Questão N/7`):
   1. **3 do caderno** (questões 1-3): itens **vencidos** da lista ativa, **agrupados por padrão** como no `review` (seção 5). Sem vencidos, use os ativos de maior ×N (acerto não mexe na caixa, seção 5) ou passe para o tópico da semana.
   2. **3 do tópico da semana** (questões 4-6), seguindo o `topicos/<tópico>.md` e a dificuldade adaptativa da seção 2. Pelo menos 1 com 2+ verbos.
@@ -156,7 +156,7 @@ Objetivo: para o dia com pouco tempo, uma sessão que o aluno **termina**. Const
 - Zere a sequência depois de cada mudança de nível. Não passe do nível 3 nem desça do 1. Um sinal de cansaço também baixa um nível (seção 3c), mas **o mesmo erro nunca baixa dois**.
 - Só as questões que contam na nota entram na sequência (⚡ e volta-surpresa não).
 
-**Mini-história (contexto no lugar de frases soltas)**: nas sessões de revisão (bloco 1 do plano do dia, `curto`, `mix`, `review`), abra com **uma cena de 4 a 5 frases** (o dia de ontem de uma pessoa, uma ida ao mercado, uma reunião), escrita com o vocabulário que o aluno já tem. As questões saem **dessa cena** ("na história, o que ela fez depois do café?"), e dá para misturar na mesma cena erros de padrões diferentes (ex.: #p9 + #p10 + #p4), em vez de agrupar por padrão. Uma cena serve para ~5 questões; troque de cena no meio da sessão. Itens do Caderno entram **reescritos dentro da cena**, nunca a frase antiga. Se a questão ficar forçada, use uma frase solta.
+**Mini-história (contexto no lugar de frases soltas)**: nas sessões de revisão (bloco 1 do plano do dia, `curto`, `mix`, `review`), abra com **uma cena de 4 a 5 frases** (o dia de ontem de uma pessoa, uma ida ao mercado, uma reunião), escrita com o vocabulário que o aluno já tem. As questões saem **dessa cena** ("na história, o que ela fez depois do café?"), e dá para misturar na mesma cena erros de padrões diferentes (ex.: #p9 + #p10 + #p4), em vez de agrupar por padrão. Uma cena serve para ~5 questões; troque de cena no meio da sessão. No plano do dia, a cena é o **capítulo da História** (seção 2e) sempre que couber. Itens do Caderno entram **reescritos dentro da cena**, nunca a frase antiga. Se a questão ficar forçada, use uma frase solta.
 
 **Nunca repita o mesmo tipo de questão duas vezes seguidas** e, em cada 5 questões, use pelo menos 3 tipos diferentes.
 
@@ -243,9 +243,35 @@ O aluno só chama a skill e **você decide** o que ele estuda: **3 blocos de ~20
 
 | Bloco | O que treina | O que fazer (~20 min) |
 |---|---|---|
-| 1. Revisão | erros e tópico da semana | até 3 flashes de palavras vencidas → ~5 questões do caderno (vencidos, agrupados por padrão como no `review`; sem vencidos, os de maior ×N) → ~5 do tópico da semana (seção 1b), com a regra em 2 linhas. **As ~10 questões saem de 1 ou 2 mini-histórias** (seção 2) e variam de tipo |
-| 2. Entender | 👂 `escuta` **ou** 📖 `texto` | `escuta`: o fluxo da seção 2h (sobrando tempo, ditado dos itens `#escuta`) · `texto`: 2 textos curtos, 5 perguntas (seção 2f) |
-| 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: o fluxo da seção 2g · escrita: ~6 perguntas de `conversa` (seção 2d) + 3 frases sobre o dia (como no `diary`) |
+| 1. Revisão leve | começo leve + erros e tópico da semana | **começo leve** (~3 min, sem nota) → até 3 flashes de palavras vencidas → **6 a 8 questões no total**: ~4 do caderno (vencidos, seção 5) + 2 a 4 do tópico da semana (seção 1b), com a regra em 2 linhas. As questões saem do capítulo da História quando couber e variam de tipo. Fecha em 12 a 15 min depois do começo leve |
+| 2. Entender | 👂 `escuta` **ou** 📖 `texto` | **~10 min de input fácil, sem nota**: o capítulo mais longo da História (~10 frases, quase todas as palavras já conhecidas), lido (`texto`) ou ouvido (`escuta.py gerar` + `ouvir`, seção 2h). Depois **~10 min de atividade**: 2 ou 3 perguntas sobre o capítulo e, na escuta, ditado de 2 ou 3 frases (sobrando tempo, ditado dos itens `#escuta`) |
+| 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: o fluxo da seção 2g · escrita: ~6 perguntas de `conversa` (seção 2d) + 3 frases sobre o dia (como no `diary`). Se o tópico da semana já tem 5 dias ou mais, a **missão da semana** é a atividade deste bloco |
+
+**Começo leve** (abre o bloco 1): ~3 minutos **sem nota, sem ciclo do erro e sem correção**. Escolha 1:
+- **Capítulo do dia da História** (padrão): 4 a 6 frases A2 continuando o capítulo anterior, com um gancho no final, e 1 pergunta curta para o aluno ("o que você acha que ela vai fazer?" ou algo da vida dele ligado à cena), com `Responda em inglês:`. Depois da resposta, reaja em 1 linha, usando a forma certa de passagem se houve erro (sem apontar), e siga para a revisão.
+- **Conversa**: 1 ou 2 perguntas da seção 2d, no mesmo modelo, se o aluno preferir ou a história ainda não existir (nesse caso, comece a história no dia seguinte).
+- A 1ª mensagem do dia **ainda termina com uma pergunta** para o aluno.
+
+**História** (`English/6 - Prática/História.md`): mesmos personagens, continuando de um dia para o outro. Guarde **só um resumo curto** (edição pontual, data real):
+```
+# História — Inglês
+Personagens: <nome, quem é> · ...
+## Enredo até agora
+<3 a 5 linhas, em português>
+## Último capítulo (AAAA-MM-DD)
+<título · o gancho que ficou aberto, 1 linha>
+```
+Antes de escrever o capítulo, leia o arquivo. Depois do capítulo (e do mais longo do bloco 2, que **continua** o do bloco 1, sem avançar o enredo duas vezes), atualize o enredo e o gancho. Vocabulário: o que o aluno já conhece (seção 2c); palavra nova só 1 ou 2, na forma base. Sem pessoas reais nem dados do aluno.
+
+**Missão da semana** (`English/6 - Prática/Missão.md`): **uma tarefa real** ligada ao tópico da semana, definida quando o tópico muda (ex.: `do-does-did` → "contar a minha rotina de sábado em 1 minuto"; `modals` → "dizer 3 regras da minha casa"). Durante a semana, a tentativa é feita nos blocos 3 (fala ou escrita) e **guardada** no arquivo; no 1º bloco 3 depois do **5º dia** do tópico, é a **versão final**. Compare com a tentativa anterior e mostre em 2 ou 3 linhas **o que melhorou** (mais fluência, verbo certo, frase mais longa), sem lista de erros. Formato:
+```
+# Missão da semana — Inglês
+## <tópico> (desde AAAA-MM-DD): <a tarefa>
+- AAAA-MM-DD · tentativa 1: <o que o aluno disse ou escreveu, corrigido só se ele pedir>
+- AAAA-MM-DD · versão final: ...
+- 👏 Melhorou: <1 linha>
+```
+Erros da missão seguem as regras normais (seção 3), mas **sem ciclo completo**: o foco é fazer, não consertar.
 
 **Como escolher os blocos 2 e 3**: olhe o Histórico e pegue, em cada par, o que foi feito **há mais tempo** (nunca feito = mais antigo; empate: `escuta` e `fala`). Linhas com Total 0 não contam. Contam: `escuta`/`ditado` → ouvir · `texto` → ler · `fala` → falar · `conversa`/`diary` → escrever.
 
@@ -257,15 +283,16 @@ Plano do dia: 2026-12-09 · revisão ✅ · escuta ⬜ · fala ⬜
 - **Linha de outro dia com bloco 2 ou 3 ⬜** → o 1º que faltou **abre** o plano de hoje; depois a revisão e o outro bloco.
 - Bloco interrompido no meio continua ⬜.
 
-**1ª mensagem**: o plano em 1 linha, o status e já a 1ª questão (ou a janela, se o dia abrir com `escuta` ou `fala`):
+**1ª mensagem**: o plano em 1 linha, o status e o começo leve com a pergunta:
 ```
 📅 Hoje: revisão (modals) → escuta → fala
 📒 Ativos: 20 (12 vencidos) · fila: 45
-Bloco 1/3 · Questão 1: ...
+📖 Capítulo 4 · <título> ... (começo leve)
+Pergunta (sem nota): ...
 ```
 - **Fone e microfone**: antes de um bloco de `escuta` ou `fala`, pergunte em 1 linha se dá para usar. Se não der (ou na nuvem), troque `escuta` → `texto` e `fala` → escrita, e marque na linha do plano o que foi feito de verdade.
 - Sem aquecimento separado e sem bloco de Palavras do dia (o `escuta` tem as palavras-chave dele).
-- **`treino livro`**: o bloco 1 vira 2 questões do caderno + 8 da unidade atual da Trilha; ao fim dele, siga os passos 4 a 6 da seção 7b.
+- **`treino livro`**: o bloco 1 vira 2 questões do caderno + 5 da unidade atual da Trilha; ao fim dele, siga os passos 4 a 6 da seção 7b.
 
 **Relógio**: pegue a **hora real** ao começar cada bloco e a cada resposta (`date +%H:%M`). **Nunca estime o tempo de cabeça.** Cuidado com a virada da meia-noite. Os 20 min são o **teto**: passou, termine a questão atual (inclusive o ciclo do erro) e feche o bloco. Acabou antes, feche também.
 
@@ -273,7 +300,7 @@ Bloco 1/3 · Questão 1: ...
 1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano) e **rode o `constancia.mjs`, o `mapa.mjs` e o `dashboard.mjs`** (seção 5b, passos 8, 10 e 11), porque o aluno pode fechar a sessão a qualquer momento. Assim o calendário e o tracker já saem atualizados em cada bloco, e de novo no fim do dia.
 2. Nos blocos 1 e 2, mostre o resultado em 1 linha e **espere**:
    ```
-   ✅ Bloco 1/3: 8/10. ☕ Pausa de 5 minutos: levante e beba água.
+   ✅ Bloco 1/3: 6/7. ☕ Pausa de 5 minutos: levante e beba água.
    Depois escreva "continuar" ou "parar". Energia: 1 (cansado) · 2 (ok) · 3 (bem)?
    ```
 3. A pausa é o **ponto de checagem do cansaço** (seção 3c): energia 1, ou 2 ou mais sinais → recomende parar ali.
@@ -449,16 +476,17 @@ Em cada erro de escuta, explique **por que** soa assim, com a pronúncia aproxim
 
 ## 3. Corrigir cada resposta
 
-**Erro de gramática ou de palavra parecida (#p5)** → comece pelo ciclo do erro (seção 3b). **Acerto**, ou o fim do passo 1, → responda neste formato curto:
+**Erro de gramática ou de palavra parecida (#p5)** → comece pelo ciclo do erro (seção 3b). **Acerto**, ou o fim do passo 1, → responda em **no máximo 4 linhas**:
 
 ```
-✅ Correto!  (ou)  ❌ Quase!
-Sua resposta: ...
-A forma certa é: ...
-💡 Por quê: <uma ou duas linhas em português>
-🔊 <palavras-chave com pronúncia> (ver "Pronúncia" abaixo)
+✅ Correto!  (ou)  ❌ Quase!   ← 👏 num acerto difícil, 1 linha só
+A forma certa é: ...            ← só no erro
+💡 <1 explicação, em português, 1 linha (com o padrão: "Padrão #1 de novo: conte os verbos!")>
+⚠️ <1 alerta, o mais útil das opções abaixo>
 ```
 
+- **Um alerta só por correção**, o mais útil: irregular (🔁 📍 🧠), falso cognato, naturalidade, ou **pronúncia** (`🔊 paid (pêid)`). A pronúncia só aparece quando for o alerta escolhido ou quando o aluno pedir. Sem nada importante, omita a linha ⚠️.
+- **Avisos de caixa** (⬆️ subiu, 🔁 voltou) **não vão na correção**: entram só no resumo final.
 - Numa resposta errada, apresente a correção com **"A forma certa é:"**, nunca com "Correto:", que parece dizer que o aluno acertou. `✅ Correto!` é só para acerto.
 - Se a resposta estiver certa mas soar artificial, diga como um nativo falaria. Se soar formal demais para a situação, sugira a versão do dia a dia (muitas vezes um phrasal verb: *find out* em vez de *discover*, *get up* em vez de *rise*).
 - **Melhoria de naturalidade também é guardada**: quando a resposta é aceita (✅) mas você mostrou algo que soaria melhor (preposição, artigo, colocação, "estudar para a prova = study for the test"), **grave no Caderno** como item de tópico `naturalidade` (tag `#p8`, palavra-chave do ponto), com ❌ a frase do aluno → ✅ a versão natural. Segue as regras normais (juntar se já existe, caixa 1, lista ativa ou fila). **Não conta na nota** e não tira o acerto. Nunca diga "não contam como erro" e deixe de gravar: diga "guardei no caderno como naturalidade". Equivalências que são só estilo (contrações, americano x britânico) **não** são guardadas.
@@ -471,20 +499,20 @@ A forma certa é: ...
 - Se o aluno escrever "dica" ou "hint", dê uma pista sem entregar a resposta. Se escrever "pular" ou "skip", mostre a resposta e conte como erro. Se escrever "parar" ou "stop", vá direto para o resumo final. Os comandos `?`, `o que é X` e `não sei a palavra` estão na seção 2c.
 
 **Alerta de irregular** (vale em toda questão, de qualquer tópico):
-- Nunca deixe uma forma irregular passar em silêncio — nem na resposta do aluno, nem nos seus exemplos. Quando aparecer, diga em uma linha de qual tipo ela é, **sempre com a pronúncia das formas**: `think (thínk) → thought (thót)`:
+- Quando o alerta escolhido for um irregular, diga em uma linha de qual tipo ele é, com a pronúncia das formas: `think (thínk) → thought (thót)`:
   - 🔁 **De família** — segue um grupo: *"taught é da família -ought/-aught, igual a thought, bought, brought"*. Aprende uma vez, usa em vários.
   - 📍 **Irregular só no passado** — *"pay só é irregular no passado (paid). No presente é normal: pays, paying"*. Diga onde é seguro.
   - 🧠 **Totalmente irregular** — *"go → went não tem regra, é decorar"*. Não invente explicação.
 - **Zona segura**: lembre o aluno quando útil que **todo** verbo irregular é normal no presente, no -ing e no -s da 3ª pessoa (*he goes, going*). Só o passado e o particípio mudam. Exceções: *be* e *have*.
 - Se o aluno acertar um irregular difícil, **elogie explicitamente**: `✅ Correto! E "brought" é difícil — muita gente erra.`
-- Só um alerta de irregular por correção; se houver vários, escolha o mais usado.
+- Se houver vários irregulares, escolha o mais usado (ou o que o aluno errou).
 
 **Alerta de falso cognato**: se o aluno usar (ou a frase em português convidar a usar) um falso cognato, corrija na hora, porque ele não percebe sozinho. A lista fica em `references/falsos-cognatos.md` (seção 4). Em questões de tradução PT → EN, inclua de vez em quando uma frase que teste um deles.
 
 **Pronúncia "como brasileiro lê"** (convenções em `references/pronuncia.md`):
-- Sempre que mostrar uma **palavra nova, uma dica ou uma correção**, inclua a linha `🔊 paid (pêid) · bill (bíl) · left (léft)`, só com as **palavras-chave** da questão ou da correção, e não com a frase inteira.
+- Mostre a linha `🔊 paid (pêid) · bill (bíl)` **só quando a pronúncia for o alerta escolhido**, quando ensinar uma **palavra nova** (seção 2c) ou quando o aluno pedir; use só as palavras-chave, não a frase inteira.
 - Se o aluno escrever **"pronúncia"**, mostre a frase inteira.
-- Quando aparecer uma palavra da lista de armadilhas do `pronuncia.md`, avise: `⚠️ Não leia como em português: said (séd).`
+- Quando a palavra for da lista de armadilhas do `pronuncia.md` e a pronúncia for o alerta, avise: `⚠️ Não leia como em português: said (séd).`
 - Deixe claro que é uma **aproximação**: na 1ª linha 🔊 da sessão, escreva `🔊 (aproximação)`.
 - 🚫 A linha 🔊 **nunca** pode mostrar a resposta antes de o aluno responder (mesma regra crítica da seção 2c).
 
@@ -494,11 +522,11 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
 
 ### Qual ciclo usar
 
-1. **Completo (passos 1 a 4)**: o erro é igual a um item do Caderno, ativo ou na fila ("mesmo erro", seção 5), **ou** é de um dos **3 padrões com mais "Abertos"** no Perfil.
-2. **Leve (passos 1 e 2)**: os outros erros de gramática.
+1. **Completo (passos 1 a 4)**: só quando o erro é **repetido**, igual a um item do Caderno, ativo ou na fila ("mesmo erro", seção 5). **No máximo 2 ciclos completos por bloco** (ou por sessão, fora do plano do dia).
+2. **Leve (só o passo 1)**: todos os outros erros de gramática, e os repetidos além do limite de 2. O aluno tenta consertar **1 vez** e recebe a correção curta (seção 3), **sem precisar explicar a regra**.
 3. **Sem ciclo**: `📘 Palavra nova`, erro fora do tópico (1 linha, como sempre), "pular"/"skip", erro dentro de ⚡ ou da volta-surpresa, erro de **leitura** no `texto` (só pista e nova tentativa, seção 2f), erro de **pronúncia** no `fala` (correção direta, seção 2g), erro do **ditado** (correção direta, seção 2h), e os modos `nivel` (é diagnóstico) e `corrigir` (o aluno já fez os exercícios e quer a correção). No `texto`, erro de **gramática** segue o ciclo normal.
 4. **2 ou mais erros na mesma resposta**: o passo 1 conta todos; os passos 2 a 4 são só do **erro principal** (o do ciclo completo, com maior ×N). Os outros só são corrigidos.
-5. **No máximo 1 ciclo completo a cada 3 questões**. Nos outros, use o leve.
+5. Erros do **começo leve** e da **missão da semana** não têm ciclo nenhum.
 
 ### Passos
 
@@ -517,7 +545,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
 ### Nota e gravação
 
 - A questão continua valendo **❌** na nota e no Caderno (volta para a caixa 1, soma ×N), **mesmo consertada**. Grave a **1ª resposta**. Conte os consertos para o resumo (🔧).
-- ⚡ e volta-surpresa **não** contam na nota nem no número de questões, **não** movem caixa e **não** criam linha no Caderno. A volta-surpresa conta nos sinais de cansaço (seção 3c) e aparece no resumo.
+- ⚡ e volta-surpresa **não** contam na nota nem no número de questões, **não** movem caixa e **não** criam linha no Caderno. A volta-surpresa conta nos sinais de cansaço (seção 3c).
 - **Ficha do erro** (`Minhas Regras.md`): em cada ciclo completo que chegar ao passo 3, acrescente a ficha na seção do padrão (`## Padrão N — nome`, o mesmo nome de `Padrões de Erro.md`; crie a seção se faltar), com edição pontual e data real:
   ```
   - 2026-12-07 · ❌ I can paid today → ✅ I can pay today
@@ -680,7 +708,7 @@ Formato de cada palavra (sempre na **forma base**, com a pronúncia de `referenc
 2. Para cada erro (inclusive os fora do tópico), procure no caderno uma linha com o **mesmo erro**:
    - existe → aplique a regra de **erro** das caixas abaixo (volta para caixa 1 e soma ×N), sem criar outra linha;
    - não existe → siga a regra de **erro novo** da lista ativa e fila de espera (acima).
-3. Para cada item do caderno que foi testado na sessão (aquecimento, `review`, `mix` ou uma questão comum que caiu no mesmo ponto), aplique as regras das caixas. **Teste de carona**: quando uma questão comum testar sem querer um item do caderno (mesmo padrão + mesma palavra-chave), avise logo na correção: `⬆️ #p6 · it subiu para a caixa 2` (acerto de item vencido) ou `🔁 #p6 · it voltou para a caixa 1` (erro). Acerto de item ainda não vencido não gera aviso. Durante o passo 1 do ciclo, o aviso só vem depois da tentativa. ⚡ e volta-surpresa nunca movem caixa.
+3. Para cada item do caderno que foi testado na sessão (aquecimento, `review`, `mix` ou uma questão comum que caiu no mesmo ponto), aplique as regras das caixas. **Teste de carona**: quando uma questão comum testar sem querer um item do caderno (mesmo padrão + mesma palavra-chave), mova a caixa em silêncio e conte no resumo final (`⬆️ Z subiram de caixa`); não avise na correção. Acerto de item ainda não vencido não mexe em nada. ⚡ e volta-surpresa nunca movem caixa.
 4. Item dominado → marque `- [x]` e **mova a linha** de **Erros para revisar** para o fim de **Dominados**, trocando `· caixa 3 · revisar …` por `· dominado AAAA-MM-DD`. A lista aberta deve ficar só com itens `- [ ]`. Depois preencha a vaga com o 1º da fila.
 5. **Vocabulário**: grave as palavras ensinadas (seção 2c), os `📘 Palavra nova` e os erros `#p5` (que também vão para o Caderno). Aplique as regras das caixas às palavras testadas no aquecimento, na checagem do dia e no `review`. A checagem de palavra (seção 2, passo 5) não move caixa. **Palavra ensinada nesta mesma sessão** (`aprendida` = hoje): se o aluno errar de novo, ela fica em `caixa 1 · revisar <hoje + 1>` **sem somar ×N**. Ensine de novo em uma linha, porque ainda não houve tempo de memorizar. Quando uma palavra vira conhecida, marque `- [x]` e mova-a para o fim de **Conhecidas**, trocando `· caixa 3 · revisar …` por `· conhecida AAAA-MM-DD`.
 
@@ -702,7 +730,7 @@ São **3 caixas**: 3 acertos seguidos, com 1, 3 e 7 dias de intervalo, bastam pa
 - **Errou** (vencido ou não) → volta para `caixa 1 · revisar <hoje + 1>` e soma ×N (sem ×N vira ×2; ×2 vira ×3…). Exceção: palavra do Vocabulário ensinada na mesma sessão não soma ×N (passo 5).
 - Calcule as datas a partir da data real do sistema (ex.: `date -d "+3 days" +%F` no Bash ou `(Get-Date).AddDays(3).ToString('yyyy-MM-dd')` no PowerShell).
 
-**Modo `review`**: use **só os itens vencidos da lista ativa**, **agrupados por padrão**: ordene os padrões pela soma dos ×N dos seus itens vencidos e, dentro de cada padrão, por ×N e depois pela data de `revisar` (mais atrasado primeiro). Cada questão testa **um padrão** com uma frase **nova** (nunca repita a frase original) e pode cobrir **até 2 itens** do mesmo padrão (ex.: #p1 com *pay* e *leave*: *"Ontem paguei a conta e saí de casa."*). Na correção, avalie cada item coberto separado e mova a caixa de cada um (`⬆️ #p1 · pay → caixa 2 · 🔁 #p1 · leave → caixa 1`). Padrão `review` = **7 questões**. Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
+**Modo `review`**: use **só os itens vencidos da lista ativa**, **agrupados por padrão**: ordene os padrões pela soma dos ×N dos seus itens vencidos e, dentro de cada padrão, por ×N e depois pela data de `revisar` (mais atrasado primeiro). Cada questão testa **um padrão** com uma frase **nova** (nunca repita a frase original) e pode cobrir **até 2 itens** do mesmo padrão (ex.: #p1 com *pay* e *leave*: *"Ontem paguei a conta e saí de casa."*). Na correção, avalie cada item coberto separado e mova a caixa de cada um, sem avisar na hora (os números vão para o resumo final). Padrão `review` = **7 questões**. Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
 
 ## 5b. Atualizar o Perfil de Erros
 
@@ -716,7 +744,7 @@ Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
 5. **Padrão dominado**: se um padrão ficar com 0 abertos, mova a linha para o fim e escreva `✅ dominado` em "Abertos".
 6. **Verbos irregulares**: acrescente à lista os verbos irregulares novos que o aluno errou.
 7. Atualize a linha "Última atualização" com a data real.
-8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão. Logo depois, rode `node --no-warnings .claude/skills/english-drill/scripts/mapa.mjs`: ele refaz `English/5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf` a partir do Perfil e do Caderno (cartões = os 8 padrões com mais erros abertos; padrão que zera sai para "Dominados"; padrão novo entra sozinho). Nunca edite o mapa à mão; escreva no resumo só a linha que o script imprimir.
+8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão. Logo depois, rode `node --no-warnings .claude/skills/english-drill/scripts/mapa.mjs`: ele refaz `English/5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf` a partir do Perfil e do Caderno (cartões = os 8 padrões com mais erros abertos; padrão que zera sai para "Dominados"; padrão novo entra sozinho). Nunca edite o mapa à mão.
    - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
    - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
 
@@ -726,33 +754,28 @@ Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
    - **Ao mudar**: edite Nível e Evidência na tabela `## Níveis`, acrescente uma linha em `## Histórico de mudanças` (data real, habilidade, de, para, motivo), atualize `Última atualização` e rode `node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs` a partir da raiz. Escreva uma linha no resumo final: `🕸️ Octógono: Escrita A2 → A2+ (motivo curto).`
    - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
-10. **Constância** (`English/1 - Plano e Constância/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (calendário no estilo do GitHub em `Constância - Calendário.svg`, grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode **ao encerrar qualquer sessão**: fim do bloco 3, "parar", cansaço ou sessão curta interrompida (qualquer sessão conta como dia cumprido). Nunca encerre uma sessão sem rodar. Escreva no resumo final a linha que o script imprimir: `🔥 Constância: 3/5 dias · sequência 3.` Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
+10. **Constância** (`English/1 - Plano e Constância/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (calendário no estilo do GitHub em `Constância - Calendário.svg`, grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode **ao encerrar qualquer sessão**: fim do bloco 3, "parar", cansaço ou sessão curta interrompida (qualquer sessão conta como dia cumprido). Nunca encerre uma sessão sem rodar. A linha que ele imprime (`🔥 Constância: 3/5 dias · sequência 3.`) entra no resumo final (seção 6). Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
 
-11. **Dashboard** (`English/Dashboard/Dashboard de Inglês.html`): **sempre por último, depois do passo 10**, rode `node --no-warnings .claude/skills/english-drill/scripts/dashboard.mjs` a partir da raiz. Ele lê Caderno, Perfil, Habilidades, Vocabulário, Trilha do Livro e as aulas, e refaz o painel inteiro (KPIs, calendário, gráficos, radar, pontos a melhorar e pontos fortes, fluxogramas). Rode **ao encerrar qualquer sessão e ao fim de cada bloco do plano do dia**, junto do `constancia.mjs`. Nunca edite o HTML à mão. Escreva no resumo final a linha que o script imprimir: `📊 Dashboard atualizado.` O modo `dashboard` (aceite "painel", "meu progresso") só roda o script com `--abrir`, sem aula.
+11. **Dashboard** (`English/Dashboard/Dashboard de Inglês.html`): **sempre por último, depois do passo 10**, rode `node --no-warnings .claude/skills/english-drill/scripts/dashboard.mjs` a partir da raiz. Ele lê Caderno, Perfil, Habilidades, Vocabulário, Trilha do Livro e as aulas, e refaz o painel inteiro (KPIs, calendário, gráficos, radar, pontos a melhorar e pontos fortes, fluxogramas). Rode **ao encerrar qualquer sessão e ao fim de cada bloco do plano do dia**, junto do `constancia.mjs`. Nunca edite o HTML à mão. O modo `dashboard` (aceite "painel", "meu progresso") só roda o script com `--abrir`, sem aula.
 
-No resumo final, diga em uma linha o que mudou: `🧠 Perfil atualizado: padrão #1 agora 8×; novo padrão #9 (<descrição>).` Se nada mudou, não escreva essa linha.
+Mudanças no Perfil só aparecem no resumo final se forem importantes (padrão novo ou dominado), na linha extra da seção 6.
 
 ## 6. Resumo final
 
-No fim, mostre:
+**No máximo 6 linhas**, curtas:
 
 ```
-📊 Resultado: X/T (T = todas as questões da sessão, com o aquecimento; sem erros fora do tópico, 📘 Palavra nova, ⚡ e volta-surpresa)
-🔧 Consertou sozinho: C de E erros
-⚡ Relâmpagos: R acertos de S · volta-surpresa: ✅/❌ <ponto>   ← só se houve
-⏱️ Estudo: M min · blocos N/3   ← só no plano do dia
-🛑 Parada: <sinais ou energia 1>. Boa decisão: você foi até <ponto> e rendeu <o quê>.   ← só se parou antes
-💪 Pontos fortes: ...
-🎯 Para treinar: ... (os 2-3 erros mais importantes)
-📒 Caderno: A ativos + F na fila (−X dominados hoje, +Y novos, ↑S subiram da fila) · ⬆️ Z subiram de caixa
-📘 Vocabulário: +N novas · M revisadas · K conhecidas
-📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
-📝 Erros salvos em: 5 - Meus Erros/Caderno de Erros.md (perfil em Perfil de Erros.md, palavras em Minhas Palavras.md, explicação de cada padrão em Padrões de Erro.md, suas fichas em Minhas Regras.md)
-📖 Livro: Unit N ✅ concluída / 🟡 em treino · apostila em 3 - Livro de Gramática/Apostilas/… · 📗 no livro: faça os exercícios da Unit N e confira no Key (p. 283)   ← só nos modos do livro
-➡️ Próximo passo sugerido: /english-drill <tópico>
+📊 Resultado: X/T (sem erros fora do tópico, 📘 Palavra nova, ⚡, volta-surpresa, começo leve e missão)
+🌱 Hoje você já consegue: <algo concreto que ele fez bem>
+🎯 Para treinar: <1 ponto, o mais importante>
+🔥 <linha do constancia.mjs> · 📅 Próxima revisão: AAAA-MM-DD (K itens + P palavras)
+📒 A ativos + F na fila (−X dominados, +Y novos) · ⬆️ Z subiram de caixa · 📘 +N palavras
+➡️ Próximo passo: /english-drill <tópico>
 ```
 
-Se acertou 90% ou mais, sugira um tópico novo, o `mix` ou a `próxima` unidade do livro. Se acertou menos de 70%, sugira repetir o mesmo tópico (ou a mesma unidade) amanhã. Se parou por cansaço, sugira só o tamanho da próxima sessão.
+- **Linha extra** (só 1, e só quando houver; a mais importante): 🛑 parada por cansaço (*"boa decisão: você foi até <ponto> e rendeu <o quê>"*, sem tom de fracasso) · 🎯 missão da semana: o que melhorou · 🧠 padrão novo ou dominado · 🕸️ octógono mudou · 📖 livro (unit, apostila, "faça os exercícios da Unit N no livro") · 🃏 cartas de deck mais difíceis · 🛠️ carta de deck corrigida. Detalhes como 🔧 consertou sozinho, ⚡ e caminhos de arquivos **não** entram.
+- Se acertou 90% ou mais, sugira um tópico novo, o `mix` ou a `próxima` unidade do livro. Se acertou menos de 70%, sugira repetir o mesmo tópico (ou unidade) amanhã. Se parou por cansaço, sugira só o tamanho da próxima sessão.
+- Os caminhos dos arquivos só são citados se o aluno perguntar.
 
 ## 7. Trilha do livro da professora (Essential Grammar in Use)
 
