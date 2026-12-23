@@ -54,6 +54,7 @@ Plano do dia: 2026-12-22 · fala ✅ · revisão ⬜ · escuta ⬜
 | 2026-12-21 | review (parou antes da 1) | 0 | 0 |
 | 2026-12-22 | fala (do-does-did, 4 frases, 114 ppm, parou na volta-surpresa) | 2 | 5 |
 | 2026-12-22 | deck (todos) | 5 | 11 |
+| 2026-12-22 | aula (parou antes da 1) | 0 | 0 |
 
 ## Erros para revisar
 
