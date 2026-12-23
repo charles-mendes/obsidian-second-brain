@@ -97,7 +97,7 @@ function addItens(nome, tipo) {
     if (!m) continue;
     const corpo = m[5];
     const e = corpo.match(/❌\s*(.*?)\s*→\s*✅\s*(.*?)(?:\s+—\s+💡\s*(.*?))?\s*\(\d{4}-\d\d-\d\d\)/s) || corpo.match(/❌\s*(.*?)\s*→\s*✅\s*(.*)$/);
-    const tail = corpo.match(/\((\d{4}-\d\d-\d\d)\)((?: ×\d+)?(?: · [^·]+)*)\s*$/) || [];
+    const tail = corpo.match(/\((\d{4}-\d\d-\d\d)[^)]*\)((?: ×\d+)?(?: · [^·]+)*)\s*$/) || [];
     const t = tail[2] || '';
     itens.push({
       tipo, tags: m[2].trim().split(/\s+/).map((x) => x.replace('#', '')), chave: m[3], topico: m[4],
