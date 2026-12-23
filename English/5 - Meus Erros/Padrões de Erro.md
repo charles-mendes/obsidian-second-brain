@@ -20,16 +20,16 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | Padrão | Abertos | Dominados | Vezes |
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 37 | 0 | 54 |
-| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 42 |
-| [[#Padrão 9 — -s da 3ª pessoa]] | 10 | 0 | 29 |
-| [[#Padrão 4 — Preposição com lugar e movimento]] | 10 | 0 | 28 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 8 | 0 | 20 |
+| [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 43 |
+| [[#Padrão 9 — -s da 3ª pessoa]] | 11 | 0 | 31 |
+| [[#Padrão 4 — Preposição com lugar e movimento]] | 10 | 0 | 31 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 9 | 0 | 24 |
+| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 8 | 0 | 18 |
 | [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 13 |
-| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 4 | 0 | 4 |
-| [[#Padrão 12 — Não sabe o passado do irregular]] | 3 | 0 | 6 |
+| [[#Padrão 12 — Não sabe o passado do irregular]] | 3 | 0 | 7 |
 | [[#Padrão 7 — Artigo e plural com tempo]] | 2 | 0 | 4 |
 | [[#Padrão 6 — she e he para coisas]] | 2 | 0 | 3 |
 | [[#Padrão 14 — There is / there are dito com exist, have ou will be]] | 1 | 0 | 6 |
@@ -59,6 +59,7 @@ Treinar: `/english-drill story`
 - 🔄 ❌ We payed the bill / so I pay with my credit card → ✅ We paid the bill / so I paid with my credit card — 💡 pay → paid (-ay → -aid, como say/said); depois de and/so a história continua no passado · *irregular* · desde 2026-11-23 ×4 · caixa 3 · também padrão 2
 - 🔄 ❌ The keyboard costed 200 reais / last year… and the classes costs 500 reais → ✅ The keyboard cost 200 reais / …and the classes cost 500 reais — 💡 cost é igual nas 3 formas (put, cut, cost, hit, let, set, hurt); no passado fica cost, sem -s nem -ed · *irregular* · desde 2026-11-23 ×3 · caixa 2 · também padrão 2
 - 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · na fila
+- 🔄 ❌ Then she ate lunch and goes home → ✅ Then she ate lunch and went home — 💡 last Saturday vale para os DOIS verbos; depois de and o passado continua: CONTE OS VERBOS · *story* · desde 2026-12-22 · na fila
 - 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 6
 - 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · na fila
 - 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · na fila
@@ -135,13 +136,13 @@ Treinar: `/english-drill prepositions`
 
 ### Meus erros
 <!-- erros:p4 -->
-- 🔄 ❌ I went at office / I went at the bank / I went the bank / she went the church → ✅ I went to the office / I went to the bank / she goes to church — 💡 movimento (go) = to; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×9 · caixa 1
-- 🔄 ❌ He left at house / She goes to home / back to home → ✅ He left home / She goes home / got back home — 💡 home sem at/the com leave/go/get: go home, leave home; de casa = from home, não of house · *preposições* · desde 2026-11-23 ×6 · caixa 3
+- 🔄 ❌ I went at office / I went at the bank / I went the bank / she went the church / I went at work → ✅ I went to the office / I went to the bank / she goes to church / I went to work — 💡 movimento (go) = to; at work = estar no trabalho; exceção: go home; 2026-11-30: went a church → went to church · *preposições* · desde 2026-11-23 ×10 · caixa 1
+- 🔄 ❌ He left at house / She goes to home / back to home / go to home / arrived in my home / arrive in home → ✅ He left home / She goes home / got back home / go home / got home / arrived home — 💡 home sem at/the/in/my/to com leave/go/get/arrive: go home, leave home, got home; de casa = from home, não of house · *preposições* · desde 2026-11-23 ×7 · caixa 1
 - 🔄 ❌ We get out at restaurante → ✅ We left the restaurant — 💡 sair de um lugar = leave → left, sem preposição (left = também "esquerda"); get out precisa de OF: got out of the building · *irregular* · desde 2026-11-23 ×5 · caixa 3 · também padrão 3
-- 🔄 ❌ In Mondays… In Tuesdays / at Sundays → ✅ On Mondays… On Tuesdays / on Sundays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora · *prepositions* · desde 2026-06-23 ×2 · caixa 1
+- 🔄 ❌ I take pride at my work / My boss takes a lot of pride for / at our team → ✅ I take pride in my work / My boss takes a lot of pride in our team — 💡 take pride in = ter orgulho de; expressão fixa, depois de pride vem in (adjetivo é diferente: proud of) · *preposições* · desde 2026-12-07 ×2 · caixa 1
+- 🔄 ❌ In Mondays… In Tuesdays / at Sundays → ✅ On Mondays… On Tuesdays / on Sundays — 💡 dia da semana e data = on; in = mês, ano, estação; at = hora · *prepositions* · desde 2026-06-23 ×2 · na fila
 - 🔄 ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church · *preposições* · desde 2026-12-01 · na fila
 - 🔄 ❌ they want go to there → ✅ they want to go there — 💡 there (lá) e home não levam to: go there, go home (visto em aula) · *prepositions* · desde 2026-12-03 · na fila
-- 🔄 ❌ I take pride at my work → ✅ I take pride in my work — 💡 take pride in = ter orgulho de; expressão fixa, depois de pride vem in · *preposições* · desde 2026-12-07 · na fila
 - 🔄 ❌ We meet for dinner on the evening → ✅ ...in the evening — 💡 parte do dia = in (in the morning/afternoon/evening); at night; dia da semana = on · *preposições* · desde 2026-12-07 · na fila
 - 🔄 ❌ I stay my home → ✅ I stay at home — 💡 ficar em casa = stay at home / stay home (aulas de terça) · *prepositions* · desde 2026-12-20 · na fila
 - 🔄 ❌ on the afternoon → ✅ in the afternoon — 💡 parte do dia = in (in the morning/afternoon/evening); at night (aulas de terça) · *prepositions* · desde 2026-12-20 · na fila
@@ -216,7 +217,7 @@ Treinar: `/english-drill articles`
 
 ### Meus erros
 <!-- erros:p7 -->
-- 🔄 ❌ every single days / every fridays → ✅ every single day / every Friday — 💡 depois de every, substantivo no singular e dia da semana com maiúscula (ou on Fridays) · *gramática* · desde 2026-11-23 ×2 · caixa 1
+- 🔄 ❌ every single days / every fridays → ✅ every single day / every Friday — 💡 depois de every, substantivo no singular e dia da semana com maiúscula (ou on Fridays) · *gramática* · desde 2026-11-23 ×2 · na fila
 - 🔄 ❌ On the Saturday → ✅ on Saturday — 💡 dias da semana sem "the"; não percebeu o "the" ao corrigir · *articles* · desde 2026-11-23 ×2 · na fila
 <!-- /erros:p7 -->
 
@@ -300,11 +301,12 @@ Treinar: `/english-drill present-past`, `/english-drill do-does-did`
 
 ### Meus erros
 <!-- erros:p9 -->
-- 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01, 2026-12-06 e 2026-12-21: orderer; 2026-12-21: Marta order) · *present-past* · desde 2026-11-27 ×9 · caixa 1 · também padrão 10
+- 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01, 2026-12-06, 2026-12-21 e 2026-12-22: orderer; 2026-12-21: Marta order) · *present-past* · desde 2026-11-27 ×10 · caixa 1 · também padrão 10
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked / Marcos didn't going / Is Marcos's wife paid the bill? / Marcos doesn't works…, but he don't stay → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays / Marcos didn't go / Did Marcos's wife pay the bill? / Marcos doesn't work…, but he doesn't stay — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×7 · caixa 1 · também padrão 11
 - 🔄 ❌ Usually I works / I usually plays / Marcos usually go → ✅ I usually work / I usually play / Marcos usually goes — 💡 -s só com he/she/it; usually fica entre sujeito e verbo · *present-past* · desde 2026-11-23 ×4 · caixa 1
 - 🔄 ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) · *verb-patterns* · desde 2026-12-03 ×2 · na fila · também padrão 11
 - 🔄 ❌ my teeth is → ✅ my teeth are / the HR doesn't return — 💡 teeth é plural (are); HR é singular (doesn't) (aulas de terça) · *be-have* · desde 2026-12-20 ×2 · na fila
+- 🔄 ❌ She always if worry before the test → ✅ She always worries before the test — 💡 always = presente; she/he → -s; verbo terminado em consoante + y vira -ies (worry → worries, study → studies, try → tries) · *present-past* · desde 2026-12-22 · na fila
 - 🔄 ❌ he is like tea → ✅ he likes tea / he drinks tea — 💡 is/am/are não junta com verbo de ação; he/she + presente = verbo com -s · *do-does-did* · desde 2026-12-21 · na fila · também padrão 13
 - 🔄 ❌ my son want to becomes a programmer → ✅ My son wants to become a programmer — 💡 o -s fica no 1º verbo (wants); depois de "to", forma base (become) · *verb-patterns* · desde 2026-12-02 · na fila · também padrão 11
 - 🔄 ❌ He work as security guard → ✅ He works as a security guard — 💡 he/she/it → works; profissão leva a/an (visto em aula) · *present-past* · desde 2026-12-03 · na fila
@@ -335,7 +337,8 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 
 ### Meus erros
 <!-- erros:p10 -->
-- 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01, 2026-12-06 e 2026-12-21: orderer; 2026-12-21: Marta order) · *present-past* · desde 2026-11-27 ×9 · caixa 1 · também padrão 9
+- 🔄 ❌ she usually order pizza / but last Friday she order pizza / My brother usually order…, but yesterday he orders → ✅ she usually orders pizza on Fridays, but last Friday she ordered… / My brother usually orders…, but yesterday he ordered — 💡 usually = presente, he/she → orders; last Friday = passado → ordered (2026-12-01, 2026-12-06, 2026-12-21 e 2026-12-22: orderer; 2026-12-21: Marta order) · *present-past* · desde 2026-11-27 ×10 · caixa 1 · também padrão 9
+- 🔄 ❌ This morning I wook up early / Today, I wake up at 7 am → ✅ I woke up early / Today I woke up at 7 am — 💡 wake → woke (família break/broke, speak/spoke); manhã de hoje já passou = passado; não segue take/took · *irregular* · desde 2026-11-27 ×3 · caixa 1 · também padrão 12
 - 🔄 ❌ I don't went / The woman don't buy → ✅ I didn't go / The woman didn't buy — 💡 passado negativo = didn't + verbo base; don't é presente (aulas de terça) · *do-does-did* · desde 2026-12-20 ×3 · na fila · também padrão 11
 - 🔄 ❌ Last Sunday I work all day → ✅ Last Sunday I worked all day — 💡 last Sunday = passado → -ed no verbo (aulas de terça) · *present-past* · desde 2026-12-20 ×3 · na fila
 - 🔄 ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we · *story* · desde 2026-11-27 · na fila
@@ -364,7 +367,7 @@ Treinar: `/english-drill do-does-did`, `/english-drill verb-patterns`
 
 ### Meus erros
 <!-- erros:p11 -->
-- 🔄 ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch / I lost to paid the water bill / Marta forgot payed the water bill → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch / I forgot to pay the water bill / Marta forgot to pay the water bill — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot); não esquecer o to · *gramática* · desde 2026-11-29 ×9 · caixa 1
+- 🔄 ❌ I forgot to paid / I forgot payment / Yesterday I found paid rent / I have to paid the rent / I have that paid the lunch / I lost to paid the water bill / Marta forgot payed the water bill / Yesterday I forgot to paid a light bill → ✅ I forgot to pay / Yesterday I forgot to pay the rent / Yesterday I had to pay the rent / I have to pay for lunch / I forgot to pay the water bill / Marta forgot to pay the water bill / Yesterday I forgot to pay a light bill — 💡 depois de to, verbo na base; o passado aparece uma vez só (forgot); não esquecer o to · *gramática* · desde 2026-11-29 ×10 · caixa 1
 - 🔄 ❌ My sister don't works on Saturdays / Does your brother lives in São Paulo? / My brother don't worked / Marcos didn't going / Is Marcos's wife paid the bill? / Marcos doesn't works…, but he don't stay → ✅ My sister doesn't work… / Does your brother live…? / My brother doesn't work on Saturdays / Marcos didn't go / Did Marcos's wife pay the bill? / Marcos doesn't work…, but he doesn't stay — 💡 he/she → does/doesn't; o -s aparece uma vez só: se está no does, o verbo volta para a base · *do-does-did* · desde 2026-12-02 ×7 · caixa 1 · também padrão 9
 - 🔄 ❌ I can training / Anyone can learning / I can't went / My sister can to speak / I couldn't went / don't can leave / My wife can cooking → ✅ I can train / Anyone can learn / I can't go / My sister can speak / I couldn't go / can't leave / My wife can cook — 💡 depois de can, verbo puro: sem -ing, sem to, sem -s (visto em aula) · *modals* · desde 2026-12-03 ×7 · caixa 1
 - 🔄 ❌ I would to go Canada / I would like went / would like to bought / I want to know (gostaria) / I liked to visit my mother → ✅ I would like to go to Canada / would like to go / would like to buy / I'd like to visit / I would like to visit my mother — 💡 querer educado = would like + to; ir para um país = go to (visto em aula) · *modals* · desde 2026-12-03 ×5 · caixa 1
@@ -399,7 +402,7 @@ Treinar: `/english-drill irregular`
 ### Meus erros
 <!-- erros:p12 -->
 - 🔄 ❌ I woke up late, taught a quick shower / This morning I take a shower / (pegou meu loot) get my loot → ✅ …took a quick shower / took my loot — 💡 take → took (família shake/shook), não -ought; pegar de alguém = take, got = recebeu; take a shower = tomar banho · *irregular* · desde 2026-11-27 ×3 · caixa 3 · também padrão 3
-- 🔄 ❌ This morning I wook up early → ✅ I woke up early — 💡 wake → woke (família break/broke, speak/spoke); não segue take/took · *irregular* · desde 2026-11-27 ×2 · na fila
+- 🔄 ❌ This morning I wook up early / Today, I wake up at 7 am → ✅ I woke up early / Today I woke up at 7 am — 💡 wake → woke (família break/broke, speak/spoke); manhã de hoje já passou = passado; não segue take/took · *irregular* · desde 2026-11-27 ×3 · caixa 1 · também padrão 10
 - 🔄 ❌ Yesterday he wear a blue shirt → ✅ Yesterday he wore a blue shirt — 💡 wear → wore (família tear/tore) · *irregular* · desde 2026-12-07 · na fila
 <!-- /erros:p12 -->
 

@@ -38,22 +38,22 @@ Início do tracker: 2026-12-21
 O `/english-drill` atualiza este trecho no fim de cada sessão, a partir do Histórico de sessões do [[Caderno de Erros]]. Qualquer sessão no dia conta, inclusive a versão mínima.
 
 <!-- tracker -->
-Atualizado em 2026-12-21 pelo `/english-drill` (script `constancia.mjs`). Não edite este trecho à mão.
+Atualizado em 2026-12-22 pelo `/english-drill` (script `constancia.mjs`). Não edite este trecho à mão.
 
 ![[Constância - Calendário.svg]]
 
-**36 sessões em 13 dias** no último ano (quanto mais escuro, mais sessões no dia).
+**38 sessões em 14 dias** no último ano (quanto mais escuro, mais sessões no dia).
 
 | Semana | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |---|---|---|---|---|---|---|---|
-| 1 (21/12) | ✅×4 | · | · | · | · | · | · |
+| 1 (21/12) | ✅×4 | ✅×2 | · | · | · | · | · |
 | 2 (28/12) | · | · | · | · | · | · | · |
 | 3 (04/01) | · | · | · | · | · | · | · |
 | 4 (11/01) | · | · | · | · | · | · | · |
 
 ✅ estudou (×N = N sessões no dia) · ❌ pulou · ⏳ hoje ainda não · · futuro
 
-**Dias cumpridos:** 1/1 · **Sequência atual:** 2 · **Maior sequência:** 5
+**Dias cumpridos:** 2/2 · **Sequência atual:** 3 · **Maior sequência:** 5
 
 Hoje já conta. 🔥
 <!-- /tracker -->

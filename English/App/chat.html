@@ -35,6 +35,7 @@ aside{padding:22px 16px;border-right:1px solid var(--bd);background:linear-gradi
 .av{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff}
 .msg.a .av{background:linear-gradient(135deg,var(--v),var(--c))}.msg.u{flex-direction:row-reverse}.msg.u .av{background:linear-gradient(135deg,#f472b6,var(--r))}
 .bub{max-width:calc(100% - 50px);padding:13px 17px;border-radius:16px;background:var(--card);border:1px solid var(--bd);min-width:0;overflow-wrap:anywhere}
+.bub.perg{border-color:rgba(34,211,238,.5);background:linear-gradient(135deg,rgba(34,211,238,.12),rgba(139,92,246,.1))}
 .msg.u .bub{background:linear-gradient(135deg,rgba(139,92,246,.3),rgba(109,92,240,.18));border-color:rgba(139,92,246,.4)}
 .bub p{margin:0 0 .65em}.bub p:last-child{margin:0}.bub ul,.bub ol{margin:.3em 0 .7em 1.3em}.bub li{margin:.15em 0}
 .bub h1,.bub h2,.bub h3{font-size:1.02em;margin:.8em 0 .35em}.bub h1:first-child,.bub h2:first-child,.bub h3:first-child{margin-top:0}
@@ -165,6 +166,12 @@ $('chips').innerHTML = CHIPS.map((c) => `<button data-chip="${c}">${c}</button>`
 const msgs = $('msgs'), chat = $('chat');
 const down = () => { chat.scrollTop = chat.scrollHeight; };
 function bubble(r, html) { const d = document.createElement('div'); d.className = 'msg ' + r; d.innerHTML = `<div class="av">${r === 'a' ? 'EN' : 'EU'}</div><div class="bub">${html}</div>`; msgs.appendChild(d); down(); return d.querySelector('.bub'); }
+// separa o feedback (acertou/errou + explicação) da próxima pergunta ("Questão 3/10 ..."): duas caixas
+function separa(t) {
+  const m = new RegExp("^[#>*_" + "\\" + "s" + "\\" + "p{Extended_Pictographic}" + "\\" + "uFE0F]*Quest[ãa]o" + "\\" + "s+" + "\\" + "d+" + "\\" + "s*/" + "\\" + "s*" + "\\" + "d+", "mu").exec(t);
+  if (!m || !t.slice(0, m.index).trim()) return [t, null];
+  return [t.slice(0, m.index).trimEnd(), t.slice(m.index)];
+}
 function acts(list) { return list && list.length ? `<details class="acts"><summary>${list.length} ação(ões) feitas nos bastidores</summary>${list.map((a) => `<div>${esc(a)}</div>`).join('')}</details>` : ''; }
 function bubbleA(m) {
   const ms = (m.midias || []).filter((x) => x.tipo === 'completo'), t = m.texto || ''; let p = 0;
@@ -193,7 +200,15 @@ async function enviar(texto) {
   $('in').value = ''; resize(); setBusy(true);
   let b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
   let txt = '', ac = [], live = null, fim = null; ctrl = new AbortController();
-  const draw = () => { b.innerHTML = (txt ? md(txt) : '<div class="typing"><span></span><span></span><span></span></div>') + (live ? `<div class="live">${esc(live)}</div>` : '') + (fim ? '' : '') ; down(); };
+  let bq = null;
+  const paint = (t, extra) => {
+    const [f, q] = separa(t);
+    if (q === null) { if (bq) { bq.closest('.msg').remove(); bq = null; } b.innerHTML = md(f) + extra; return; }
+    b.innerHTML = md(f);
+    if (!bq) { bq = bubble('a', ''); bq.classList.add('perg'); }
+    bq.innerHTML = md(q) + extra;
+  };
+  const draw = () => { if (txt) paint(txt, live ? `<div class="live">${esc(live)}</div>` : ''); else b.innerHTML = '<div class="typing"><span></span><span></span><span></span></div>'; down(); };
   try {
     const r = await fetch('/api/enviar', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ texto }), signal: ctrl.signal });
     if (!r.ok) { const e = await r.json().catch(() => ({})); throw new Error(e.erro || r.statusText); }
@@ -209,8 +224,8 @@ async function enviar(texto) {
         else if (ev.t === 'fim') fim = ev;
         else if (ev.t === 'midia') {
           if (ev.tipo === 'completo') { // o player entra no chat, no ponto em que foi tocado, e fica lá
-            if (txt) b.innerHTML = md(txt); else b.closest('.msg').remove();
-            abreMidia(ev); txt = ''; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
+            if (txt) paint(txt, ''); else b.closest('.msg').remove();
+            abreMidia(ev); txt = ''; bq = null; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
           } else abreMidia(ev);
         }
         else if (ev.t === 'midia_fim') fechaMidia(ev.id);
@@ -225,7 +240,7 @@ async function enviar(texto) {
     else { const s = fim.ms ? (fim.ms / 1000).toFixed(0) + 's' : ''; meta = [s, fim.custo ? `≈ US$ ${fim.custo.toFixed(3)} se fosse API (grátis na assinatura)` : ''].filter(Boolean).join(' · '); }
     if (fim.negadas && fim.negadas.length) meta += ` · ⚠️ ferramenta negada: ${[...new Set(fim.negadas)].join(', ')}`;
   }
-  b.innerHTML = md(txt || '…') + acts(ac) + (meta ? `<div class="meta">${esc(meta)}</div>` : '');
+  paint(txt || '…', acts(ac) + (meta ? `<div class="meta">${esc(meta)}</div>` : ''));
   setBusy(false); down(); pills(window.__k); $('in').focus();
 }
 

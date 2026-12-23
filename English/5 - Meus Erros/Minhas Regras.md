@@ -28,3 +28,13 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
 - 2026-12-21 · ❌ he is like tea → ✅ he likes tea
   - 🧠 Minha regra: he/she + presente = verbo com -s; is não entra antes de um verbo de ação.
   - ✍️ Minha frase: my wife drinks coca cola every Friday.
+
+## Padrão 4 — Preposição com lugar/movimento
+- 2026-12-22 · ❌ go to home → ✅ go home
+  - 🧠 Minha regra: home não leva to.
+  - ✍️ Minha frase: I got home at 7 pm. (você escreveu "I arrive at 7 pm in home"; corrigida)
+
+## Padrão 9 — -s da 3ª pessoa
+- 2026-12-22 · ❌ She always if worry before the test → ✅ She always worries before the test
+  - 🧠 Minha regra: com she no presente o verbo leva -s; worry termina em consoante + y, então vira -ies, como study → studies.
+  - ✍️ Minha frase: My sister always studies for tests, but yesterday she didn't worry about the test. (corrigida)
