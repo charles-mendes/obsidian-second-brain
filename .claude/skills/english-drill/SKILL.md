@@ -122,7 +122,7 @@ Objetivo: para o dia com pouco tempo, uma sessão que o aluno **termina**. Const
 
 - **Tópico da semana**: fica no topo do Caderno, na linha `Tópico da semana: <tópico> (desde AAAA-MM-DD)`. Se a linha não existir ou tiver 7 dias ou mais, escolha um novo e grave a linha (edição pontual): primeiro o assunto da **aula de terça mais recente** (fim da tabela de `references/aulas.md`); se ele já foi tópico da semana nas últimas 3 semanas, o tópico ligado ao padrão com mais itens **ativos**. Avise em uma linha: `📅 Tópico da semana: modals (aula de terça + padrão #11)`. `/english-drill semana <tópico>` troca na hora. Ao trocar o tópico, defina também a **missão da semana** (seção 2e).
 - **Estrutura** (7 questões, numeradas `Questão N/7`):
-  1. **3 do caderno** (questões 1-3): itens **vencidos** da lista ativa, **agrupados por padrão** como no `review` (seção 5). Sem vencidos, use os ativos de maior ×N (acerto não mexe na caixa, seção 5) ou passe para o tópico da semana.
+  1. **3 do caderno** (questões 1-3): itens **vencidos** da lista ativa, **misturando padrões** como no `review` (seção 5). Sem vencidos, use os ativos de maior ×N (acerto não mexe na caixa, seção 5) ou passe para o tópico da semana.
   2. **3 do tópico da semana** (questões 4-6), seguindo o `topicos/<tópico>.md` e a dificuldade adaptativa da seção 2. Pelo menos 1 com 2+ verbos.
   3. **1 pergunta de conversa** (questão 7), sobre o tópico da semana, **com 1 acompanhamento** (seção 2d). A pergunta e o acompanhamento valem juntos 1 questão.
   4. **Mini-texto** (1 vez por semana): se o Histórico não tiver `texto` nos últimos 7 dias, a questão 7 pode ser um texto de **3 a 4 linhas com 1 pergunta** (regras da seção 2f), no lugar da conversa. Registre `dia (<tópico>, com texto)`.
@@ -243,7 +243,7 @@ O aluno só chama a skill e **você decide** o que ele estuda: **3 blocos de ~20
 
 | Bloco | O que treina | O que fazer (~20 min) |
 |---|---|---|
-| 1. Revisão leve | começo leve + erros e tópico da semana | **começo leve** (~3 min, sem nota) → até 3 flashes de palavras vencidas → **6 a 8 questões no total**: ~4 do caderno (vencidos, seção 5) + 2 a 4 do tópico da semana (seção 1b), com a regra em 2 linhas. As questões saem do capítulo da História quando couber e variam de tipo. Fecha em 12 a 15 min depois do começo leve |
+| 1. Revisão leve | começo leve + erros e tópico da semana | **começo leve** (~3 min, sem nota) → até 3 flashes de palavras vencidas → **6 a 8 questões no total**: ~4 do caderno (vencidos, mistura de padrões, seção 5; 1 delas pode ser a checagem de 30 dias) + 2 a 4 do tópico da semana (seção 1b), com a regra em 2 linhas. As questões saem do capítulo da História quando couber e variam de tipo. Fecha em 12 a 15 min depois do começo leve |
 | 2. Entender | 👂 `escuta` **ou** 📖 `texto` | **~10 min de input fácil, sem nota**: o capítulo mais longo da História (~10 frases, quase todas as palavras já conhecidas), lido (`texto`) ou ouvido (`escuta.py gerar` + `ouvir`, seção 2h). Depois **~10 min de atividade**: 2 ou 3 perguntas sobre o capítulo e, na escuta, ditado de 2 ou 3 frases (sobrando tempo, ditado dos itens `#escuta`) |
 | 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: o fluxo da seção 2g · escrita: ~6 perguntas de `conversa` (seção 2d) + 3 frases sobre o dia (como no `diary`). Se o tópico da semana já tem 5 dias ou mais, a **missão da semana** é a atividade deste bloco |
 
@@ -297,7 +297,7 @@ Pergunta (sem nota): ...
 **Relógio**: pegue a **hora real** ao começar cada bloco e a cada resposta (`date +%H:%M`). **Nunca estime o tempo de cabeça.** Cuidado com a virada da meia-noite. Os 20 min são o **teto**: passou, termine a questão atual (inclusive o ciclo do erro) e feche o bloco. Acabou antes, feche também.
 
 **Fim de cada bloco**
-1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano) e **rode o `constancia.mjs`, o `mapa.mjs` e o `dashboard.mjs`** (seção 5b, passos 8, 10 e 11), porque o aluno pode fechar a sessão a qualquer momento. Assim o calendário e o tracker já saem atualizados em cada bloco, e de novo no fim do dia.
+1. **Grave já** (Caderno, Vocabulário, Perfil, Histórico e a linha do plano) e **rode os scripts na ordem da seção 5b**, porque o aluno pode fechar a sessão a qualquer momento. Assim o calendário e o tracker já saem atualizados em cada bloco, e de novo no fim do dia.
 2. Nos blocos 1 e 2, mostre o resultado em 1 linha e **espere**:
    ```
    ✅ Bloco 1/3: 6/7. ☕ Pausa de 5 minutos: levante e beba água.
@@ -359,7 +359,7 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
 
 ### Fluxo (~15 min)
 1. **Leitura** (~4 min): texto curto, **3 a 5 frases** A1-A2, no estilo da seção 2f, sobre o tópico (o argumento ou o da semana), cheio dos sons difíceis do aluno. Use `--esperado "<texto>" --silencio 4`, para a pausa entre frases não cortar.
-2. **Correção da leitura**: para os itens de `comparacao` e `baixa_confianca`, **no máximo 3 pontos por rodada**, os mais importantes primeiro:
+2. **Correção da leitura**: para os itens de `comparacao` (palavras que saíram diferentes do esperado), **no máximo 3 pontos por rodada**, os mais importantes primeiro. **`baixa_confianca` sozinha não é erro**: se a palavra saiu como esperada e o Whisper só teve dúvida, não corrija, não conte na nota e não grave no Caderno; peça `Repete essa frase mais uma vez?` (1 vez, sem nota). Só conta se a palavra **também** está em `comparacao`:
    - **o que o Whisper entendeu** x **o que era esperado**;
    - **o som que provavelmente falhou** (lista abaixo e `references/pronuncia.md`);
    - **como falar**, com a pronúncia aproximada: `Ouvi "walk"; era woke (uôuk).`
@@ -372,7 +372,7 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
    ```
    Sem voz em inglês: explique como instalar (Configurações → Hora e idioma → Fala → Adicionar vozes) e siga sem áudio.
    Depois o aluno fala **uma** palavra do par (`--esperado "think"`): acerto se o Whisper escreveu a palavra pedida. Palavra solta confunde mais o Whisper: se errar, dê uma 2ª tentativa.
-5. **Fala livre** (~5 min): `Responda em inglês: Tell me about your day.` Rode **sem** `--esperado`, com `--silencio 5` (para dar tempo de pensar). Corrija como no `diary`: primeiro a **gramática** (ciclo do erro, seção 3b, sobre o texto `transcrito`), depois no máximo **2 pontos de pronúncia** (`baixa_confianca`) e o **ritmo** (`palavras_por_minuto` e `pausas`). Se o transcrito parecer estranho, confirme: `Você quis dizer ...?`
+5. **Fala livre** (~5 min): `Responda em inglês: Tell me about your day.` Rode **sem** `--esperado`, com `--silencio 5` (para dar tempo de pensar). Corrija como no `diary`: primeiro a **gramática** (ciclo do erro, seção 3b, sobre o texto `transcrito`), depois, **só se o aluno pedir**, até **2 pontos de pronúncia** (palavras de `baixa_confianca`, ditas como dúvida, nunca como erro) e o **ritmo** (`palavras_por_minuto` e `pausas`). Se o transcrito parecer estranho, confirme: `Você quis dizer ...?`
 
 ### Erros típicos de brasileiro (checar primeiro)
 - **th**: *think* → *sink / tink* · *three* → *tree*.
@@ -383,7 +383,7 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
 - **-s da 3ª pessoa**: *wakes* → *wake* (na leitura é pronúncia; na fala livre, conta como gramática, #p9).
 
 ### Nota, Caderno e Histórico
-- **Nota**: cada frase da leitura vale 1 questão (✅ sem item em `comparacao` nem em `baixa_confianca`, na **1ª tentativa**). A fala livre vale 1 questão (✅ sem erro de gramática). Os pares mínimos e a repetição não contam.
+- **Nota**: cada frase da leitura vale 1 questão (✅ sem item em `comparacao`, na **1ª tentativa**; `baixa_confianca` sozinha não tira o ✅). A fala livre vale 1 questão (✅ sem erro de gramática). Os pares mínimos e a repetição não contam.
 - **Caderno**: erro de pronúncia usa a tag `#som` e o tópico `pronúncia`, com as mesmas listas e caixas dos outros (seção 5):
   ```
   - [ ] #som · walked · **pronúncia** — ❌ falei "walk" → ✅ walked /wɔkt/ (uókt) — 💡 o -ed soa /t/ depois de k (AAAA-MM-DD) · fila
@@ -544,7 +544,7 @@ Objetivo: quando erra, o aluno **pensa e usa** a regra, em vez de só ler a corr
 
 ### Nota e gravação
 
-- A questão continua valendo **❌** na nota e no Caderno (volta para a caixa 1, soma ×N), **mesmo consertada**. Grave a **1ª resposta**. Conte os consertos para o resumo (🔧).
+- A questão continua valendo **❌** na nota e no Caderno (volta para a caixa 1, soma ×N), **mesmo consertada**. Grave a **1ª resposta**.
 - ⚡ e volta-surpresa **não** contam na nota nem no número de questões, **não** movem caixa e **não** criam linha no Caderno. A volta-surpresa conta nos sinais de cansaço (seção 3c).
 - **Ficha do erro** (`Minhas Regras.md`): em cada ciclo completo que chegar ao passo 3, acrescente a ficha na seção do padrão (`## Padrão N — nome`, o mesmo nome de `Padrões de Erro.md`; crie a seção se faltar), com edição pontual e data real:
   ```
@@ -658,6 +658,7 @@ Itens que saíram da lista aberta (mantidos aqui como histórico).
 
 - A data entre parênteses é a do **primeiro** erro e nunca muda. O `×N` (opcional) fica logo depois dela. `caixa` e `revisar` ficam sempre no fim.
 - Na **Fila de espera**, o fim da linha é só `· fila` (sem caixa e sem revisar).
+- Em **Dominados**, o fim é `· dominado AAAA-MM-DD`, e depois da checagem de 30 dias `· dominado AAAA-MM-DD · checado AAAA-MM-DD` (seção "Revisão espaçada em caixas").
 
 - **#pN**: número do padrão no Perfil. Se o erro tiver dois padrões, use as duas tags (`#p1 #p6`). Se não se encaixar em nenhum, use `#novo`.
 - **Palavra-chave**: uma palavra em minúsculas que identifica o ponto exato: o verbo (*think, pay*), o substantivo (*bill, saturday*), a preposição ou conectivo (*to, home*).
@@ -727,10 +728,13 @@ São **3 caixas**: 3 acertos seguidos, com 1, 3 e 7 dias de intervalo, bastam pa
 - **Acertou um item vencido** (revisar ≤ hoje) → sobe uma caixa e `revisar` = hoje + intervalo da **nova** caixa. Ex.: caixa 1 → `caixa 2 · revisar <hoje + 3>`.
 - **Acertou um item da caixa 3 vencido** → **dominado** (passo 4).
 - **Acertou um item que ainda não venceu** → não mexa (acerto cedo demais não prova memória).
+- **Checagem de 30 dias** (só itens do **Caderno**): um item em **Dominados** com `dominado AAAA-MM-DD` há **30 dias ou mais** e **sem** `checado` volta **1 vez**, **no máximo 1 por sessão** (conte como uma das questões do caderno do bloco 1, ou a 1ª do aquecimento). Use uma frase **nova** com o mesmo ponto. Itens `#som` e `#escuta` ficam de fora.
+  - **Acertou** → acrescente ` · checado AAAA-MM-DD` ao **fim** da linha (ela continua em Dominados, `- [x]`) e **não pergunte de novo**.
+  - **Errou** → o item volta para a **lista ativa**: `- [ ]`, tire `dominado …` e `checado …`, `caixa 1 · revisar <hoje + 1>`, some ×N; mova a linha de Dominados para o fim de **Erros para revisar**. Se a ativa passar de 20, o de menor ×N desce para a fila (regra normal).
 - **Errou** (vencido ou não) → volta para `caixa 1 · revisar <hoje + 1>` e soma ×N (sem ×N vira ×2; ×2 vira ×3…). Exceção: palavra do Vocabulário ensinada na mesma sessão não soma ×N (passo 5).
 - Calcule as datas a partir da data real do sistema (ex.: `date -d "+3 days" +%F` no Bash ou `(Get-Date).AddDays(3).ToString('yyyy-MM-dd')` no PowerShell).
 
-**Modo `review`**: use **só os itens vencidos da lista ativa**, **agrupados por padrão**: ordene os padrões pela soma dos ×N dos seus itens vencidos e, dentro de cada padrão, por ×N e depois pela data de `revisar` (mais atrasado primeiro). Cada questão testa **um padrão** com uma frase **nova** (nunca repita a frase original) e pode cobrir **até 2 itens** do mesmo padrão (ex.: #p1 com *pay* e *leave*: *"Ontem paguei a conta e saí de casa."*). Na correção, avalie cada item coberto separado e mova a caixa de cada um, sem avisar na hora (os números vão para o resumo final). Padrão `review` = **7 questões**. Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
+**Modo `review`** (e a revisão do bloco 1, do `curto` e do aquecimento): use **só os itens vencidos da lista ativa**, escolhidos por ×N (maior primeiro) e depois pela data de `revisar` (mais atrasado primeiro). **Misture os padrões**: cada questão é uma frase ou mini-cena **nova** (nunca a frase original) que cobre **até 3 itens vencidos**, de padrões iguais ou diferentes (ex.: #p1 *pay* + #p9 *works* + #p4 *the bill*: *"Ontem ela pagou a conta e trabalha até tarde."*). Se a questão ficar forçada, use 1 ou 2 itens. Na correção, avalie cada item coberto separado e mova a caixa de cada um, sem avisar na hora (os números vão para o resumo final). Padrão `review` = **7 questões**. Inclua também as **palavras vencidas** do Vocabulário, como flashes em bloco de até 3, alternando EN → PT e PT → EN, intercalados com os erros, sempre no formato claro da seção 2 (`O que significa X em português?` / `Como se diz Y em inglês?`). Os flashes não contam no número de questões nem na nota, mas movem as caixas. Se houver menos itens vencidos que o número de questões, faça só esses e encerre. Se não houver nenhum item nem palavra vencida, diga quando vence o próximo (`📅 Próxima revisão: AAAA-MM-DD`) e sugira `mix` ou `diary`.
 
 ## 5b. Atualizar o Perfil de Erros
 
@@ -744,7 +748,9 @@ Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
 5. **Padrão dominado**: se um padrão ficar com 0 abertos, mova a linha para o fim e escreva `✅ dominado` em "Abertos".
 6. **Verbos irregulares**: acrescente à lista os verbos irregulares novos que o aluno errou.
 7. Atualize a linha "Última atualização" com a data real.
-8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash, **sempre por último**, depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão. Logo depois, rode `node --no-warnings .claude/skills/english-drill/scripts/mapa.mjs`: ele refaz `English/5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf` a partir do Perfil e do Caderno (cartões = os 8 padrões com mais erros abertos; padrão que zera sai para "Dominados"; padrão novo entra sozinho). Nunca edite o mapa à mão.
+**Ordem dos scripts** (sempre esta, uma vez só, depois de salvar Caderno, Vocabulário, Perfil e Histórico): `padroes.pl` → `mapa.mjs` → `octogono.mjs` (só se o octógono mudou) → `constancia.mjs` → `dashboard.mjs`. Se um falhar, avise qual foi e siga com os que não dependem dele.
+
+8. **Padrões de Erro.md**: rode `perl ".claude/skills/english-drill/scripts/padroes.pl"` no Bash (1º da ordem acima), depois de o Caderno estar salvo. O script refaz só o "Resumo" e as listas "Meus erros" (entre as marcações `<!-- … -->`) e não mexe nas explicações. Nunca edite essas listas à mão. Logo depois, rode `node --no-warnings .claude/skills/english-drill/scripts/mapa.mjs`: ele refaz `English/5 - Meus Erros/Mapa Mental/Mapa Mental dos Erros.html` e `.pdf` a partir do Perfil e do Caderno (cartões = os 8 padrões com mais erros abertos; padrão que zera sai para "Dominados"; padrão novo entra sozinho). Nunca edite o mapa à mão.
    - Se o script mostrar `SEM SEÇÃO: pN` (padrão novo criado no passo 3), escreva a seção do padrão no arquivo, **antes** de `## Candidatos a padrão (#novo)`, no mesmo formato das outras: `## Padrão N — <nome sem / nem *>`, callout `> [!question] O que é` com exemplos reais do aluno, **Por que acontece** (comparando com o português), **Como consertar** (regra e truque), um exemplo ✅, `Treinar: /english-drill <tópico>`, `### Meus erros` e as marcações `<!-- erros:pN -->` e `<!-- /erros:pN -->` vazias. Depois rode o script de novo.
    - Se a explicação de um padrão ficar desatualizada (por exemplo, o padrão ganhou um tipo novo de erro), ajuste só o texto da explicação, com uma edição pontual.
 
@@ -754,9 +760,9 @@ Arquivo: `English/5 - Meus Erros/Perfil de Erros.md` (nunca o `SKILL.md`).
    - **Ao mudar**: edite Nível e Evidência na tabela `## Níveis`, acrescente uma linha em `## Histórico de mudanças` (data real, habilidade, de, para, motivo), atualize `Última atualização` e rode `node --no-warnings .claude/skills/english-drill/scripts/octogono.mjs` a partir da raiz. Escreva uma linha no resumo final: `🕸️ Octógono: Escrita A2 → A2+ (motivo curto).`
    - **Se nada mudou**, não edite a tabela, não rode o script e não escreva nada. No modo `octogono`, apenas mostre a tabela, rode o script e diga o que falta medir.
 
-10. **Constância** (`English/1 - Plano e Constância/Constância.md`): **sempre por último**, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje, rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (calendário no estilo do GitHub em `Constância - Calendário.svg`, grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode **ao encerrar qualquer sessão**: fim do bloco 3, "parar", cansaço ou sessão curta interrompida (qualquer sessão conta como dia cumprido). Nunca encerre uma sessão sem rodar. A linha que ele imprime (`🔥 Constância: 3/5 dias · sequência 3.`) entra no resumo final (seção 6). Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
+10. **Constância** (`English/1 - Plano e Constância/Constância.md`): 4º da ordem acima, depois de o Histórico de sessões do Caderno estar salvo com a linha da sessão de hoje; rode `node --no-warnings .claude/skills/english-drill/scripts/constancia.mjs` a partir da raiz. O script lê as datas do Histórico de sessões e reescreve só o trecho entre `<!-- tracker -->` e `<!-- /tracker -->` (calendário no estilo do GitHub em `Constância - Calendário.svg`, grade de dias, sequência atual e maior sequência). Nunca edite esse trecho à mão. Rode **ao encerrar qualquer sessão**: fim do bloco 3, "parar", cansaço ou sessão curta interrompida (qualquer sessão conta como dia cumprido). Nunca encerre uma sessão sem rodar. A linha que ele imprime (`🔥 Constância: 3/5 dias · sequência 3.`) entra no resumo final (seção 6). Se o script avisar de dias parado, diga em uma frase que a versão mínima de 10 min conta.
 
-11. **Dashboard** (`English/Dashboard/Dashboard de Inglês.html`): **sempre por último, depois do passo 10**, rode `node --no-warnings .claude/skills/english-drill/scripts/dashboard.mjs` a partir da raiz. Ele lê Caderno, Perfil, Habilidades, Vocabulário, Trilha do Livro e as aulas, e refaz o painel inteiro (KPIs, calendário, gráficos, radar, pontos a melhorar e pontos fortes, fluxogramas). Rode **ao encerrar qualquer sessão e ao fim de cada bloco do plano do dia**, junto do `constancia.mjs`. Nunca edite o HTML à mão. O modo `dashboard` (aceite "painel", "meu progresso") só roda o script com `--abrir`, sem aula.
+11. **Dashboard** (`English/Dashboard/Dashboard de Inglês.html`): **o último da ordem acima**, depois do passo 10; rode `node --no-warnings .claude/skills/english-drill/scripts/dashboard.mjs` a partir da raiz. Ele lê Caderno, Perfil, Habilidades, Vocabulário, Trilha do Livro e as aulas, e refaz o painel inteiro (KPIs, calendário, gráficos, radar, pontos a melhorar e pontos fortes, fluxogramas). Rode **ao encerrar qualquer sessão e ao fim de cada bloco do plano do dia**, junto do `constancia.mjs`. Nunca edite o HTML à mão. O modo `dashboard` (aceite "painel", "meu progresso") só roda o script com `--abrir`, sem aula.
 
 Mudanças no Perfil só aparecem no resumo final se forem importantes (padrão novo ou dominado), na linha extra da seção 6.
 
