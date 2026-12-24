@@ -66,6 +66,7 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] agreement (â-GRÍI-mênt) = acordo, combinado (≠ accept = aceitar) · ex.: We signed the agreement. · aprendida 2026-12-22 · caixa 1 · revisar 2026-12-23
 - [ ] niece (NÍIS) = sobrinha (≠ cousin, KÂ-zin = prima) · ex.: My niece is five. · aprendida 2026-12-22 · caixa 1 · revisar 2026-12-23
 - [ ] turn (TÂRN) = vez (de fazer algo); também virar · ex.: Wait your turn. · aprendida 2026-12-22 · caixa 1 · revisar 2026-12-23
+- [ ] after that (ÉF-târ dhét) = depois disso · ex.: I worked, and after that I went home. · aprendida 2026-12-23 · caixa 1 · revisar 2026-12-24
 
 ## Conhecidas
 
