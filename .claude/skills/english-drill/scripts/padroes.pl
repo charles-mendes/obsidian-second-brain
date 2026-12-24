@@ -20,21 +20,24 @@ sub slurp { my ($f) = @_; open(my $h, '<', $f) or die "Não abriu $f: $!\n"; loc
 
 # ---- 1. Ler os erros do caderno ----
 my (%itens, %vezes, %abertos, %dominados);
+my $secao = '';   # seção atual do Caderno; itens em "Em observação" contam em "vezes", nunca em "abertos"
 for my $l (split /\r?\n/, slurp($caderno)) {
+    if ($l =~ /^## (.+?)\s*$/) { $secao = $1; next; }
     next unless $l =~ /^- \[( |x)\] ((?:#\w+ )+)· (.+?) · \*\*(.+?)\*\* — (.*?) \((\d{4}-\d\d-\d\d)[^)]*\)( ×(\d+))?(.*)$/;
     my ($check, $tags, $kw, $topico, $corpo, $data, $n, $resto) = ($1, $2, $3, $4, $5, $6, $8 // 1, $9);
     my @tags = map { s/^#//r } split ' ', $tags;
     my $dom = $check eq 'x';
+    my $obs = ($secao eq 'Em observação') ? 1 : 0;
     my ($caixa) = $resto =~ /caixa (\d)/;
     my ($quando) = $resto =~ /dominado (\d{4}-\d\d-\d\d)/;
     for my $t (@tags) {
         my @outros = map { s/^p/padrão /r } grep { $_ ne $t && $_ ne 'novo' } @tags;
-        my $txt = "- " . ($dom ? "✅" : "🔄") . " $corpo · *$topico* · desde $data" . ($n > 1 ? " ×$n" : '');
-        $txt .= $dom ? " · dominado " . ($quando // '') : (defined $caixa ? " · caixa $caixa" : ($resto =~ /· fila/ ? " · na fila" : ''));
+        my $txt = "- " . ($dom ? "✅" : $obs ? "👀" : "🔄") . " $corpo · *$topico* · desde $data" . ($n > 1 ? " ×$n" : '');
+        $txt .= $dom ? " · dominado " . ($quando // '') : $obs ? " · em observação" : (defined $caixa ? " · caixa $caixa" : ($resto =~ /· fila/ ? " · na fila" : ''));
         $txt .= " · também " . join(', ', @outros) if @outros;
-        push @{ $itens{$t} }, { txt => $txt, dom => $dom, n => $n };
+        push @{ $itens{$t} }, { txt => $txt, dom => $dom, obs => $obs, n => $n };
         $vezes{$t} += $n;
-        $dom ? $dominados{$t}++ : $abertos{$t}++;
+        if ($dom) { $dominados{$t}++ } elsif (!$obs) { $abertos{$t}++ }
     }
 }
 
@@ -52,7 +55,7 @@ my %tem_bloco;
 $doc =~ s{(<!-- erros:(\w+) -->)\n.*?(<!-- /erros:\2 -->)}{
     my ($ini, $t, $fim) = ($1, $2, $3);
     $tem_bloco{$t} = 1;
-    my @l = sort { $a->{dom} <=> $b->{dom} || $b->{n} <=> $a->{n} } @{ $itens{$t} // [] };
+    my @l = sort { ($a->{dom} ? 2 : $a->{obs} ? 1 : 0) <=> ($b->{dom} ? 2 : $b->{obs} ? 1 : 0) || $b->{n} <=> $a->{n} } @{ $itens{$t} // [] };
     my $corpo = @l ? join("\n", map { $_->{txt} } @l) : '_Nenhum erro registrado._';
     "$ini\n$corpo\n$fim";
 }gse;

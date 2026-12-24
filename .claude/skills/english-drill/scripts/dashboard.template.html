@@ -171,6 +171,10 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
       <div class="card"><h3>Tipos de sessão</h3><div id="donut"></div></div>
     </div>
     <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Acerto por grupo <em>sem o teste mensal</em></h3><div id="grupos"></div></div>
+      <div class="card"><h3>Teste mensal <em>20 questões, grade fixa · série própria</em></h3><div id="testes"></div></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
       <div class="card"><h3>Acerto por tópico <a class="more" href="#/sessoes">Detalhar →</a></h3><div id="topicos"></div></div>
       <div class="card"><h3>Sessões recentes <a class="more" href="#/sessoes">Ver tudo →</a></h3><div id="recentes"></div></div>
     </div>
@@ -278,9 +282,10 @@ $('gen').textContent = 'Gerado por dashboard.mjs ao fim de cada sessão.';
 const kp = [
   ['🔥', 'Sequência atual', K.sequencia + (K.sequencia === 1 ? ' dia' : ' dias'), `Maior: ${K.maior} dias`, 'var(--a)'],
   ['📅', 'Dias estudados', `${K.diasCumpridos}/${K.diasDecorridos}`, `${Math.round((K.diasCumpridos / K.diasDecorridos) * 100)}% de constância`, 'var(--g)'],
-  ['🎯', 'Taxa de acerto', (K.pct ?? 0) + '%', K.tendencia === null ? `${nf(K.acertos)} acertos` : `<span class="${K.tendencia >= 0 ? 'up' : 'dn'}">${K.tendencia >= 0 ? '▲' : '▼'} ${Math.abs(K.tendencia)} pts</span> vs início`, 'var(--c)'],
-  ['🧠', 'Nível médio', K.nivelRotulo, `Meta ${K.metaRotulo} · faltam ${Math.max(0, K.meta - K.nivelMedio).toFixed(1)} nível`, 'var(--v)'],
-  ['⚠️', 'Erros abertos', nf(K.abertos), `${K.ativos} ativos · ${K.fila} na fila`, 'var(--r)'],
+  ...(() => { const A = D.acertoPorGrupo || [], g = A[0]; // acerto por grupo: sem um percentual geral que mistura tudo
+    return [['🎯', g ? `Acerto · ${g.grupo}` : 'Acerto', g ? g.pct + '%' : '–', A.slice(1).map((x) => `${x.grupo} ${x.pct}%`).join(' · ') || `${nf(K.acertos)} acertos`, 'var(--c)']]; })(),
+  ['🧠', 'Nível médio', K.nivelRotulo, `Meta ${K.metaRotulo} · faltam ${Math.max(0, K.meta - K.nivelMedio).toFixed(1)} nível${(K.habMaisBaixa || []).length ? ` · mais baixa: ${K.habMaisBaixa.join(', ')}` : ''}`, 'var(--v)'],
+  ['⚠️', 'Erros abertos', nf(K.abertos), `${K.ativos} ativos · ${K.fila} na fila${K.emObservacao ? ` · ${K.emObservacao} em observação` : ''}`, 'var(--r)'],
   ['⏰', 'Revisões vencidas', nf(K.vencidos + K.palavrasVenc), `${K.vencidos} erros · ${K.palavrasVenc} palavras`, 'var(--a)'],
   ['📘', 'Vocabulário', nf(K.palavras), `${K.palavrasConhecidas} conhecidas · ${K.palavrasAprendendo} aprendendo`, 'var(--b)'],
   ['🏆', 'Dominados', nf(K.dominados), `${nf(K.vezes)} erros registrados no total`, 'var(--g)'],
@@ -290,7 +295,7 @@ $('kpis').innerHTML = kp.map(([i, l, v, d, c]) => `<div class="card kpi" style="
 // nível
 {
   const p = Math.min(100, (K.nivelMedio / K.meta) * 100);
-  $('nivel').innerHTML = `<div class="gauge"><div class="big">${esc(K.nivelRotulo)}</div><div style="flex:1"><div style="font-size:13px;color:var(--mu);margin-bottom:6px">Rumo ao <b style="color:var(--tx)">${esc(K.metaRotulo)}</b> (meta Forward Deployed Engineer)</div><div class="bar"><i style="width:${p}%"></i></div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:5px"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div></div></div>
+  $('nivel').innerHTML = `<div class="gauge"><div class="big">${esc(K.nivelRotulo)}</div><div style="flex:1"><div style="font-size:13px;color:var(--mu);margin-bottom:6px">Rumo ao <b style="color:var(--tx)">${esc(K.metaRotulo)}</b> (sua meta)</div><div class="bar"><i style="width:${p}%"></i></div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:5px"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div></div></div>
   <div class="list" style="margin-top:20px">${D.skills.slice().sort((a, b) => b.nivel - a.nivel).slice(0, 3).map((s) => `<div class="it"><div class="ic" style="background:rgba(139,92,246,.18)">✦</div><div><b>${esc(s.nome)} · ${s.rotulo}</b><span>${esc(s.evidencia)}</span></div></div>`).join('')}</div>`;
 }
 
@@ -385,6 +390,16 @@ $('qdia').innerHTML = cols(D.dias.map((d) => ({ data: d.data, ok: d.ac, ko: d.to
     g += R.map((d, i) => `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="5.5" fill="${pctColor(d.pct)}" stroke="var(--bg)" stroke-width="2.5" data-tip="<b>${br(d.data)}</b><br>${d.pct}% · ${d.ac}/${d.total} em ${d.sessoes} sessão(ões)"/>${R.length <= 14 || i % Math.ceil(R.length / 12) === 0 ? `<text x="${pts[i][0]}" y="${H - 8}" text-anchor="middle">${br(d.data)}</text>` : ''}`).join('');
     $('linha').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
+}
+
+// acerto por grupo e teste mensal
+{
+  const barra = (l, p, tip, extra) => `<div style="margin-bottom:11px" data-tip="${esc(tip)}"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>${esc(l)}</span><b style="color:${pctColor(p)}">${extra || p + '%'}</b></div><div class="bar"><i style="width:${p}%;background:${pctColor(p)}"></i></div></div>`;
+  const G = D.acertoPorGrupo || [], T = D.testes || [];
+  $('grupos').innerHTML = G.length ? G.map((g) => barra(g.grupo, g.pct ?? 0, `${g.ac}/${g.total} acertos em ${g.sessoes} sessões`)).join('') : empty('Sem questões respondidas.');
+  $('testes').innerHTML = T.length ? T.map((t, i) => { const ant = T[i - 1], dif = ant ? t.pct - ant.pct : null;
+    return barra(t.rotulo.replace(/^teste\s*/i, '').replace(/[()]/g, '') || br(t.data), t.pct ?? 0, `${t.ac}/${t.total} acertos em ${br(t.data)}`, `${t.pct}%${dif === null ? '' : ` <span class="${dif >= 0 ? 'up' : 'dn'}">${dif >= 0 ? '▲' : '▼'} ${Math.abs(dif)}</span>`}`); }).join('')
+    : empty('Ainda sem teste mensal. Rode /english-drill teste (a cada 30 dias).');
 }
 
 // donut

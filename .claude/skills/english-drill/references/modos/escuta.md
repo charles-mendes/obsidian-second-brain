@@ -52,7 +52,7 @@ EOF
    ```
 4. **2ª escuta com o texto** (~4 min): mostre o texto inteiro e rode o `ouvir` de novo. As palavras novas vão para o Vocabulário (seção 5).
 
-**O texto**: A2, **5 a 8 frases**, sobre o tópico (o argumento ou o da semana), cheio dos sons que o brasileiro não ouve (a lista abaixo).
+**O texto**: no nível de Escuta do `resumo` (sem ele, A2), **5 a 8 frases**, sobre o tópico (o argumento ou o da semana), cheio dos sons que o brasileiro não ouve (a lista abaixo).
 
 **`ditado [tópico]`** (~5 min): só o passo 3, com **5 frases novas** geradas de uma vez (sem palavras-chave nem perguntas).
 

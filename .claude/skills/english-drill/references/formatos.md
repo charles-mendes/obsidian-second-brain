@@ -11,6 +11,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: <tópico> (desde AAAA-MM-DD)
+Foco: fala (até AAAA-MM-DD)          ← opcional, só o aluno define; sem a linha, não há foco
 
 ## Histórico de sessões
 
@@ -24,6 +25,10 @@ Lista **ativa**: no máximo 20 itens. Só estes entram no aquecimento, no `revie
 ## Fila de espera
 
 Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo é dominado, sobe o 1º da fila (maior ×N, depois o mais antigo).
+
+## Em observação
+
+Erros que o aluno consertou na hora, na 1ª vez. Sem caixa nem revisão: não contam como abertos. Se o mesmo erro voltar, o item sai daqui e vai para a lista ativa (ou a fila). Linha: `- [ ] #pN · <palavra-chave> · **<tópico>** — ❌ … → ✅ … (AAAA-MM-DD) · observação`. O `caderno.mjs` cria esta seção sozinho num Caderno antigo.
 
 ## Dominados
 
@@ -69,3 +74,28 @@ Personagens: <nome, quem é> · ...
 - AAAA-MM-DD · versão final: ...
 - 👏 Melhorou: <1 linha>
 ```
+
+## Testes/AAAA-MM.md (teste mensal)
+
+```markdown
+# Teste mensal AAAA-MM — Inglês
+
+Resultado: X/20 · mês anterior: Y/20 (▲ +N) · grade e regras em [[Caderno de Erros]] (modo `teste`)
+
+| Tópico | Acertos | Total |
+|---|---|---|
+| present-past | 2 | 3 |
+| irregular | 1 | 3 |
+| story | 1 | 4 |
+| do-does-did | 1 | 2 |
+| articles | 1 | 1 |
+| be-have | 1 | 1 |
+| present-perfect | 0 | 2 |
+| verb-patterns | 0 | 1 |
+| prepositions | 1 | 1 |
+| continuous | 0 | 1 |
+| there-it | 1 | 1 |
+
+📘 Palavras novas: <palavra = significado>, …
+```
+Os eventos do Caderno (`erro`, `acerto`, `checagem`, `palavra_*`, `sessao`) estão no cabeçalho de `scripts/caderno.mjs` e na seção 5 do `SKILL.md`.

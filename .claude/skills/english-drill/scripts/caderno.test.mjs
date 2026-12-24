@@ -14,12 +14,13 @@ const HOJE = '2026-12-22';
 const item = (tags, chave, n, cauda, topico = 'irregular') =>
   `- [${cauda.startsWith(' · dominado') ? 'x' : ' '}] ${tags.map((t) => `#${t}`).join(' ')} · ${chave} · **${topico}** — ❌ ${chave}ed → ✅ ${chave}d — 💡 regra de ${chave} (2026-11-20)${n > 1 ? ` ×${n}` : ''}${cauda}`;
 
-function montar({ ativos, fila = [], dominados = [], palavras } = {}) {
+function montar({ ativos, fila = [], dominados = [], palavras, historico, obs, foco, habilidades } = {}) {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), 'cad-'));
-  const cad = ['---', 'tags:', '  - ingles', '---', '', '# Caderno de Erros — Inglês', '', 'Tópico da semana: modals (desde 2026-12-20)', '',
-    '## Histórico de sessões', '', '| Data | Tópico | Acertos | Total |', '|---|---|---|---|', '| 2026-12-20 | dia (modals) | 2 | 10 |', '',
+  const cad = ['---', 'tags:', '  - ingles', '---', '', '# Caderno de Erros — Inglês', '', 'Tópico da semana: modals (desde 2026-12-20)', ...(foco ? [foco] : []), '',
+    '## Histórico de sessões', '', '| Data | Tópico | Acertos | Total |', '|---|---|---|---|', ...(historico || ['| 2026-12-20 | dia (modals) | 2 | 10 |']), '',
     '## Erros para revisar', '', 'Lista **ativa**: no máximo 20 itens.', '', ...ativos, '',
     '## Fila de espera', '', 'Erros abertos que aguardam vaga.', '', ...fila, '',
+    ...(obs ? ['## Em observação', '', 'Consertados na hora.', '', ...obs, ''] : []),
     '## Pronúncia', '', 'Seção que a skill não conhece e precisa ficar intacta.', '',
     '## Dominados', '', 'Itens que saíram da lista aberta.', '', ...dominados, ''];
   fs.writeFileSync(path.join(d, 'Caderno de Erros.md'), cad.join('\r\n'));
@@ -27,6 +28,7 @@ function montar({ ativos, fila = [], dominados = [], palavras } = {}) {
     '| # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |', '|---|---|---|---|---|',
     '| 1 | **Um** | *a* | 99 | 99 |', '| 2 | **Dois** | *b* | 99 | 99 |', '| 3 | **Três** | *c* | 99 | 99 |', '',
     '## Candidatos a padrão (#novo)', ''].join('\r\n'));
+  if (habilidades) fs.writeFileSync(path.join(d, 'Habilidades.md'), ['# Habilidades de Inglês', '', '## Níveis', '', '| Habilidade | Nível | Origem | Evidência |', '|---|---|---|---|', ...habilidades, '', '## Histórico de mudanças', ''].join('\n'));
   if (palavras) fs.writeFileSync(path.join(d, 'Minhas Palavras.md'), ['# Vocabulário', '', '## Aprendendo', '', ...palavras.aprendendo, '', '## Conhecidas', '', ...(palavras.conhecidas || []), ''].join('\n'));
   return d;
 }
@@ -93,7 +95,7 @@ test('erro de item da fila sobe para a ativa; com a lista cheia, o de menor ×N 
 test('item dominado sai da ativa e a vaga é preenchida pelo da fila de maior ×N', () => {
   const ativos = [item(['p1'], 'pay', 3, ' · caixa 3 · revisar 2026-12-22'), ...vinte().slice(1, 20)];
   const d = montar({ ativos, fila: [item(['p2'], 'a', 2, ' · fila'), item(['p2'], 'b', 5, ' · fila'), item(['p2'], 'c', 5, ' · fila')] });
-  const r = rodar(d, 'aplicar', [{ t: 'acerto', chave: 'pay', tags: ['p1'] }]);
+  const r = rodar(d, 'aplicar', [{ t: 'acerto', chave: 'pay', tags: ['p1'], producao: true }]); // caixa 3 → dominado exige produção
   const cad = ler(d);
   assert.equal(r.dominados, 1);
   assert.match(secao(cad, 'Dominados')[0], /^- \[x\] #p1 · pay · .* · dominado 2026-12-22$/);
@@ -183,4 +185,130 @@ test('chave com espaço e data com texto extra (formatos que já existem no Cade
   const s = secao(ler(d), 'Erros para revisar');
   assert.match(s[0], /· have to · .* ×2 · caixa 2 · revisar 2026-12-25$/);
   assert.match(s[1], /\(2026-11-23; 2026-12-21: usually Marta order\) ×10 · caixa 3 · revisar 2026-12-29$/);
+});
+
+// ───────────── regras novas: nivelInicial, observação, produção, foco, níveis, teste mensal ─────────────
+const nivelDe = (historico) => rodar(montar({ ativos: [], historico }), 'resumo').nivelInicial;
+
+test('nivelInicial: última sessão de gramática com total ≥ 5 abaixo de 60% → 1; senão 2; sem histórico → 2', () => {
+  assert.equal(nivelDe(['| 2026-12-20 | dia (modals) | 8 | 10 |', '| 2026-12-21 | review | 2 | 6 |']), 1);
+  assert.equal(nivelDe(['| 2026-12-20 | dia (modals) | 2 | 10 |', '| 2026-12-21 | prepositions | 6 | 8 |']), 2);
+  assert.equal(nivelDe(['| 2026-12-21 | review | 3 | 5 |']), 2, '60% exato não é "abaixo de 60%"');
+  assert.equal(nivelDe(['| 2026-12-21 | review | 5 | 9 |']), 1);
+  assert.equal(nivelDe([]), 2);
+  const r = rodar(montar({ ativos: [], historico: ['| 2026-12-21 | unit 4 (continuous) | 4 | 5 |'] }), 'resumo');
+  assert.deepEqual(r.nivelInicialBase, { data: '2026-12-21', sessao: 'unit 4 (continuous)', acertos: 4, total: 5 });
+});
+
+test('nivelInicial ignora escuta, ditado, texto, fala, nivel, corrigir, deck, teste e sessões com menos de 5 questões', () => {
+  assert.equal(nivelDe(['| 2026-12-10 | dia (modals) | 9 | 10 |', '| 2026-12-11 | escuta (do-does-did) | 1 | 6 |', '| 2026-12-12 | fala (do-does-did, 4 frases) | 0 | 5 |',
+    '| 2026-12-13 | deck (todos) | 0 | 8 |', '| 2026-12-14 | nivel (Present) | 3 | 9 |', '| 2026-12-15 | texto (modals) | 1 | 5 |', '| 2026-12-16 | ditado (x) | 0 | 6 |',
+    '| 2026-12-17 | corrigir | 1 | 7 |', '| 2026-12-18 | teste (2026-12) | 4 | 20 |', '| 2026-12-19 | dia (modals) (parou na 3) | 0 | 4 |']), 2);
+});
+
+test('erro novo consertado vai para "Em observação" (seção criada depois da Fila), sem caixa nem revisão; Perfil conta ×N mas não Abertos', () => {
+  const d = montar({ ativos: [item(['p1'], 'a', 1, ' · caixa 1 · revisar 2026-12-30')], fila: [item(['p2'], 'f', 1, ' · fila')] });
+  const r = rodar(d, 'aplicar', [
+    { t: 'erro', chave: 'leave', tags: ['p1'], topico: 'irregular', ruim: 'leaved', bom: 'left', consertado: true },
+    { t: 'erro', chave: 'x', tags: ['p3'], topico: 'articles', ruim: 'a x', bom: 'an x', consertado: true }]);
+  assert.equal(r.observacao, 2); assert.equal(r.novos, 0);
+  const cad = ler(d);
+  assert.deepEqual(secao(cad, 'Em observação'), ['- [ ] #p1 · leave · **irregular** — ❌ leaved → ✅ left (2026-12-22) · observação', '- [ ] #p3 · x · **articles** — ❌ a x → ✅ an x (2026-12-22) · observação']);
+  assert.ok(!secao(cad, 'Erros para revisar').concat(secao(cad, 'Fila de espera')).some((x) => /· (leave|x) ·/.test(x)), 'não entram na lista ativa nem na fila');
+  assert.ok(cad.indexOf('## Fila de espera') < cad.indexOf('## Em observação') && cad.indexOf('## Em observação') < cad.indexOf('## Pronúncia'));
+  assert.ok(!/[^\r]\n/.test(cad), 'todas as quebras continuam CRLF');
+  assert.ok(cad.includes('## Pronúncia\r\n\r\nSeção que a skill não conhece e precisa ficar intacta.'));
+  const linhas = ler(d, 'Perfil de Erros.md').split('\r\n').filter((x) => /^\| \d+ \|/.test(x));
+  const por = (n) => linhas.find((x) => x.startsWith(`| ${n} |`));
+  assert.match(por(1), /\| 2 \| 1 \|$/); // a (ativo) + leave (observação): 2 vezes, 1 aberto
+  assert.match(por(3), /\| 1 \| 0 \|$/); // só observação: conta a vez, não conta aberto, e não vira "dominado"
+});
+
+test('Caderno antigo sem "Em observação": o resumo funciona e a seção só é criada quando um erro consertado chega', () => {
+  const d = montar({ ativos: [item(['p1'], 'a', 1, ' · caixa 1 · revisar 2026-12-30')] });
+  const e = rodar(d, 'resumo'); assert.equal(e.emObservacao, 0); assert.equal(e.linha, '📒 Ativos: 1 (0 vencidos) · fila: 0');
+  assert.ok(!ler(d).includes('Em observação'));
+  rodar(d, 'aplicar', [{ t: 'erro', chave: 'novo', tags: ['p2'], topico: 'x', ruim: 'a', bom: 'b' }]); // não consertado: segue como antes
+  assert.ok(!ler(d).includes('Em observação'));
+});
+
+test('erro repetido de item em observação soma ×N e sai: lista ativa se houver vaga, senão fila (consertado ou não)', () => {
+  const comVaga = montar({ ativos: [], obs: [item(['p1'], 'pay', 1, ' · observação')] });
+  const r = rodar(comVaga, 'aplicar', [{ t: 'erro', chave: 'pay', tags: ['p1'], topico: 'irregular', ruim: 'payed', bom: 'payd' }]);
+  assert.equal(r.saiuObservacao, 1); assert.equal(r.voltaram, 1);
+  assert.equal(secao(ler(comVaga), 'Em observação').length, 0);
+  assert.match(secao(ler(comVaga), 'Erros para revisar')[0], /^- \[ \] #p1 · pay · .* ×2 · caixa 1 · revisar 2026-12-23$/);
+  const cheia = montar({ ativos: vinte(), obs: [item(['p1'], 'pay', 1, ' · observação')] });
+  rodar(cheia, 'aplicar', [{ t: 'erro', chave: 'pay', tags: ['p1'], topico: 'irregular', ruim: 'payed', bom: 'payd', consertado: true }]); // repetido e consertado também sai
+  assert.equal(secao(ler(cheia), 'Em observação').length, 0);
+  assert.equal(secao(ler(cheia), 'Erros para revisar').length, 20);
+  assert.match(secao(ler(cheia), 'Fila de espera').at(-1), /^- \[ \] #p1 · pay · .* ×2 · fila$/);
+});
+
+test('item em observação não é revisado: acerto não mexe, e ele não conta em ativos nem em vencidos', () => {
+  const linha = item(['p1'], 'pay', 1, ' · observação');
+  const d = montar({ ativos: [item(['p1'], 'a', 1, ' · caixa 1 · revisar 2026-12-21')], obs: [linha] });
+  const e = rodar(d, 'resumo');
+  assert.equal(e.ativos, 1); assert.equal(e.vencidos, 1); assert.equal(e.emObservacao, 1);
+  assert.equal(e.linha, '📒 Ativos: 1 (1 vencidos) · fila: 0 · 👀 1 em observação');
+  rodar(d, 'aplicar', [{ t: 'acerto', chave: 'pay', tags: ['p1'], producao: true }]);
+  assert.deepEqual(secao(ler(d), 'Em observação'), [linha]);
+});
+
+test('caixa 3 sem produção: continua na caixa 3, revisar amanhã, sem ×N, com aviso; com producao:true vira dominado', () => {
+  const l = item(['p1'], 'pay', 3, ' · caixa 3 · revisar 2026-12-22');
+  const d = montar({ ativos: [l] });
+  const r = rodar(d, 'aplicar', [{ t: 'acerto', chave: 'pay', tags: ['p1'] }]);
+  assert.equal(r.dominados, 0); assert.equal(r.semProducao, 1); assert.match(r.avisos[0], /produção/);
+  assert.match(secao(ler(d), 'Erros para revisar')[0], /×3 · caixa 3 · revisar 2026-12-23$/);
+  assert.equal(secao(ler(d), 'Dominados').length, 0);
+  const d2 = montar({ ativos: [l] });
+  const r2 = rodar(d2, 'aplicar', [{ t: 'acerto', chave: 'pay', tags: ['p1'], producao: true }]);
+  assert.equal(r2.dominados, 1); assert.deepEqual(r2.avisos, []);
+  assert.match(secao(ler(d2), 'Dominados')[0], /· dominado 2026-12-22$/);
+});
+
+test('caixa 3 de item #som e #escuta vira dominado sem producao (a revisão já é leitura em voz alta ou ditado); caixas 1 e 2 não mudam de regra', () => {
+  const d = montar({ ativos: [item(['som'], 'walked', 2, ' · caixa 3 · revisar 2026-12-22', 'pronúncia'), item(['escuta'], 'on it', 1, ' · caixa 3 · revisar 2026-12-22', 'escuta'),
+    item(['p1'], 'pay', 1, ' · caixa 2 · revisar 2026-12-22')] });
+  const r = rodar(d, 'aplicar', [{ t: 'acerto', chave: 'walked', tags: ['som'] }, { t: 'acerto', chave: 'on it', tags: ['escuta'] }, { t: 'acerto', chave: 'pay', tags: ['p1'] }]);
+  assert.equal(r.dominados, 2); assert.equal(r.subiram, 1); assert.deepEqual(r.avisos, []);
+});
+
+test('resumo marca precisaProducao nos vencidos da caixa 3 (exceto #som e #escuta)', () => {
+  const d = montar({ ativos: [item(['p1'], 'a', 5, ' · caixa 3 · revisar 2026-12-20'), item(['p1'], 'b', 4, ' · caixa 2 · revisar 2026-12-20'),
+    item(['som'], 'c', 3, ' · caixa 3 · revisar 2026-12-20', 'pronúncia')] });
+  const por = Object.fromEntries(rodar(d, 'resumo').itensVencidos.map((x) => [x.chave, x.precisaProducao]));
+  assert.deepEqual(por, { a: true, b: false, c: false });
+});
+
+test('teste mensal: o resumo sugere quando não há teste ou o último tem 30 dias ou mais', () => {
+  const t = (rows) => rodar(montar({ ativos: [], historico: rows }), 'resumo').testeMensal;
+  assert.deepEqual(t(['| 2026-12-20 | dia (modals) | 2 | 10 |']), { ultimo: null, dias: null, sugerir: true, linha: '🧪 Ainda não há teste mensal. Sugira /english-drill teste.' });
+  const velho = t(['| 2026-11-22 | teste (2026-11) | 9 | 20 |']); assert.equal(velho.dias, 30); assert.equal(velho.sugerir, true); assert.match(velho.linha, /2026-11-22 \(30 dias\)/);
+  const recente = t(['| 2026-11-01 | teste (2026-11) | 9 | 20 |', '| 2026-12-12 | teste (2026-12) | 12 | 20 |']);
+  assert.equal(recente.ultimo, '2026-12-12'); assert.equal(recente.dias, 10); assert.equal(recente.sugerir, false); assert.equal(recente.linha, null);
+  assert.equal(t(['| 2026-11-23 | teste (2026-11) | 9 | 20 |']).sugerir, false); // 29 dias
+});
+
+test('foco de fala: enquanto vale, bloco 3 é fala, exceto quando as 2 últimas sessões de produção foram fala (aí escrita)', () => {
+  const F1 = 'Foco: fala (até 2027-01-17)';
+  const b3 = (historico, foco = F1) => rodar(montar({ ativos: [], historico, foco }), 'resumo').foco;
+  assert.equal(b3(['| 2026-12-20 | conversa | 4 | 8 |']).bloco3, 'fala');
+  assert.equal(b3(['| 2026-12-20 | fala (a) | 2 | 5 |', '| 2026-12-21 | fala (b) | 3 | 5 |']).bloco3, 'escrita');
+  assert.equal(b3(['| 2026-12-20 | fala (a) | 2 | 5 |', '| 2026-12-21 | diary | 3 | 5 |', '| 2026-12-22 | fala (b) | 3 | 5 |']).bloco3, 'fala');
+  assert.equal(b3(['| 2026-12-20 | fala (a) | 2 | 5 |', '| 2026-12-21 | fala (b) | 3 | 5 |', '| 2026-12-22 | escuta (c) | 3 | 5 |']).bloco3, 'escrita'); // escuta/dia não são produção
+  assert.equal(b3(['| 2026-12-20 | fala (a) | 2 | 5 |', '| 2026-12-21 | fala (b, parou antes) | 0 | 0 |', '| 2026-12-22 | conversa | 1 | 2 |']).bloco3, 'fala'); // Total 0 não conta
+  assert.equal(b3([]).bloco3, 'fala');
+  const velho = b3(['| 2026-12-20 | fala (a) | 2 | 5 |'], 'Foco: fala (até 2026-12-21)'); assert.equal(velho.ativo, false); assert.equal(velho.bloco3, null);
+  assert.equal(rodar(montar({ ativos: [] }), 'resumo').foco, null); // sem a linha: volta à alternância atual
+  assert.equal(b3(['| 2026-12-20 | fala (a) | 2 | 5 |'], 'Foco: fala (até 2026-12-22)').ativo, true); // o último dia ainda vale
+});
+
+test('niveis: lidos do Habilidades.md (com a habilidade mais baixa); sem o arquivo → null', () => {
+  const d = montar({ ativos: [], habilidades: ['| Gramática | 1.5 | medido | x |', '| Leitura | 2.5 | estimado | y |', '| Escuta | 2 | medido | z |', '| Fala | 2.5 | medido | w |', '| Pronúncia | 1.5 | estimado | v |'] });
+  const n = rodar(d, 'resumo').niveis;
+  assert.deepEqual([n.gramatica, n.leitura, n.escuta, n.fala], ['A1+', 'A2+', 'A2', 'A2+']);
+  assert.deepEqual(n.maisBaixa, ['Gramática A1+', 'Pronúncia A1+']);
+  assert.equal(rodar(montar({ ativos: [] }), 'resumo').niveis, null);
 });

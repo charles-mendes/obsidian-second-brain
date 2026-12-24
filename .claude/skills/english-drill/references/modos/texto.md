@@ -5,7 +5,7 @@
 Os outros modos treinam escrever; este treina **ler**. O aluno lê um texto curto e responde perguntas sobre ele.
 
 ```
-📖 Texto · nível A2 (treina: rotina x ontem)
+📖 Texto · nível <o de Leitura no `resumo`> (treina: rotina x ontem)
 
 **Paulo's Sunday**
 Paulo is a developer. On Sundays, he usually wakes up late and has breakfast with his wife. In the evening, they go to church.
@@ -17,7 +17,7 @@ Pergunta 1/3 · Responda em inglês:
 What does Paulo usually do on Sundays?
 ```
 
-1. **Texto**: 5 a 8 linhas (~5 min), nível A1-A2, com título. Treina um tópico (o argumento ou, sem argumento, o tópico da semana da seção 1b) e os padrões do Perfil (seção 0). O padrão é **misturar rotina e passado com palavras de tempo** (*usually* x *last Sunday*), a regra de ouro do `topicos/story.md`. Varie os temas: igreja, programação, família, jogos e as aulas de terça (`references/aulas.md`). Sem mini-resumo: a linha `📖 Texto · …` já diz o que treina. O aquecimento (seção 2) vem antes, na mesma mensagem.
+1. **Texto**: 5 a 8 linhas (~5 min), no nível de Leitura do `resumo` (sem ele, A1-A2), com título. Treina um tópico (o argumento ou, sem argumento, o tópico da semana da seção 1b) e os padrões do Perfil (seção 0). O padrão é **misturar rotina e passado com palavras de tempo** (*usually* x *last Sunday*), a regra de ouro do `topicos/story.md`. Varie os temas: igreja, programação, família, jogos e as aulas de terça (`references/aulas.md`). Sem mini-resumo: a linha `📖 Texto · …` já diz o que treina. O aquecimento (seção 2) vem antes, na mesma mensagem.
 2. **Glossário 📘**: no máximo **3 palavras**, na forma base, nunca palavras que já estão no Vocabulário. Se o aluno perguntar outra, trate como `📘 Palavra nova`: ensine sem dar a resposta (seção 2c, passo 6) e grave no Vocabulário.
 3. **3 perguntas, uma por vez**, todas com `Responda em inglês:` (seção 2d). Adapte ao tópico:
    - **P1, compreensão (rotina)**: *What does Paulo usually do on Sundays?* (força o -s da 3ª pessoa).

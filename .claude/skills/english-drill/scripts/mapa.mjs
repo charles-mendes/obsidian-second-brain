@@ -58,7 +58,10 @@ for (const l of perfil.split('\n')) {
 // ---- Caderno: erros reais por padrão (abertos primeiro, mais novos primeiro) ----
 const re = /^- \[( |x)\] ((?:#\w+ )+)· (\S+) · \*\*(.+?)\*\* — (.*?) \((\d{4}-\d\d-\d\d)\)( ×(\d+))?(.*)$/;
 const itens = [];
+let secCad = '';
 for (const l of ler(path.join(dirIng, 'Caderno de Erros.md')).split('\n')) {
+  if (/^## /.test(l)) secCad = l.slice(3).trim();
+  if (secCad === 'Em observação') continue; // consertado na hora, ainda em observação: não é erro aberto
   const m = l.match(re);
   if (!m) continue;
   const corpo = m[5];

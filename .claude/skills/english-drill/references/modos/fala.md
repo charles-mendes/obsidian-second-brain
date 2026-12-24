@@ -18,13 +18,13 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
 - Veio `cancelado` ou `erro` → explique em 1 linha e ofereça tentar de novo ou responder digitando. Não conta na nota.
 
 ### Fluxo (~15 min)
-1. **Leitura** (~4 min): texto curto, **3 a 5 frases** A1-A2, no estilo da seção 2f, sobre o tópico (o argumento ou o da semana), cheio dos sons difíceis do aluno. Use `--esperado "<texto>" --silencio 4`, para a pausa entre frases não cortar.
+1. **Leitura** (~3 min): texto curto, **3 a 4 frases** no nível de Fala do `resumo` (sem ele, A1-A2), no estilo da seção 2f, sobre o tópico (o argumento ou o da semana), cheio dos sons difíceis do aluno. Use `--esperado "<texto>" --silencio 4`, para a pausa entre frases não cortar.
 2. **Correção da leitura**: para os itens de `comparacao` (palavras que saíram diferentes do esperado), **no máximo 3 pontos por rodada**, os mais importantes primeiro. **`baixa_confianca` sozinha não é erro**: se a palavra saiu como esperada e o Whisper só teve dúvida, não corrija, não conte na nota e não grave no Caderno; peça `Repete essa frase mais uma vez?` (1 vez, sem nota). Só conta se a palavra **também** está em `comparacao`:
    - **o que o Whisper entendeu** x **o que era esperado**;
    - **o som que provavelmente falhou** (lista abaixo e `references/pronuncia.md`);
    - **como falar**, com a pronúncia aproximada: `Ouvi "walk"; era woke (uôuk).`
-3. **Repetir** (~3 min): só as frases com erro. Mostre o que melhorou.
-4. **Pares mínimos** (~3 min) dos sons que falharam. O PC fala as duas palavras (PowerShell):
+3. **Repetir** (~2 min): só as frases com erro. Mostre o que melhorou.
+4. **Pares mínimos** (~2 min) dos sons que falharam. O PC fala as duas palavras (PowerShell):
    ```powershell
    Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer
    $v = $s.GetInstalledVoices() | Where-Object { $_.VoiceInfo.Culture.Name -like 'en-*' } | Select-Object -First 1
@@ -32,7 +32,7 @@ Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e dev
    ```
    Sem voz em inglês: explique como instalar (Configurações → Hora e idioma → Fala → Adicionar vozes) e siga sem áudio.
    Depois o aluno fala **uma** palavra do par (`--esperado "think"`): acerto se o Whisper escreveu a palavra pedida. Palavra solta confunde mais o Whisper: se errar, dê uma 2ª tentativa.
-5. **Fala livre** (~5 min): `Responda em inglês: Tell me about your day.` Rode **sem** `--esperado`, com `--silencio 5` (para dar tempo de pensar). Corrija como no `diary`: primeiro a **gramática** (ciclo do erro, seção 3b, sobre o texto `transcrito`), depois, **só se o aluno pedir**, até **2 pontos de pronúncia** (palavras de `baixa_confianca`, ditas como dúvida, nunca como erro) e o **ritmo** (`palavras_por_minuto` e `pausas`). Se o transcrito parecer estranho, confirme: `Você quis dizer ...?`
+5. **Fala livre** (~8 min, o centro da sessão): `Responda em inglês: Tell me about your day.` Rode **sem** `--esperado`, com `--silencio 5` (para dar tempo de pensar). Corrija como no `diary`: primeiro a **gramática** (ciclo do erro, seção 3b, sobre o texto `transcrito`), depois, **só se o aluno pedir**, até **2 pontos de pronúncia** (palavras de `baixa_confianca`, ditas como dúvida, nunca como erro) e o **ritmo** (`palavras_por_minuto` e `pausas`). Se o transcrito parecer estranho, confirme: `Você quis dizer ...?` Com o `foco` de fala ativo (`resumo`), faça **2 a 3 perguntas seguidas** (a pergunta, um acompanhamento, um `Why?`), e a **missão da semana** entra aqui como fala livre.
 
 ### Erros típicos de brasileiro (checar primeiro)
 - **th**: *think* → *sink / tink* · *three* → *tree*.

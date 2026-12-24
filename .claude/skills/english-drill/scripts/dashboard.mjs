@@ -46,8 +46,8 @@ const isSep = (c) => c.every((x) => /^:?-+:?$/.test(x));
 const secoes = (txt) => { const o = {}; let k = '_'; o[k] = []; for (const l of txt.split('\n')) { const m = l.match(/^## (.+)/); if (m) { k = m[1].trim(); o[k] = []; } else o[k].push(l); } return o; };
 
 // ───────────── Histórico de sessões ─────────────
-const KINDS = ['dia', 'review', 'deck', 'escuta', 'texto', 'fala', 'conversa', 'diary', 'ditado', 'nivel', 'unit', 'mix', 'curto', 'semana'];
-const GRUPO = { dia: 'Plano do dia', review: 'Revisão', curto: 'Revisão', mix: 'Tópicos', 'tópico': 'Tópicos', semana: 'Tópicos', unit: 'Livro', nivel: 'Livro', deck: 'Anki', escuta: 'Escuta', ditado: 'Escuta', texto: 'Leitura', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita' };
+const KINDS = ['dia', 'review', 'deck', 'escuta', 'texto', 'fala', 'conversa', 'diary', 'ditado', 'nivel', 'unit', 'mix', 'curto', 'semana', 'teste'];
+const GRUPO = { dia: 'Plano do dia', review: 'Revisão', curto: 'Revisão', mix: 'Tópicos', 'tópico': 'Tópicos', semana: 'Tópicos', teste: 'Teste mensal', unit: 'Livro', nivel: 'Livro', deck: 'Anki', escuta: 'Escuta', ditado: 'Escuta', texto: 'Leitura', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita' };
 const RUIDO = /^(parou|\d+ª|continuação|bloco|tema|com texto|fim)/i;
 function classifica(raw) {
   const first = raw.split(/[\s(]/)[0].toLowerCase();
@@ -72,7 +72,7 @@ const plano = { data: (planoLinha.match(/(\d{4}-\d\d-\d\d)/) || [])[1] || '', bl
 const porDia = new Map();
 for (const s of sessoes) {
   const d = porDia.get(s.data) || { data: s.data, sessoes: 0, ac: 0, total: 0 };
-  d.sessoes++; d.ac += s.ac; d.total += s.total;
+  d.sessoes++; if (s.kind !== 'teste') { d.ac += s.ac; d.total += s.total; } // o teste mensal tem série própria e não entra no acerto do drill
   porDia.set(s.data, d);
 }
 const dias = [...porDia.values()].sort((a, b) => a.data.localeCompare(b.data)).map((d) => ({ ...d, pct: d.total ? Math.round((d.ac / d.total) * 100) : null }));
@@ -108,6 +108,8 @@ function addItens(nome, tipo) {
   }
 }
 addItens('Erros para revisar', 'ativo'); addItens('Fila de espera', 'fila'); addItens('Dominados', 'dominado');
+// "Em observação" (consertados na hora) não entra em itens: não é erro aberto. Só conta, para mostrar.
+const emObservacao = (sec['Em observação'] || []).filter((l) => reItem.test(l)).length;
 const ativos = itens.filter((i) => i.tipo === 'ativo');
 const vencidos = ativos.filter((i) => i.revisar && toDay(i.revisar) <= hoje);
 const erroPorDia = {};
@@ -150,7 +152,7 @@ for (const l of sh['Histórico de mudanças'] || []) {
   if (isSep(c) || c[0] === 'Data') continue;
   skillHist.push({ data: c[0], skill: c[1], de: c[2], para: c[3], motivo: c[4] || '' });
 }
-const meta = +((hab.match(/Meta para FDE:\s*(\d(?:[.,]\d)?)/) || [])[1] || 5);
+const meta = +(((hab.match(/Meta(?: para FDE)?:\s*\**\s*(\d(?:[.,]\d)?)/) || [])[1] || '5').replace(',', '.'));
 
 // ───────────── Vocabulário ─────────────
 const pal = secoes(ler(F.palavras));
@@ -185,17 +187,25 @@ try { aulas = fs.readdirSync(F.videos).map((f) => (f.match(/^(\d{4}-\d\d-\d\d)/)
 
 // ───────────── Estatísticas ─────────────
 const soma = (a, f) => a.reduce((s, x) => s + f(x), 0);
-const valid = sessoes.filter((s) => s.total > 0);
+const valid = sessoes.filter((s) => s.total > 0 && s.kind !== 'teste');   // o teste mensal fica de fora do acerto do drill
 const totalQ = soma(valid, (s) => s.total), totalAc = soma(valid, (s) => s.ac);
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : null);
 const porGrupo = {};
 for (const s of valid) { const g = (porGrupo[s.grupo] ||= { grupo: s.grupo, sessoes: 0, ac: 0, total: 0 }); g.sessoes++; g.ac += s.ac; g.total += s.total; }
 const porTopico = {};
 for (const s of valid) { const t = s.kind === 'tópico' || s.kind === 'dia' || s.kind === 'unit' || s.kind === 'mix' ? s.topic : ''; if (!t) continue; const g = (porTopico[t] ||= { topico: t, sessoes: 0, ac: 0, total: 0 }); g.sessoes++; g.ac += s.ac; g.total += s.total; }
+// Acerto por grupo (em vez de um percentual geral que mistura tudo): gramática, leitura, escuta, fala, livro (+ escrita e Anki).
+const GRUPO_ACERTO = { dia: 'Gramática', review: 'Gramática', curto: 'Gramática', mix: 'Gramática', 'tópico': 'Gramática', semana: 'Gramática', unit: 'Livro', nivel: 'Livro', texto: 'Leitura', escuta: 'Escuta', ditado: 'Escuta', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita', deck: 'Anki' };
+const acertoG = {};
+for (const s of valid) { const g = (acertoG[GRUPO_ACERTO[s.kind] || 'Gramática'] ||= { sessoes: 0, ac: 0, total: 0 }); g.sessoes++; g.ac += s.ac; g.total += s.total; }
+const acertoPorGrupo = ['Gramática', 'Leitura', 'Escuta', 'Fala', 'Livro', 'Escrita', 'Anki'].filter((g) => acertoG[g]).map((g) => ({ grupo: g, ...acertoG[g], pct: pct(acertoG[g].ac, acertoG[g].total) }));
+const testes = sessoes.filter((s) => s.kind === 'teste' && s.total > 0).map((s) => ({ data: s.data, rotulo: s.raw, ac: s.ac, total: s.total, pct: pct(s.ac, s.total) }));
 const topicos = Object.values(porTopico).map((t) => ({ ...t, pct: pct(t.ac, t.total) })).sort((a, b) => b.total - a.total);
 const nivelMedio = skills.length ? soma(skills, (s) => s.nivel) / skills.length : 0;
 const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const rotuloNivel = (x) => { const i = Math.min(4, Math.max(0, Math.floor(x + 1e-9) - 1)); return CEFR[i] + (x % 1 >= 0.5 ? '+' : ''); };
+const minNivel = skills.length ? Math.min(...skills.map((s) => s.nivel)) : 0;
+const habMaisBaixa = skills.filter((s) => s.nivel === minNivel).map((s) => `${s.nome} ${rotuloNivel(s.nivel)}`);
 const abertosTotal = soma(padroes, (p) => p.abertos), vezesTotal = soma(padroes, (p) => p.vezes);
 const dominadosN = itens.filter((i) => i.tipo === 'dominado').length + padroes.filter((p) => p.dominado).length;
 const semDias = ultimo === null ? null : hoje - ultimo;
@@ -226,7 +236,7 @@ const caixa3 = palavras.filter((p) => !p.conhecida && p.caixa >= 3).length;
 if (caixa3) bons.push({ t: `${caixa3} palavras na caixa 3 ou mais`, d: 'Revisadas com sucesso várias vezes: já estão fixando.', tag: 'Vocabulário' });
 const pular = unidades.filter((u) => u.status === 'pular' || u.status === 'ok').length;
 if (pular) bons.push({ t: `${pular} unidades do livro já dominadas`, d: 'Concluídas ou aprovadas no nivelamento: pode pular.', tag: 'Livro' });
-if (totalQ) bons.push({ t: `${totalQ} questões respondidas`, d: `${totalAc} acertos em ${valid.length} sessões (${pct(totalAc, totalQ)}%).`, tag: 'Volume' });
+if (totalQ) bons.push({ t: `${totalQ} questões respondidas`, d: `${totalAc} acertos em ${valid.length} sessões.`, tag: 'Volume' });
 
 const faltam = (plano.data === hojeStr ? plano.blocos.filter((b) => !b.ok) : []);
 proximos.push(plano.data === hojeStr && !faltam.length && plano.blocos.length ? { t: 'Plano de hoje completo', d: 'Dia cumprido. Descanse ou faça um extra leve (deck ou conversa).' } : { t: 'Rodar o plano do dia', d: `/english-drill${faltam.length ? ` — faltam: ${faltam.map((b) => b.nome).join(', ')}` : ''}` });
@@ -317,8 +327,8 @@ const data = {
   kpi: { sequencia: atual, maior, diasCumpridos: cumpridos, diasDecorridos: decorridos, sessoes: sessoes.length, questoes: totalQ, acertos: totalAc, pct: pct(totalAc, totalQ), semDias,
     abertos: abertosTotal, vezes: vezesTotal, ativos: ativos.length, fila: itens.filter((i) => i.tipo === 'fila').length, dominados: dominadosN, vencidos: vencidos.length,
     palavras: palavras.length, palavrasAprendendo: palavras.filter((p) => !p.conhecida).length, palavrasConhecidas: palavras.filter((p) => p.conhecida).length, palavrasVenc,
-    nivelMedio, nivelRotulo: rotuloNivel(nivelMedio), meta, metaRotulo: rotuloNivel(meta), aulas: aulas.length, tendencia },
-  dias, sessoes: sessoes.slice(-14).reverse(), porGrupo: Object.values(porGrupo).map((g) => ({ ...g, pct: pct(g.ac, g.total) })), topicos,
+    emObservacao, habMaisBaixa, nivelMedio, nivelRotulo: rotuloNivel(nivelMedio), meta, metaRotulo: rotuloNivel(meta), aulas: aulas.length, tendencia },
+  dias, sessoes: sessoes.slice(-14).reverse(), porGrupo: Object.values(porGrupo).map((g) => ({ ...g, pct: pct(g.ac, g.total) })), acertoPorGrupo, testes, topicos,
   padroes, candidatos, verbosIrr, skills: skills.map((s) => ({ ...s, rotulo: rotuloNivel(s.nivel) })), skillHist,
   caixas: { erros: [1, 2, 3, 4, 5].map((c) => ativos.filter((i) => i.caixa === c).length), palavras: [1, 2, 3, 4, 5].map((c) => palavras.filter((p) => !p.conhecida && p.caixa === c).length) },
   erroPorDia, palavrasPorDia: palavras.reduce((o, p) => { if (p.data) o[p.data] = (o[p.data] || 0) + 1; return o; }, {}),
@@ -338,7 +348,7 @@ const html = tpl.replace('/*__DATA__*/null', () => json);
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.writeFileSync(OUT, html);
 fs.writeFileSync(path.join(OUT_DIR, 'dados.json'), JSON.stringify({ kpi: data.kpi, plano: data.plano, topicoSemana: data.topicoSemana, hoje: data.hoje }));   // lido pelo chat (English/App)
-console.log(`📊 Dashboard: ${dias.length} dias · ${sessoes.length} sessões · ${totalQ} questões (${pct(totalAc, totalQ)}%) · nível ${rotuloNivel(nivelMedio)} → ${OUT}`);
+console.log(`📊 Dashboard: ${dias.length} dias · ${sessoes.length} sessões · ${totalQ} questões (${acertoPorGrupo.map((g) => `${g.grupo} ${g.pct}%`).join(' · ') || 'sem acerto'}) · nível ${rotuloNivel(nivelMedio)} → ${OUT}`);
 
 if (process.argv.includes('--abrir')) {
   if (process.platform === 'win32') spawn('cmd', ['/c', 'start', '', OUT], { detached: true, stdio: 'ignore' }).unref();
