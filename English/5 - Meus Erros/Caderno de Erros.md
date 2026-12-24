@@ -10,7 +10,7 @@ Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
 Tópico da semana: do-does-did (desde 2026-12-20)
-Plano do dia: 2026-12-22 · fala ✅ · revisão ⬜ · escuta ⬜
+Plano do dia: 2026-12-23 · revisão ⬜ · escuta ⬜ · escrita ⬜
 
 ## Histórico de sessões
 

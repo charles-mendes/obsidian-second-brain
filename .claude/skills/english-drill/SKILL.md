@@ -87,7 +87,7 @@ Na skill: `references/pronuncia.md` (convenções), `falsos-cognatos.md`, `aulas
    - **Resposta fora do pedido** (deu o passado em vez do significado): não é erro, não mexe na caixa; diga o que a pergunta pedia e repita.
 2. **Palavras do dia** (2c), menos em `diary`, `conversa`, `texto`, `fala`, `escuta`, plano do dia e `curto`. Em `irregular`, `story` e `mix` vem também a **Tabela do dia** (4-5 irregulares novos, `topicos/irregular.md`).
 3. **Mini-resumo** da regra (máx. 5 linhas, em português, 2 exemplos em inglês).
-4. **Uma questão por vez**; espere a resposta. Nunca mostre a resposta junto da pergunta.
+4. **Uma questão por vez**; espere a resposta. Nunca mostre a resposta junto da pergunta. Em questões de **corrigir frase**, diga no enunciado **quantos erros há** (`Corrija a frase (2 erros):`), para o aluno saber quando parar de procurar. A frase precisa ter exatamente esse número de erros.
 5. **Checagem de palavra**: a cada ~4 questões, 1 flash de uma palavra ensinada **nesta sessão** (não move caixa, não conta na nota).
 
 **Dificuldade adaptativa**: nível 1 (lacuna ou escolha, 1 verbo) · **2 (transformar ou corrigir, 1-2 verbos; começo padrão)** · 3 (tradução PT → EN ou produção livre, 2-4 verbos, armadilhas). **3 acertos seguidos** → sobe (`⬆️ Subindo o nível: agora com tradução.`); **2 erros seguidos** → desce, reexplica com outro exemplo comparando com o português (só depois do passo 1 do ciclo) e avisa (`⬇️ Vamos com calma.`). Zere a sequência a cada mudança. Só questões que contam na nota entram na sequência.
