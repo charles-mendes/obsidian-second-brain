@@ -150,7 +150,7 @@ for (const l of sh['Histórico de mudanças'] || []) {
   if (isSep(c) || c[0] === 'Data') continue;
   skillHist.push({ data: c[0], skill: c[1], de: c[2], para: c[3], motivo: c[4] || '' });
 }
-const meta = +((hab.match(/Meta para FDE:\s*(\d(?:[.,]\d)?)/) || [])[1] || 4);
+const meta = +((hab.match(/Meta para FDE:\s*(\d(?:[.,]\d)?)/) || [])[1] || 5);
 
 // ───────────── Vocabulário ─────────────
 const pal = secoes(ler(F.palavras));

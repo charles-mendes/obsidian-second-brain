@@ -10,7 +10,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const DIR = process.argv[2] || path.join(ROOT, 'English', '5 - Meus Erros');
 const MD = path.join(DIR, 'Habilidades.md');
 const SVG = path.join(DIR, 'Octógono de Inglês.svg');
-const META = 4;                      // B2
+const META = 5;                      // C1
 const NIVEIS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 const txt = fs.readFileSync(MD, 'utf8').replace(/\r\n/g, '\n');
@@ -37,7 +37,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 570" width="520" role="img" aria-label="Octógono de habilidades de inglês" font-family="Segoe UI, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="519" height="569" rx="12" fill="#ffffff" stroke="#d5dce4"/>
 <text x="24" y="38" font-size="18" font-weight="700" fill="#18212c">Octógono de Inglês</text>
-<text x="24" y="58" font-size="12" fill="#5b6776">Atualizado em ${data} · meta B2</text>\n`;
+<text x="24" y="58" font-size="12" fill="#5b6776">Atualizado em ${data} · meta C1</text>\n`;
 for (let r = 1; r <= 5; r++) s += `<polygon points="${pts(() => r)}" fill="none" stroke="#d5dce4"/>\n`;
 skills.forEach((_, i) => { const p = pt(i, R); s += `<line x1="${CX}" y1="${CY}" x2="${p[0].toFixed(1)}" y2="${p[1].toFixed(1)}" stroke="#d5dce4"/>\n`; });
 for (let r = 1; r <= 5; r++) s += `<text x="${CX + 4}" y="${(CY - R * r / 5 + 11).toFixed(1)}" font-size="10" fill="#5b6776">${NIVEIS[r - 1]}</text>\n`;
@@ -51,7 +51,7 @@ skills.forEach((k, i) => {
   s += `<text x="${l[0].toFixed(1)}" y="${(l[1] + 14).toFixed(1)}" text-anchor="${anc}" font-size="12" font-weight="700" fill="#0b7285">${nivel(k.v)}</text>\n`;
 });
 s += `<line x1="24" y1="536" x2="46" y2="536" stroke="#0b7285" stroke-width="3"/><text x="52" y="540" font-size="12" fill="#5b6776">Seu nível</text>
-<line x1="132" y1="536" x2="154" y2="536" stroke="#c2570c" stroke-width="2" stroke-dasharray="6 5"/><text x="160" y="540" font-size="12" fill="#5b6776">Meta B2</text>
+<line x1="132" y1="536" x2="154" y2="536" stroke="#c2570c" stroke-width="2" stroke-dasharray="6 5"/><text x="160" y="540" font-size="12" fill="#5b6776">Meta C1</text>
 <text x="236" y="540" font-size="12" fill="#5b6776">* estimado, ainda não medido</text>
 </svg>\n`;
 fs.writeFileSync(SVG, s);
