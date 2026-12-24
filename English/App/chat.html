@@ -65,7 +65,7 @@ textarea{flex:1;background:transparent;border:0;outline:0;color:var(--tx);font:i
 .end{padding:6px 14px;border:0;border-radius:99px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:#fff;background:linear-gradient(135deg,#f43f5e,#fb923c);white-space:nowrap}.end:hover{filter:brightness(1.1)}.end:disabled{opacity:.4;cursor:not-allowed}
 #dock{position:fixed;right:24px;bottom:150px;width:min(430px,92vw);display:flex;flex-direction:column;gap:12px;z-index:50}
 .mid{background:var(--bg2);border:1px solid var(--bd);border-radius:18px;padding:18px 20px;box-shadow:0 20px 60px rgba(0,0,0,.45);animation:up .25s ease}
-.mid.inl{box-shadow:none;max-width:480px;animation:none}
+.mid .alvo small{font-size:14px;color:var(--mu);font-weight:400}.mid.inl{box-shadow:none;max-width:480px;animation:none}
 .mid h4{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .mid .alvo{font-size:19px;line-height:1.45;margin:8px 0 12px;font-weight:600}.mid .alvo.peq{font-size:15px}
 .mid .st{font-size:13.5px;color:var(--mu);margin-bottom:8px}.mid .st.rec{color:var(--r);font-weight:600}
@@ -116,6 +116,25 @@ textarea{flex:1;background:transparent;border:0;outline:0;color:var(--tx);font:i
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+// ── temporizador de pausa: o texto traz [[pausa:5]] numa linha só ──
+const pausaHtml = (min) => `<div class="mid inl pausa" data-min="${min}"><h4>☕ Pausa de ${min} min</h4><div class="alvo">0:00 <small>/ ${min}:00</small></div><div class="st">Levante, beba água, descanse os olhos. Clique para começar a contar.</div><div class="bar"><i></i></div><div class="btns"><button class="pri" data-pa="ini">▶ Começar a contar</button></div></div>`;
+function bipe() { try { const a = new (window.AudioContext || window.webkitAudioContext)(); [0, 0.25, 0.5].forEach((d) => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g); g.connect(a.destination); o.start(a.currentTime + d); o.stop(a.currentTime + d + 0.15); }); } catch {} }
+function pausaClick(btn) {
+  const el = btn.closest('.pausa'), total = +el.dataset.min * 60, t = el.querySelector('.alvo'), st = el.querySelector('.st'), bar = el.querySelector('.bar i');
+  const limpaTitulo = () => { document.title = document.title.replace(/^☕ [\d:]+ · /, ''); };
+  clearInterval(el._iv);
+  if (btn.dataset.pa === 'parar') { btn.dataset.pa = 'ini'; btn.textContent = '▶ Recomeçar'; btn.classList.add('pri'); st.textContent = 'Contagem parada.'; limpaTitulo(); return; }
+  const t0 = Date.now(); btn.dataset.pa = 'parar'; btn.textContent = '■ Parar'; btn.classList.remove('pri'); st.textContent = 'Contando… descanse.';
+  const tick = () => {
+    if (!el.isConnected) { clearInterval(el._iv); limpaTitulo(); return; }
+    const s = Math.min(total, Math.floor((Date.now() - t0) / 1000));
+    t.innerHTML = mmss(s) + ' <small>/ ' + mmss(total) + '</small>'; bar.style.width = (s / total * 100) + '%';
+    limpaTitulo(); document.title = '☕ ' + mmss(s) + ' · ' + document.title;
+    if (s >= total) { clearInterval(el._iv); limpaTitulo(); btn.remove(); st.innerHTML = '✅ <b>Pausa terminada!</b> Diga a energia (1, 2 ou 3) e escreva <b>continuar</b>.'; st.style.color = 'var(--g)'; bipe(); }
+  };
+  tick(); el._iv = setInterval(tick, 500);
+}
+
 // ── markdown mínimo (seguro: escapa tudo primeiro) ──
 function md(src) {
   const blocks = [];
@@ -127,6 +146,7 @@ function md(src) {
     if (/^\u0000\d+\u0000$/.test(l.trim())) { out.push(l.trim()); i++; continue; }
     if (/^\s*$/.test(l)) { i++; continue; }
     let m;
+    if ((m = l.match(/^\s*\[\[pausa:(\d{1,2})\]\]\s*$/))) { out.push(pausaHtml(+m[1])); i++; continue; }
     if ((m = l.match(/^(#{1,4})\s+(.*)/))) { out.push(`<h3>${inl(m[2])}</h3>`); i++; continue; }
     if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { out.push('<hr>'); i++; continue; }
     if (/^\s*\|.*\|\s*$/.test(l) && /^\s*\|[\s:|-]+\|\s*$/.test(L[i + 1] || '')) {
@@ -138,7 +158,7 @@ function md(src) {
     if (/^\s*&gt;\s?/.test(l)) { const q = []; while (i < L.length && /^\s*&gt;\s?/.test(L[i])) q.push(L[i++].replace(/^\s*&gt;\s?/, '')); out.push(`<blockquote>${inl(q.join('<br>'))}</blockquote>`); continue; }
     if (/^\s*([-*•])\s+/.test(l)) { const a = []; while (i < L.length && /^\s*([-*•])\s+/.test(L[i])) a.push(`<li>${inl(L[i++].replace(/^\s*([-*•])\s+/, ''))}</li>`); out.push(`<ul>${a.join('')}</ul>`); continue; }
     if (/^\s*\d+[.)]\s+/.test(l)) { const a = []; while (i < L.length && /^\s*\d+[.)]\s+/.test(L[i])) a.push(`<li>${inl(L[i++].replace(/^\s*\d+[.)]\s+/, ''))}</li>`); out.push(`<ol>${a.join('')}</ol>`); continue; }
-    const p = []; while (i < L.length && !/^\s*$/.test(L[i]) && !/^(#{1,4}\s|\s*([-*•]|\d+[.)])\s|\s*\|.*\|\s*$|\s*&gt;)/.test(L[i]) && !/^\u0000\d+\u0000$/.test(L[i].trim())) p.push(L[i++]);
+    const p = []; while (i < L.length && !/^\s*$/.test(L[i]) && !/^(\s*\[\[pausa:\d+\]\]\s*$|#{1,4}\s|\s*([-*•]|\d+[.)])\s|\s*\|.*\|\s*$|\s*&gt;)/.test(L[i]) && !/^\u0000\d+\u0000$/.test(L[i].trim())) p.push(L[i++]);
     out.push(`<p>${inl(p.join('<br>'))}</p>`);
   }
   return out.join('').replace(/\u0000(\d+)\u0000/g, (_, n) => blocks[+n]);
@@ -347,6 +367,7 @@ function cartaAudio(c, m) {
 // ── eventos ──
 document.addEventListener('click', (e) => {
   const c = e.target.closest('[data-cmd]'); if (c && !busy) { setTab('chat'); enviar(c.dataset.cmd); return; }
+  const pa = e.target.closest('[data-pa]'); if (pa) { pausaClick(pa); return; }
   const ch = e.target.closest('[data-chip]'); if (ch && !busy) enviar(ch.dataset.chip);
 });
 new MutationObserver(() => { $('end').hidden = !msgs.querySelector('.msg'); }).observe(msgs, { childList: true });

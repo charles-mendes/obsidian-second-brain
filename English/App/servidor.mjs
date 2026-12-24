@@ -55,7 +55,7 @@ const SISTEMA = 'Rodando scripts Python: NÃO use $VARIÁVEL, $(...) nem redirec
   `"${PY_VENV}" "${SCRIPTS}/fala.py" --esperado "texto" (o mesmo vale para escuta.py e os outros scripts). ` +
   'Você está rodando dentro do app web "English Hub" (chat). O aluno responde pela caixa de texto do navegador e vê o seu texto em Markdown. ' +
   'Siga a skill english-drill normalmente (uma questão por vez, ciclo do erro, gravar no Caderno, rodar os scripts do fim de sessão). ' +
-  'Não use a ferramenta de perguntas interativas; pergunte no próprio texto. Nos modos fala e escuta os scripts NÃO abrem janelas do Windows: o painel de gravação/áudio aparece aqui no próprio app, embaixo da tela. Onde a skill diz "janela", diga "painel" (ex.: "🎙️ Vai aparecer um painel aqui embaixo. Leia o texto em voz alta e clique em Parar."). Avise antes, como a skill manda.';
+  'Não use a ferramenta de perguntas interativas; pergunte no próprio texto. Nos modos fala e escuta os scripts NÃO abrem janelas do Windows: o painel de gravação/áudio aparece aqui no próprio app, embaixo da tela. Em TODA pausa entre blocos (☕), além da frase da pausa, escreva numa linha só, entre linhas em branco, o marcador [[pausa:5]]: o app mostra aí um temporizador com o botão "Começar a contar", que conta até 5 minutos. Onde a skill diz "janela", diga "painel" (ex.: "🎙️ Vai aparecer um painel aqui embaixo. Leia o texto em voz alta e clique em Parar."). Avise antes, como a skill manda.';
 
 // ── turno do Claude ──
 let ocupado = null; // { child, abortado }
