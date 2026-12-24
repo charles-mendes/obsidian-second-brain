@@ -265,8 +265,9 @@ try {
   if (!fs.existsSync(F.caderno)) throw new Error(`Caderno não encontrado: ${F.caderno}`);
   if (cmd === 'resumo') console.log(JSON.stringify(estado(), null, 1));
   else if (cmd === 'aplicar') {
-    const txt = fs.readFileSync(0, 'utf8').trim(); const j = txt ? JSON.parse(txt) : [];
+    const arq = args[1] && !args[1].startsWith('--') ? args[1] : null; // opcional: arquivo .json em vez de stdin
+    const txt = fs.readFileSync(arq || 0, 'utf8').trim(); const j = txt ? JSON.parse(txt) : [];
     console.log(JSON.stringify(aplicar(Array.isArray(j) ? j : j.eventos || []), null, 1));
   } else if (cmd === 'fim') console.log(JSON.stringify(aplicar([]), null, 1));
-  else { console.error('Uso: caderno.mjs resumo | aplicar < eventos.json | fim   [--dir <pasta>] [--hoje AAAA-MM-DD]'); process.exit(2); }
+  else { console.error('Uso: caderno.mjs resumo | aplicar [arquivo.json] (ou < eventos.json) | fim   [--dir <pasta>] [--hoje AAAA-MM-DD]'); process.exit(2); }
 } catch (e) { console.error(`ERRO: ${e.message}`); process.exit(1); }

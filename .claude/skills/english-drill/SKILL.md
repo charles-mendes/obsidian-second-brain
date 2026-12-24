@@ -211,6 +211,7 @@ node --no-warnings .claude/skills/english-drill/scripts/caderno.mjs aplicar <<'E
   {"t":"acerto","chave":"leave","tags":["p1"]}, {"t":"sessao","topico":"dia (modals)","acertos":6,"total":7} ]
 EOF
 ```
+- **Se o heredoc/stdin for bloqueado** (o ambiente às vezes nega), grave os eventos em um arquivo `.json` na pasta temporária e rode `caderno.mjs aplicar <arquivo.json>`; apague o arquivo depois. Nunca deixe `eventos-tmp.json` na raiz do vault.
 - **Eventos**: `erro` · `acerto` (item do caderno testado; `id` opcional, o do `resumo`) · `checagem` (`"acertou":true|false`) · `palavra_nova` (`palavra, pron, pt, ex`) · `palavra_acerto` · `palavra_erro` · `sessao` (linha do Histórico, **sem** erros fora do tópico, ⚡, volta-surpresa, 📘 Palavra nova nem começo leve).
 - **Quando chamar**: ao fim de cada bloco ou sessão (todos os eventos juntos) e antes de a sessão ser encerrada. Item ambíguo ou aviso na resposta → corrija o evento (use `id`) e rode só o que faltou. A resposta traz as contagens e as linhas prontas do resumo (`linhaCaderno`, `linhaRevisao`).
 - **Mesmo erro** = mesma palavra-chave e mesma forma certa (✅), mesmo que o padrão seja outro (`pay #p1` e `pay #p2` errando *paid* → uma linha). `#p11 · pay` (*forgot to paid*, certo é *pay*) é outro erro. Palavra-chave: 1 ou 2 palavras em minúsculas (*think, bill, have to*). `#novo` quando não couber em nenhum padrão.

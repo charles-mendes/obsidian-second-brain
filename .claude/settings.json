@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --no-warnings .claude/skills/english-drill/scripts/*)",
+      "Bash(node .claude/skills/english-drill/scripts/*)",
+      "Bash(perl .claude/skills/english-drill/scripts/padroes.pl*)"
+    ]
+  }
+}
