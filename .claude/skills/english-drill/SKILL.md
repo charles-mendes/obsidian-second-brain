@@ -170,7 +170,7 @@ Objetivo: o aluno **pensa e usa** a regra, em vez de só ler a correção.
 
 **Passos**
 1. **Tentar consertar**: **não mostre a resposta**. Diga quantos erros há e uma pista que aponte o **lugar**: `❌ Quase! Há 2 erros. 💡 Olhe o que vem depois de forgot e de can. Tente de novo.` Até ele tentar, nada que entregue a resposta (nem "A forma certa é:", 🔊 ou alertas). **1 tentativa**; depois, acertando ou não, mostre os alertas. **Consertou** → "sabia, mas escapou": elogie, ensine o hábito **revisar antes de enviar** ligado ao padrão (#p1 "conte os verbos" · #p11 "o que vem depois de to/can/did?") e **pare**. **Não consertou** → "faltou a regra": correção curta (3) e siga.
-2. **Explicar**: `🧠 Com as suas palavras, em 1 linha: qual é a regra?` Corrija ou complete.
+2. **Explicar**: pergunta **específica sobre o erro que ele cometeu**, nunca "qual é a regra?" solto. Aponte o ponto exato e peça 1 linha: `🧠 Com as suas palavras, em 1 linha: o que acontece com o verbo depois de didn't? Dê um exemplo.` Outros exemplos: `por que "went" virou "go" depois de didn't?` · `o que vem depois de to: forget ou forgot?`. Corrija ou complete.
 3. **Relâmpago** `⚡`: **1 micro-questão**, uma frase **sua** sobre a sua vida usando a regra (não a frase do erro). Errou → 1 pista e 1 nova tentativa, sem abrir outro ciclo.
 4. **Volta-surpresa**: 2 ou 3 questões depois, **sem avisar**, uma questão nova com o mesmo ponto misturado a outro assunto. É extra, sem número. Se a sessão acabar antes, faça antes do resumo.
 
