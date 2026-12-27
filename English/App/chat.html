@@ -342,7 +342,7 @@ function cartaAudio(c, m) {
     ? '<button class="pri" data-a="play">▶ Tocar</button><button data-a="-5">⏪ 5 s</button><button data-a="+5">⏩ 5 s</button><button data-a="lento">🐢 0.8x</button><button data-a="fim">✓ Terminei</button>'
     : '<button class="pri" data-a="tocar">▶ Tocar</button><button data-a="repetir">🔁 Repetir</button><button data-a="lento">🐢 0.8x</button><button data-a="fim">✓ Pronto</button>'}<button class="x" data-a="fechar" title="Fechar">✕</button></div>`;
   if (m.replay) { c.concluido = true; c.enviado = true; c.el.querySelector('h4').textContent = '🎧 Ouvir de novo'; c.el.querySelector('[data-a=fim]').remove(); }
-  if (completo || m.replay) c.el.querySelector('[data-a=fechar]').remove();
+  c.el.querySelector('[data-a=fechar]').remove(); // sem ✕: o painel só fecha em ✓ Pronto (evita fechar sem querer no meio do ditado)
   const au = new Audio(m.normal), st = c.el.querySelector('.st'), barra = c.el.querySelector('.bar'), nivel = c.el.querySelector('.bar i');
   let devagar = false, vezes = 0, usouLento = false, voltou = 0;
   const pos = () => (devagar ? au.currentTime * LENTO : au.currentTime), dur = () => (au.duration || 0) * (devagar ? LENTO : 1);
@@ -356,7 +356,7 @@ function cartaAudio(c, m) {
     if (completo && terminou && !c.concluido) { // o áudio completo fica na tela para ouvir de novo (a skill pede isso depois das perguntas)
       c.concluido = true; c.el.querySelector('h4').textContent = '🎧 Ouvir de novo'; c.el.querySelector('.alvo').textContent = 'Resultado enviado. O áudio fica aqui na conversa.'; c.el.querySelector('[data-a=fim]').remove();
     } else if (!completo && terminou && !c.concluido) { // a frase vai para a conversa (no midia_fim) e fica lá para ouvir de novo
-      c.concluido = true; c.paraChat = true; c.el.querySelector('h4').textContent = '🎧 ' + (m.titulo || 'Frase') + ' · ouvir de novo'; c.el.querySelector('.alvo').textContent = 'Resposta enviada.'; c.el.querySelector('[data-a=fim]').remove(); c.el.querySelector('[data-a=fechar]').remove();
+      c.concluido = true; c.paraChat = true; c.el.querySelector('h4').textContent = '🎧 ' + (m.titulo || 'Frase') + ' · ouvir de novo'; c.el.querySelector('.alvo').textContent = 'Resposta enviada.'; c.el.querySelector('[data-a=fim]').remove();
     } else fechaMidia(m.id);
   };
   if (completo) barra.onclick = (e) => { const r = barra.getBoundingClientRect(); saltar((e.clientX - r.left) / r.width * dur()); };

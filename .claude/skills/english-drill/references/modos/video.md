@@ -12,7 +12,7 @@ O aluno ouve um vídeo do YouTube sobre a vida de dev **frase por frase, na orde
 | Comando | Para quê |
 |---|---|
 | `canal --url <canal> --n 15` | lista os vídeos recentes (JSON: id, minutos, título) |
-| `preparar --id <id\|link> --parte N [--frases 10] [--inicio 2:30]` | baixa o áudio, transcreve com o Whisper (1ª vez do vídeo: ~2 min; avise), corta uma pasta de frases **no formato do `escuta.py`**. `--inicio` pula abertura ou teaser; as partes são contadas **depois** dele, então use sempre o mesmo `--inicio` do vídeo |
+| `preparar --id <id\|link> --parte N [--frases 10] [--inicio 2:30]` | baixa o áudio, transcreve com o Whisper (1ª vez do vídeo: ~2 min; avise), corta uma pasta de frases **no formato do `escuta.py`**. `--max-palavras N` (padrão **12**, ditado A1-A2) corta as frases longas em pedaços de até N palavras, em vírgulas e pausas; só suba para 16-18 quando 3 partes seguidas tiverem 70% ou mais. `--inicio` pula abertura ou teaser; as partes são contadas **depois** dele, então use sempre o mesmo `--inicio` do vídeo |
 | `anki --adicionar -` | grava palavras novas (uma linha de JSON por palavra no stdin) e refaz o `.apkg` |
 
 `preparar` devolve `pasta`; use-a no `escuta.py tocar --pasta … --frase N` e `conferir`. O áudio nunca vai para o Git.

@@ -29,7 +29,7 @@ ANKI = RAIZ / "English" / "4 - Vocabulário" / "Anki Vídeos"
 TSV = ANKI / "palavras-videos.tsv"
 APKG = ANKI / "Videos Dev.apkg"
 CAMPOS = ["palavra", "traducao", "frase", "video", "clipe", "data"]
-MIN_PALAVRAS, MAX_PALAVRAS = 4, 22
+MIN_PALAVRAS, MAX_PALAVRAS = 5, 12  # ditado de nível A1-A2: frase curta o bastante para digitar de memória
 
 
 def yt_dlp(*args):
@@ -106,7 +106,23 @@ def transcrever(audio, destino):
     return palavras
 
 
-def frases_de(palavras):
+LIGACOES = {"and", "but", "so", "because", "that", "which", "when", "while", "then", "if", "or"}
+
+
+def quebrar(f, maximo):
+    """Parte uma frase longa em pedaços de até `maximo` palavras, onde há vírgula, pausa ou ligação."""
+    if len(f) <= maximo:
+        return [f]
+    melhor, nota = None, -1
+    for i in range(MIN_PALAVRAS, len(f) - MIN_PALAVRAS + 1):
+        pausa = f[i]["i"] - f[i - 1]["f"]
+        n = (3 if f[i - 1]["w"].endswith(",") else 0) + (2 if f[i]["w"].lower().strip(",") in LIGACOES else 0)             + min(pausa, 1.0) * 3 - abs(i - len(f) / 2) / len(f)
+        if n > nota:
+            melhor, nota = i, n
+    return quebrar(f[:melhor], maximo) + quebrar(f[melhor:], maximo)
+
+
+def frases_de(palavras, maximo=MAX_PALAVRAS):
     """Corta em frases pelo ponto final, com pausa e tamanho como reserva."""
     frases, atual = [], []
 
@@ -124,10 +140,11 @@ def frases_de(palavras):
                 or (len(atual) >= MAX_PALAVRAS and p["w"].endswith(",")):
             fechar()
     fechar()
+    frases = [p for f in frases for p in quebrar(f, maximo)]
     # junta pedaços curtos demais à frase vizinha
     saida = []
     for f in frases:
-        if saida and len(f) < MIN_PALAVRAS and len(saida[-1]) + len(f) <= MAX_PALAVRAS \
+        if saida and len(f) < MIN_PALAVRAS and len(saida[-1]) + len(f) <= maximo \
                 and f[0]["i"] - saida[-1][-1]["f"] < 1.2:
             saida[-1].extend(f)
         else:
@@ -168,13 +185,13 @@ def preparar(args):
     video = json.loads((pasta / "video.json").read_text(encoding="utf-8"))
 
     audio = baixar_audio(pasta, vid)
-    segmentos = pasta / "segmentos.json"
+    segmentos = pasta / f"segmentos-{args.max_palavras}.json"
     if not segmentos.is_file():
-        todas = frases_de(transcrever(audio, pasta / "palavras.json"))
+        todas = frases_de(transcrever(audio, pasta / "palavras.json"), args.max_palavras)
         gravar_json(segmentos, todas)
     todas = json.loads(segmentos.read_text(encoding="utf-8"))
     boas = [{**f, "n_video": k} for k, f in enumerate(todas, 1)
-            if MIN_PALAVRAS <= f["palavras"] <= MAX_PALAVRAS
+            if MIN_PALAVRAS <= f["palavras"] <= args.max_palavras + 2
              and f["inicio"] >= segundos(args.inicio)]
 
     por = args.frases
@@ -307,6 +324,7 @@ def main():
     pr.add_argument("--id", required=True)
     pr.add_argument("--parte", type=int, default=1)
     pr.add_argument("--frases", type=int, default=10)
+    pr.add_argument("--max-palavras", type=int, default=MAX_PALAVRAS, help="tamanho máximo da frase (padrão 12)")
     pr.add_argument("--inicio", default="0:00", help="pula o começo do vídeo (abertura/teaser), ex.: 2:30")
     a = s.add_parser("anki")
     a.add_argument("--adicionar", nargs="?", const="", default="")

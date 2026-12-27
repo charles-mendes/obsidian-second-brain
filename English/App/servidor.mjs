@@ -124,6 +124,7 @@ const novoId = () => crypto.randomBytes(8).toString('hex');
 const naEscuta = (rel, ext) => { const p = path.resolve(raiz, String(rel || '')); return [DIR_ESCUTA, DIR_VIDEOS].some((d) => p.startsWith(d + path.sep)) && p.endsWith(ext) ? p : null; };
 const urlAudio = (p) => '/api/audio?f=' + encodeURIComponent(path.relative(raiz, p).split(path.sep).join('/'));
 function cancelaMidias(soTurno) {
+  if (midias.size) console.log('[midia] cancelando', [...midias.keys()].join(','), soTurno ? '(fim do turno ou conexão do chat fechou)' : '(nova conversa)');
   for (const [id, m] of midias) if (m.resolve || !soTurno) { if (m.resolve) m.resolve({ cancelado: true }); midias.delete(id); if (atual) atual({ t: 'midia_fim', id }); }
 }
 const corpoBuf = (req, max) => new Promise((ok, no) => { const a = []; let n = 0; req.on('data', (d) => { n += d.length; if (n > max) { no(new Error('grande')); req.destroy(); } else a.push(d); }); req.on('end', () => ok(Buffer.concat(a))); });
@@ -213,6 +214,7 @@ const server = http.createServer(async (req, res) => {
         const wav = path.join(DIR_TMP, mf[1] + '.wav'); fs.writeFileSync(wav, dados); m.resolve({ wav });
       } else {
         const o = JSON.parse(dados.toString('utf8') || '{}');
+        console.log('[midia] fim recebido', mf[1], JSON.stringify(o));
         if (m.tipo === 'fala') m.resolve(o.erro ? { erro: String(o.erro).slice(0, 200) } : { cancelado: true });
         else if (m.tipo === 'frase') m.resolve({ vezes_tocada: +o.vezes || 0, usou_lento: !!o.lento, terminou: !!o.terminou });
         else if (m.tipo === 'completo') { gravaJson(m.resultado, { vezes_voltou: +o.vezes || 0, usou_lento: !!o.lento, terminou: !!o.terminou }); midias.delete(mf[1]); }
