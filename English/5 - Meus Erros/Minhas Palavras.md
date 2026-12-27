@@ -20,11 +20,11 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · caixa 3 · revisar 2026-12-30
 - [ ] miss (mís) = perder (ônibus, voo, prazo), sentir falta · ex.: I always miss the bus. · aprendida 2026-11-27 ×2 · caixa 3 · revisar 2026-12-29
 - [ ] loot (lúut) = itens para pegar na partida; pegar itens · ex.: There is good loot here. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-14
-- [ ] stash (stéx) = baú/armazém onde se guardam itens · ex.: My stash is full. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
+- [ ] stash (stéx) = baú/armazém onde se guardam itens · ex.: My stash is full. · aprendida 2026-11-29 · caixa 3 · revisar 2027-01-03
 - [ ] shield (xíild) = escudo (≠ sword, sórd = espada; ≠ should, xúd = deveria) · ex.: I need a new shield. · aprendida 2026-11-29 ×2 · caixa 3 · revisar 2026-12-13
-- [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×4 · caixa 2 · revisar 2026-12-11
+- [ ] blueprint (BLÚU-print) = projeto/receita para fabricar um item · ex.: I have a rare blueprint. · aprendida 2026-11-29 ×5 · caixa 1 · revisar 2026-12-28
 - [ ] craft (kréft) = fabricar, criar (um item) (≠ build = construir) · ex.: I craft ammo in the workshop. · aprendida 2026-11-29 ×3 · caixa 3 · revisar 2026-12-15
-- [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 2 · revisar 2026-12-03
+- [ ] player (PLÊI-âr) = jogador (≠ play = jogar) · ex.: A player shot me. · aprendida 2026-11-29 · caixa 3 · revisar 2027-01-03
 - [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 2 · revisar 2026-12-25
 - [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 2 · revisar 2026-12-10
 - [ ] service (SÂR-vis) = culto (de igreja), também serviço · ⚠️ cult = seita · ex.: The service is at 7. · aprendida 2026-12-02 ×3 · caixa 1 · revisar 2026-12-24

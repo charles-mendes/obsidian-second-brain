@@ -42,11 +42,11 @@ Atualizado em 2026-12-27 pelo `/english-drill` (script `constancia.mjs`). Não e
 
 ![[Constância - Calendário.svg]]
 
-**44 sessões em 16 dias** no último ano (quanto mais escuro, mais sessões no dia).
+**45 sessões em 16 dias** no último ano (quanto mais escuro, mais sessões no dia).
 
 | Semana | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |---|---|---|---|---|---|---|---|
-| 1 (21/12) | ✅×4 | ✅×3 | ✅×3 | ❌ | ❌ | ❌ | ✅×2 |
+| 1 (21/12) | ✅×4 | ✅×3 | ✅×3 | ❌ | ❌ | ❌ | ✅×3 |
 | 2 (28/12) | · | · | · | · | · | · | · |
 | 3 (04/01) | · | · | · | · | · | · | · |
 | 4 (11/01) | · | · | · | · | · | · | · |

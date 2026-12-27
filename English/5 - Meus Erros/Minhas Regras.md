@@ -35,6 +35,9 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
   - ✍️ Minha frase: I got home at 7 pm. (você escreveu "I arrive at 7 pm in home"; corrigida)
 
 ## Padrão 9 — -s da 3ª pessoa
+- 2026-12-27 · ❌ My sister didn't knows the answer → ✅ My sister doesn't know the answer
+  - 🧠 Minha regra: depois de doesn't ou didn't o próximo verbo tem que ser base infinitive.
+  - ✍️ Minha frase: My family doesn't like bikes.
 - 2026-12-22 · ❌ She always if worry before the test → ✅ She always worries before the test
   - 🧠 Minha regra: com she no presente o verbo leva -s; worry termina em consoante + y, então vira -ies, como study → studies.
   - ✍️ Minha frase: My sister always studies for tests, but yesterday she didn't worry about the test. (corrigida)
