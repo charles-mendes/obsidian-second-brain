@@ -16,3 +16,11 @@ English/2 - Aulas da Professora/Vídeos das Aulas/
 # English Hub (chat local): histórico e sessão ficam só no PC
 English/App/.chat/
 English/Dashboard/dados.json
+
+# Vídeos do modo video (/english-drill video): áudio baixado é só para estudo pessoal
+English/6 - Prática/Vídeos/**/*.mp3
+English/6 - Prática/Vídeos/**/*.m4a
+English/6 - Prática/Vídeos/**/*.webm
+English/6 - Prática/Vídeos/**/*.json
+English/4 - Vocabulário/Anki Vídeos/*.apkg
+English/4 - Vocabulário/Anki Vídeos/.midia/

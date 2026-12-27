@@ -28,6 +28,7 @@ const F_SESSAO = path.join(DIR_ESTADO, 'sessao.json');
 const F_HIST = path.join(DIR_ESTADO, 'historico.json');
 const DIR_TMP = path.join(DIR_ESTADO, 'tmp');
 const DIR_ESCUTA = path.join(raiz, 'English', '6 - Prática', 'Escuta');
+const DIR_VIDEOS = path.join(raiz, 'English', '6 - Prática', 'Vídeos'); // modo video: partes cortadas do YouTube, mesmo formato do escuta
 const SEGREDO = crypto.randomBytes(24).toString('hex'); // só os scripts da skill (fala.py/escuta.py) o recebem, por variável de ambiente
 fs.mkdirSync(DIR_TMP, { recursive: true });
 
@@ -52,10 +53,10 @@ const FERRAMENTAS = ['Read', 'Edit', 'Write', 'Glob', 'Grep', 'Skill', 'Bash(nod
 const PY_VENV = path.join(process.env.LOCALAPPDATA || '', 'english-drill', 'venv', 'Scripts', 'python.exe').replace(/\\/g, '/');
 const SCRIPTS = path.join(raiz, '.claude', 'skills', 'english-drill', 'scripts').replace(/\\/g, '/');
 const SISTEMA = 'Rodando scripts Python: NÃO use $VARIÁVEL, $(...) nem redirecionamento (2>/dev/null) no comando Bash, pois isso exige aprovação que este app não pode dar. Use SEMPRE o comando simples com caminhos literais, por exemplo: ' +
-  `"${PY_VENV}" "${SCRIPTS}/fala.py" --esperado "texto" (o mesmo vale para escuta.py e os outros scripts). ` +
+  `"${PY_VENV}" "${SCRIPTS}/fala.py" --esperado "texto" (o mesmo vale para escuta.py, video.py e os outros scripts). ` +
   'Você está rodando dentro do app web "English Hub" (chat). O aluno responde pela caixa de texto do navegador e vê o seu texto em Markdown. ' +
   'Siga a skill english-drill normalmente (uma questão por vez, ciclo do erro, gravar no Caderno, rodar os scripts do fim de sessão). ' +
-  'Não use a ferramenta de perguntas interativas; pergunte no próprio texto. Nos modos fala e escuta os scripts NÃO abrem janelas do Windows: o painel de gravação/áudio aparece aqui no próprio app, embaixo da tela. Em TODA pausa entre blocos (☕), além da frase da pausa, escreva numa linha só, entre linhas em branco, o marcador [[pausa:5]]: o app mostra aí um temporizador com o botão "Começar a contar", que conta até 5 minutos. Onde a skill diz "janela", diga "painel" (ex.: "🎙️ Vai aparecer um painel aqui embaixo. Leia o texto em voz alta e clique em Parar."). Avise antes, como a skill manda.';
+  'Não use a ferramenta de perguntas interativas; pergunte no próprio texto. Nos modos fala, escuta e video os scripts NÃO abrem janelas do Windows: o painel de gravação/áudio aparece aqui no próprio app, embaixo da tela. Em TODA pausa entre blocos (☕), além da frase da pausa, escreva numa linha só, entre linhas em branco, o marcador [[pausa:5]]: o app mostra aí um temporizador com o botão "Começar a contar", que conta até 5 minutos. Onde a skill diz "janela", diga "painel" (ex.: "🎙️ Vai aparecer um painel aqui embaixo. Leia o texto em voz alta e clique em Parar."). Avise antes, como a skill manda.';
 
 // ── turno do Claude ──
 let ocupado = null; // { child, abortado }
@@ -120,7 +121,7 @@ function atualizaPainel() {
 let atual = null;                 // função que envia eventos ao navegador, enquanto há um turno aberto
 const midias = new Map();         // id -> { tipo, resolve?, resultado? }
 const novoId = () => crypto.randomBytes(8).toString('hex');
-const naEscuta = (rel, ext) => { const p = path.resolve(raiz, String(rel || '')); return p.startsWith(DIR_ESCUTA + path.sep) && p.endsWith(ext) ? p : null; };
+const naEscuta = (rel, ext) => { const p = path.resolve(raiz, String(rel || '')); return [DIR_ESCUTA, DIR_VIDEOS].some((d) => p.startsWith(d + path.sep)) && p.endsWith(ext) ? p : null; };
 const urlAudio = (p) => '/api/audio?f=' + encodeURIComponent(path.relative(raiz, p).split(path.sep).join('/'));
 function cancelaMidias(soTurno) {
   for (const [id, m] of midias) if (m.resolve || !soTurno) { if (m.resolve) m.resolve({ cancelado: true }); midias.delete(id); if (atual) atual({ t: 'midia_fim', id }); }
@@ -156,7 +157,7 @@ async function interno(req, res, u) {
     const espera = new Promise((resolve) => { midias.set(id, { tipo: 'frase', resolve }); setTimeout(() => resolve({ terminou: false }), (max + 30) * 1000).unref(); });
     let fechou = false; res.on('close', () => { if (!fechou && midias.has(id)) { midias.delete(id); atual && atual({ t: 'midia_fim', id }); } });
     atual({ ...ev, max });
-    const r = await espera; fechou = true; midias.delete(id); atual && atual({ t: 'midia_fim', id });
+    const r = await espera; fechou = true; midias.delete(id); atual && atual({ t: 'midia_fim', id, terminou: !!r.terminou });
     return json(res, 200, r);
   }
   res.writeHead(404); res.end();
@@ -240,8 +241,8 @@ const server = http.createServer(async (req, res) => {
       const prompt = m ? `Use a skill english-drill agora${m[1] ? ` com os argumentos: ${m[1]}` : ' sem argumentos (plano do dia)'}.` : texto;
       res.writeHead(200, { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', connection: 'keep-alive' });
       const escreve = (o) => { if (!res.writableEnded) res.write(`data: ${JSON.stringify(o)}\n\n`); };
-      let pos = 0; const midiasTurno = [];   // áudios completos ficam no histórico, na posição do texto em que apareceram
-      const enviar = (o) => { if (o.t === 'texto') pos += o.v.length; else if (o.t === 'midia' && o.tipo === 'completo') midiasTurno.push({ tipo: o.tipo, titulo: o.titulo, normal: o.normal, lento: o.lento, pos }); escreve(o); };
+      let pos = 0; const midiasTurno = [], frasesAbertas = new Map();   // áudios completos e frases concluídas (✓ Pronto) ficam no histórico, na posição do texto em que apareceram
+      const enviar = (o) => { if (o.t === 'texto') pos += o.v.length; else if (o.t === 'midia' && o.tipo === 'completo') midiasTurno.push({ tipo: o.tipo, titulo: o.titulo, normal: o.normal, lento: o.lento, pos }); else if (o.t === 'midia' && o.tipo === 'frase') frasesAbertas.set(o.id, o); else if (o.t === 'midia_fim' && o.terminou && frasesAbertas.has(o.id)) { const f = frasesAbertas.get(o.id); midiasTurno.push({ tipo: 'frase', titulo: f.titulo, normal: f.normal, lento: f.lento, pos }); } escreve(o); };
       const hb = setInterval(() => enviar({ t: 'ping' }), 15000);
       atual = enviar; res.on('close', () => { if (atual === enviar) { cancelaMidias(true); atual = null; } });
       const final = await turno(prompt, enviar);

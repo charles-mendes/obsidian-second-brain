@@ -46,8 +46,8 @@ const isSep = (c) => c.every((x) => /^:?-+:?$/.test(x));
 const secoes = (txt) => { const o = {}; let k = '_'; o[k] = []; for (const l of txt.split('\n')) { const m = l.match(/^## (.+)/); if (m) { k = m[1].trim(); o[k] = []; } else o[k].push(l); } return o; };
 
 // ───────────── Histórico de sessões ─────────────
-const KINDS = ['dia', 'review', 'deck', 'escuta', 'texto', 'fala', 'conversa', 'diary', 'ditado', 'nivel', 'unit', 'mix', 'curto', 'semana', 'teste'];
-const GRUPO = { dia: 'Plano do dia', review: 'Revisão', curto: 'Revisão', mix: 'Tópicos', 'tópico': 'Tópicos', semana: 'Tópicos', teste: 'Teste mensal', unit: 'Livro', nivel: 'Livro', deck: 'Anki', escuta: 'Escuta', ditado: 'Escuta', texto: 'Leitura', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita' };
+const KINDS = ['dia', 'review', 'deck', 'escuta', 'video', 'texto', 'fala', 'conversa', 'diary', 'ditado', 'nivel', 'unit', 'mix', 'curto', 'semana', 'teste'];
+const GRUPO = { dia: 'Plano do dia', review: 'Revisão', curto: 'Revisão', mix: 'Tópicos', 'tópico': 'Tópicos', semana: 'Tópicos', teste: 'Teste mensal', unit: 'Livro', nivel: 'Livro', deck: 'Anki', escuta: 'Escuta', ditado: 'Escuta', video: 'Vídeo', texto: 'Leitura', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita' };
 const RUIDO = /^(parou|\d+ª|continuação|bloco|tema|com texto|fim)/i;
 function classifica(raw) {
   const first = raw.split(/[\s(]/)[0].toLowerCase();
@@ -195,10 +195,10 @@ for (const s of valid) { const g = (porGrupo[s.grupo] ||= { grupo: s.grupo, sess
 const porTopico = {};
 for (const s of valid) { const t = s.kind === 'tópico' || s.kind === 'dia' || s.kind === 'unit' || s.kind === 'mix' ? s.topic : ''; if (!t) continue; const g = (porTopico[t] ||= { topico: t, sessoes: 0, ac: 0, total: 0 }); g.sessoes++; g.ac += s.ac; g.total += s.total; }
 // Acerto por grupo (em vez de um percentual geral que mistura tudo): gramática, leitura, escuta, fala, livro (+ escrita e Anki).
-const GRUPO_ACERTO = { dia: 'Gramática', review: 'Gramática', curto: 'Gramática', mix: 'Gramática', 'tópico': 'Gramática', semana: 'Gramática', unit: 'Livro', nivel: 'Livro', texto: 'Leitura', escuta: 'Escuta', ditado: 'Escuta', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita', deck: 'Anki' };
+const GRUPO_ACERTO = { dia: 'Gramática', review: 'Gramática', curto: 'Gramática', mix: 'Gramática', 'tópico': 'Gramática', semana: 'Gramática', unit: 'Livro', nivel: 'Livro', texto: 'Leitura', escuta: 'Escuta', ditado: 'Escuta', video: 'Vídeo', fala: 'Fala', conversa: 'Escrita', diary: 'Escrita', deck: 'Anki' };
 const acertoG = {};
 for (const s of valid) { const g = (acertoG[GRUPO_ACERTO[s.kind] || 'Gramática'] ||= { sessoes: 0, ac: 0, total: 0 }); g.sessoes++; g.ac += s.ac; g.total += s.total; }
-const acertoPorGrupo = ['Gramática', 'Leitura', 'Escuta', 'Fala', 'Livro', 'Escrita', 'Anki'].filter((g) => acertoG[g]).map((g) => ({ grupo: g, ...acertoG[g], pct: pct(acertoG[g].ac, acertoG[g].total) }));
+const acertoPorGrupo = ['Gramática', 'Leitura', 'Escuta', 'Vídeo', 'Fala', 'Livro', 'Escrita', 'Anki'].filter((g) => acertoG[g]).map((g) => ({ grupo: g, ...acertoG[g], pct: pct(acertoG[g].ac, acertoG[g].total) }));
 const testes = sessoes.filter((s) => s.kind === 'teste' && s.total > 0).map((s) => ({ data: s.data, rotulo: s.raw, ac: s.ac, total: s.total, pct: pct(s.ac, s.total) }));
 const topicos = Object.values(porTopico).map((t) => ({ ...t, pct: pct(t.ac, t.total) })).sort((a, b) => b.total - a.total);
 const nivelMedio = skills.length ? soma(skills, (s) => s.nivel) / skills.length : 0;
@@ -318,8 +318,14 @@ const falaWav = lsDir(dirE('6 - Prática', 'Fala')).filter((x) => x.endsWith('.w
 for (const f of falaWav) materiais.push({ cat: 'Prática', titulo: 'Gravação de fala', det: f, data: (f.match(/^(\d{4}-\d\d-\d\d)/) || [])[1] || '', link: '' });
 const escutaDirs = lsDir(dirE('6 - Prática', 'Escuta')).filter((x) => fs.existsSync(path.join(dirE('6 - Prática', 'Escuta'), x)) && fs.statSync(path.join(dirE('6 - Prática', 'Escuta'), x)).isDirectory());
 for (const d of escutaDirs) materiais.push({ cat: 'Prática', titulo: 'Áudio de escuta: ' + d.replace(/^\d{4}-\d\d-\d\d_/, ''), det: 'Áudio e ditado gerados pela skill.', data: (d.match(/^(\d{4}-\d\d-\d\d)/) || [])[1] || '', link: '' });
+// Modo video: um item por vídeo estudado (partes já preparadas) e o baralho "Videos Dev" do Anki (palavras que o aluno não entendeu).
+const dirVideos = dirE('6 - Prática', 'Vídeos');
+const videosDev = lsDir(dirVideos).filter((x) => fs.existsSync(path.join(dirVideos, x, 'video.json')));
+for (const d of videosDev) { let v = {}; try { v = JSON.parse(fs.readFileSync(path.join(dirVideos, d, 'video.json'), 'utf8')); } catch {} const partes = lsDir(path.join(dirVideos, d)).filter((x) => /^parte-\d+$/.test(x)).length; materiais.push({ cat: 'Prática', titulo: 'Vídeo de dev: ' + (v.titulo || d), det: `${v.canal || ''} · ${partes} parte(s) preparada(s) para ditado`, data: '', link: v.id ? 'https://www.youtube.com/watch?v=' + v.id : '' }); }
+const palavrasVideo = ler(path.join(ing, '4 - Vocabulário', 'Anki Vídeos', 'palavras-videos.tsv')).split(/\r?\n/).slice(1).filter((l) => l.trim()).length;
+if (palavrasVideo) materiais.push({ cat: 'Deck Anki', titulo: 'Videos Dev', det: `${palavrasVideo} palavras novas dos vídeos (importe Videos Dev.apkg no Anki)`, data: '', link: '' });
 for (const f of lsDir(dirE('6 - Prática')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Prática', titulo: f.replace(/\.md$/, ''), det: 'Nota de prática.', data: '', link: '' });
-const pratica = { fala: falaWav.length, escuta: escutaDirs.length, videos: materiais.filter((m) => m.cat === 'Vídeo').length, apostilas: materiais.filter((m) => m.cat === 'Apostila').length, ppt: materiais.filter((m) => m.cat === 'Aula PPT').length };
+const pratica = { fala: falaWav.length, escuta: escutaDirs.length, videosDev: videosDev.length, palavrasVideo, videos: materiais.filter((m) => m.cat === 'Vídeo').length, apostilas: materiais.filter((m) => m.cat === 'Apostila').length, ppt: materiais.filter((m) => m.cat === 'Aula PPT').length };
 
 // ───────────── Saída ─────────────
 const data = {

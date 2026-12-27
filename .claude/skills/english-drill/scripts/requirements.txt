@@ -4,3 +4,4 @@ numpy
 soundfile
 faster-whisper
 yt-dlp
+genanki

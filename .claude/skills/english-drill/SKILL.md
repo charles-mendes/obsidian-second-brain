@@ -8,6 +8,7 @@ description: >-
   Leitura com perguntas: "texto", "leitura", "ler um texto", "reading", "interpretação de texto".
   Fala com microfone: "fala", "falar", "treinar a fala", "speaking", "gravar", "pronúncia".
   Escuta com áudio: "escuta", "listening", "ouvir", "ditado", "dictation", "podcast", "6 minute english", "VOA".
+  Vídeos do YouTube sobre a vida de dev, ditado com vídeo: "vídeo", "video", "youtube", "estudar com vídeos", "vida de dev".
   Cansaço durante o estudo de inglês: "estou cansado", "quero parar".
   Livro da professora (Essential Grammar in Use): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila", "progresso", "corrigir meus exercícios".
   Anki: "deck", "meus decks", "cartas difíceis".
@@ -16,7 +17,7 @@ description: >-
   Ou quando citar um tópico de gramática inglesa (passado, irregulares, do/does/did, artigos, to be, plural, preposições, phrasal verbs, continuous, futuro, perguntas, comparativos, pronomes, present perfect, modais, there is, passiva, discurso indireto, advérbios, if).
   Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[(vazio = plano do dia) | curto | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | teste | deck [nome] | mix | review | diary | conversa | texto [tópico] | fala [tópico] | escuta [tópico] | ditado [tópico] | treino [livro] [blocos de N min]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
+argument-hint: "[(vazio = plano do dia) | curto | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | teste | deck [nome] | mix | review | diary | conversa | texto [tópico] | fala [tópico] | escuta [tópico] | ditado [tópico] | video [canal ou título] | treino [livro] [blocos de N min]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
@@ -33,6 +34,7 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro**; o
 | `curto` · `semana <tópico>` · `mix` · `review` | sessão curta (7 questões) · troca o tópico da semana · 40% caderno + 60% novas · só itens vencidos | 1b · 1b · 1 · 5 |
 | `<tópico>` (aceite nomes em português: "artigos", "modais", "passado"…) | questões de um tópico | seção 2 |
 | `conversa` · `diary` · `texto` | responder perguntas · escrever 3-5 frases · ler com 3 perguntas | `references/modos/<modo>.md` |
+| `video` | ditado com vídeos do YouTube sobre a vida de dev (áudio frase por frase; palavra nova vai para o Anki) | `references/modos/video.md` |
 | `fala` · `escuta` / `ditado` | microfone · áudio gerado (URL, "6 minute english" ou "VOA": ainda indisponível, ofereça `escuta`) | `references/modos/fala.md` · `escuta.md` |
 | `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`, `treino livro` | livro da professora (Essential Grammar in Use) | `references/modos/livro.md` |
 | `deck [nome]` | cartas difíceis do Anki | `references/modos/decks.md` |
