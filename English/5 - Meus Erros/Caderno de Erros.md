@@ -60,6 +60,7 @@ Plano do dia: 2026-12-23 · revisão ✅ · escuta ✅ · escrita ✅
 | 2026-12-23 | escuta (do-does-did, 3 frases, média de 1,7 repetições, 0/3 de 1ª) | 0 | 6 |
 | 2026-12-23 | conversa (leve, 3 perguntas) | 1 | 3 |
 | 2026-12-27 | texto (do-does-did, interrompido no aquecimento) | 0 | 1 |
+| 2026-12-27 | video (phillip che: Week in the Life of an Amazon SWE in NYC, parte 1/13, 10 frases, 0 de 1ª, 0 palavras novas) | 2 | 8 |
 
 ## Erros para revisar
 
@@ -197,6 +198,9 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #escuta · it · **escuta** — ❌ ouvi in → ✅ era it — 💡 it é palavra fraca, soa ít curto (2026-12-23) · fila
 - [ ] #escuta · on it · **escuta** — ❌ ouvi all want → ✅ era on it — 💡 on it soa colado: ón-ít (2026-12-23) · fila
 - [ ] #p10 · doesn't · **do-does-did** — ❌ My brother works on Saturdays, so he went to church → ✅ My brother works on Saturdays, so he doesn't go to church — 💡 rotina (on Saturdays) = presente; not + he = doesn't + verbo base (2026-12-27) · fila
+- [ ] #escuta · based in · **escuta** — ❌ ouvi "space is" → ✅ based in (BÊIST in) — 💡 o -ed de based soa /t/ e gruda no in: bêis-tin (2026-12-27) · fila
+- [ ] #escuta · want · **escuta** — ❌ ouvi "one more details" → ✅ You guys want more details (uânt) — 💡 want e one soam parecidos; o t de want quase some antes de more; one more details não fecha (one + singular) (2026-12-27) · fila
+- [ ] #escuta · linked · **escuta** — ❌ ouvi "I have a link than" → ✅ I'll have it linked in (LÍNKT in) — 💡 I'll é curtinho; -ed de linked soa /t/ e gruda no in (2026-12-27) · fila
 
 ## Pronúncia
 

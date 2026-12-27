@@ -9,7 +9,7 @@ Canal **phillip che** (engenheiro de software na Amazon, fala calma, muitas paus
 
 | Status | Vídeo | Min | Velocidade |
 |---|---|---|---|
-| ⬜ | [Week in the Life of an Amazon Software Engineer in NYC](https://www.youtube.com/watch?v=11tLnpHhsVo) | 9 | 140 |
+| 🔄 parte 1/13 | [Week in the Life of an Amazon Software Engineer in NYC](https://www.youtube.com/watch?v=11tLnpHhsVo) | 9 | 140 |
 | ⬜ | [What I Spend in a Week in Seattle as a Software Engineer](https://www.youtube.com/watch?v=iGGwGRJFHcY) | 17 | 144 |
 | ⬜ | [Day in the Life of an Amazon Software Engineer in NYC](https://www.youtube.com/watch?v=gGf98KB5t9U) | 12 | — |
 | ⬜ | [My Last Day in Seattle as a Software Engineer](https://www.youtube.com/watch?v=0WT6gAB1Q7M) | 11 | — |
