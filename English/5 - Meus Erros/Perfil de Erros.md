@@ -10,7 +10,7 @@ Mantido pela skill /english-drill. Ela **lê** este arquivo no início de cada s
 As contagens são recalculadas a partir das tags (#p1, #p2…) do [[Caderno de Erros]].
 Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
-Última atualização: 2026-12-23
+Última atualização: 2026-12-27
 
 ## Padrões
 
@@ -20,7 +20,7 @@ Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 | 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 46 | 13 |
 | 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** · *Usually Marta **order*** | 34 | 12 |
 | 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 34 | 12 |
-| 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** · *last Friday she **orderer*** · *Today I **wake** up at 7 am* | 27 | 11 |
+| 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** · *last Friday she **orderer*** · *Today I **wake** up at 7 am* | 28 | 12 |
 | 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 14 | 9 |
 | 1 | **Volta pro presente no 2º verbo** depois de *and / but / so* | *paid the bill and **leave** home* · *found a blueprint and **building*** · *A player **shoot** me and **get** my loot* (sabia "shot" no teste!) | 18 | 8 |
 | 3 | **Confunde verbos irregulares parecidos** | *thought x took* · *got (recebi) x paid (paguei)* · *get (pegou) x took* | 10 | 4 |

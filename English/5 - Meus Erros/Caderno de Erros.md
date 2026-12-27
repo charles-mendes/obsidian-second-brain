@@ -59,6 +59,7 @@ Plano do dia: 2026-12-23 · revisão ✅ · escuta ✅ · escrita ✅
 | 2026-12-23 | dia (do-does-did) | 2 | 7 |
 | 2026-12-23 | escuta (do-does-did, 3 frases, média de 1,7 repetições, 0/3 de 1ª) | 0 | 6 |
 | 2026-12-23 | conversa (leve, 3 perguntas) | 1 | 3 |
+| 2026-12-27 | texto (do-does-did, interrompido no aquecimento) | 0 | 1 |
 
 ## Erros para revisar
 
@@ -195,6 +196,7 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #escuta · opened · **escuta** — ❌ ouvi open → ✅ era opened — 💡 o -ed soa d rápido depois de n (2026-12-23) · fila
 - [ ] #escuta · it · **escuta** — ❌ ouvi in → ✅ era it — 💡 it é palavra fraca, soa ít curto (2026-12-23) · fila
 - [ ] #escuta · on it · **escuta** — ❌ ouvi all want → ✅ era on it — 💡 on it soa colado: ón-ít (2026-12-23) · fila
+- [ ] #p10 · doesn't · **do-does-did** — ❌ My brother works on Saturdays, so he went to church → ✅ My brother works on Saturdays, so he doesn't go to church — 💡 rotina (on Saturdays) = presente; not + he = doesn't + verbo base (2026-12-27) · fila
 
 ## Pronúncia
 

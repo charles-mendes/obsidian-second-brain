@@ -23,7 +23,7 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 46 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 12 | 0 | 34 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 12 | 0 | 34 |
-| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 11 | 0 | 27 |
+| [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 12 | 0 | 28 |
 | [[#Padrão 5 — Palavras parecidas]] | 9 | 0 | 14 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 8 | 0 | 18 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
@@ -354,6 +354,7 @@ Treinar: `/english-drill present-past`, `/english-drill continuous`
 - 🔄 ❌ she went the church on Sundays → ✅ she goes to church on Sundays — 💡 on Sundays = aos domingos = rotina = presente; he/she → goes · *present-past* · desde 2026-12-08 · na fila
 - 🔄 ❌ I can't sleep yesterday → ✅ I couldn't sleep yesterday — 💡 passado de can = could; não consegui = couldn't · *modals* · desde 2026-12-08 · na fila
 - 🔄 ❌ open box slowly → ✅ opened the box slowly — 💡 história no passado: o verbo também (open → opened) · *present-past* · desde 2026-12-23 · na fila
+- 🔄 ❌ My brother works on Saturdays, so he went to church → ✅ My brother works on Saturdays, so he doesn't go to church — 💡 rotina (on Saturdays) = presente; not + he = doesn't + verbo base · *do-does-did* · desde 2026-12-27 · na fila
 <!-- /erros:p10 -->
 
 ---
