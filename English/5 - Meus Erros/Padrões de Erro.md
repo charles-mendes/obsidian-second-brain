@@ -21,8 +21,8 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 |---|---|---|---|
 | [[#Padrão 8 — Calcos do português]] | 39 | 0 | 57 |
 | [[#Padrão 11 — Verbo depois de to, do, did, will fora da forma base]] | 13 | 0 | 46 |
-| [[#Padrão 4 — Preposição com lugar e movimento]] | 12 | 0 | 34 |
 | [[#Padrão 9 — -s da 3ª pessoa]] | 12 | 0 | 34 |
+| [[#Padrão 4 — Preposição com lugar e movimento]] | 12 | 0 | 34 |
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 12 | 0 | 28 |
 | [[#Padrão 5 — Palavras parecidas]] | 9 | 0 | 14 |
 | [[#Padrão 1 — Volta pro presente no 2º verbo]] | 8 | 0 | 18 |

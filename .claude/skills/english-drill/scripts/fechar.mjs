@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Fechamento da sessão da skill /english-drill: roda os scripts na ordem certa e mostra um resumo curto.
 // Uso (a partir da raiz do repositório):  node --no-warnings .claude/skills/english-drill/scripts/fechar.mjs [--octogono]
-// Ordem: caderno (repõe a lista ativa e recalcula o Perfil) → padrões → mapa mental → octógono (só com --octogono)
+// Ordem: caderno (repõe a lista ativa e recalcula o Perfil) → padrões → perfil de escuta → mapa mental → octógono (só com --octogono)
 //        → constância → dashboard.
 // Um passo que falha não para os outros: todos leem os arquivos já salvos e não dependem da saída um do outro.
 // (Se o "caderno" falhar, os números dos demais podem estar um pouco defasados; o aviso diz isso.)
@@ -16,6 +16,7 @@ const passos = [
   { nome: 'caderno', cmd: node('caderno.mjs', 'fim') },
   // caminho relativo à raiz, com barras normais: o perl do Git no Windows não resolve o FindBin com o caminho absoluto
   { nome: 'padrões', cmd: ['perl', [path.relative(raiz, path.join(aqui, 'padroes.pl')).split(path.sep).join('/')]] },
+  { nome: 'perfil de escuta', cmd: node('escuta-perfil.mjs') },
   { nome: 'mapa', cmd: node('mapa.mjs') },
   ...(process.argv.includes('--octogono') ? [{ nome: 'octógono', cmd: node('octogono.mjs') }] : []),
   { nome: 'constância', cmd: node('constancia.mjs') },

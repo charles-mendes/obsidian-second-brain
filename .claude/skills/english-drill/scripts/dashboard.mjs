@@ -217,6 +217,10 @@ const tendencia = ultimos.length >= 6 ? Math.round(med(ultimos.slice(-3).map((d)
 const melhorar = [], bons = [], proximos = [];
 [...padroes].sort((a, b) => b.abertos - a.abertos).slice(0, 4).filter((p) => p.abertos > 0).forEach((p) =>
   melhorar.push({ t: `#${p.n} ${p.curto}`, d: `${p.abertos} erros abertos de ${p.vezes}. Ex.: ${p.exemplos.join(' · ')}`, tag: 'Padrão de erro', nivel: p.abertos >= 10 ? 'alto' : 'medio' }));
+// Perfil de Escuta: os 2 sons que mais falham no ouvido (tabela "Causas" do Perfil de Escuta.md, gerado pelo escuta-perfil.mjs)
+const perfilEscuta = ler(path.join(ing, '5 - Meus Erros', 'Perfil de Escuta.md')).split(/\r?\n/).map((l) => l.match(/^\| E\d \| \[\[#(.+?)\]\] \| (\d+) \| (\d+|✅ 0) \| (\d+) \|$/)).filter(Boolean)
+  .map((m) => ({ causa: m[1], vezes: +m[2], abertos: m[3] === '✅ 0' ? 0 : +m[3] }));
+perfilEscuta.filter((c) => c.abertos >= 2).slice(0, 2).forEach((c) => melhorar.push({ t: `Escuta: ${c.causa}`, d: `${c.abertos} erros abertos de ${c.vezes}. Detalhes e exemplos no Perfil de Escuta.`, tag: 'Escuta', nivel: c.abertos >= 5 ? 'alto' : 'medio' }));
 if (vencidos.length) melhorar.push({ t: `${vencidos.length} itens de revisão vencidos`, d: 'Revisões em atraso enfraquecem a memória. Rode /english-drill review ou o plano do dia.', tag: 'Revisão', nivel: vencidos.length > 8 ? 'alto' : 'medio' });
 const naoMedidas = skills.filter((s) => /estimad/i.test(s.origem));
 if (naoMedidas.length) melhorar.push({ t: `${naoMedidas.length} habilidades ainda não medidas`, d: `${naoMedidas.map((s) => s.nome).join(', ')}. Faça escuta, fala e conversa por voz para medir de verdade.`, tag: 'Medição', nivel: 'medio' });

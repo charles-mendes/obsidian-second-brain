@@ -28,7 +28,7 @@ O aluno ouve um vídeo do YouTube sobre a vida de dev **frase por frase, na orde
       - **Sim** → próxima frase.
       - **Não, palavra X** → `📘 Palavra nova`: significado **no contexto da frase**, pronúncia aproximada, 1 exemplo curto (não é frase do vídeo) e grave no Anki (abaixo). Aceite várias palavras. Se ele só pedir a pronúncia, **não** vai para o Anki.
    - Frase que ele **escreveu certa mas diz que não entendeu**: só o sentido falhou → explique o trecho (gíria, phrasal verb) e mande a expressão inteira para o Anki (`oncall`, `take PTO`).
-   - Frase escrita **errada mas ele entendeu o sentido**: é erro de escuta (finais, contração, palavras grudadas, palavra fraca). Explique por que soa assim e grave no Caderno como `#escuta` (seção "Classificar" do `escuta.md`).
+   - Frase escrita **errada mas ele entendeu o sentido**: é erro de escuta (finais, contração, palavras grudadas, palavra fraca). Explique por que soa assim e grave no Caderno como `#escuta` **com a tag de causa** `#e1` a `#e5` (seção "Classificar" do `escuta.md`). No evento do `caderno.mjs`: `"tags":["escuta","e3"]`.
    - **O áudio pode vir com pedaço de outra frase** (fim da anterior ou começo da seguinte, por causa do corte). Se o que ele ouviu bate com um pedaço de fora, diga `✂️ O corte veio sujo` e **não conte** como erro. Frase muito curta (≤ 4 palavras) costuma ser pedaço de uma frase maior: avise antes.
    - **A transcrição é automática** (Whisper) e pode errar. Se a versão dele soar mais certa, diga `🤖 A transcrição pode estar errada aqui`, **não conte** como erro e não grave no Caderno.
    - 0.8x e repetições valem como no `escuta`: certa ouvindo ≤ 2 vezes e sem 0.8x = ✅; senão ✅ `(precisou repetir)`.

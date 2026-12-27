@@ -99,10 +99,10 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #som · did you · **pronúncia** — ❌ falei "did" e "you" separados e fortes (ou emendei sem pausa e o did sumiu) → ✅ did you (DÍD-jâ), uma palavra só — 💡 d + y vira "dj"; you vira jâ fraco; micropausa depois da frase anterior (2026-12-22) · fila
 - [ ] #p8 · well · **adverbs** — ❌ cook very good / cooking very good → ✅ cook very well / cook very well — 💡 depois de um verbo = advérbio well; good é adjetivo (a good cook) (2026-12-07) ×2 · fila
 - [ ] #p13 #p9 · likes · **do-does-did** — ❌ he is like tea → ✅ he likes tea / he drinks tea — 💡 is/am/are não junta com verbo de ação; he/she + presente = verbo com -s (2026-12-21) · fila
-- [ ] #escuta · does · **escuta** — ❌ ouvi "this feel better" → ✅ Does he feel better today? (dâz-í) — 💡 does he é fraco e emendado, o h de he quase some; verbo base depois (2026-12-21) · fila
-- [ ] #escuta · stayed · **escuta** — ❌ ouvi "this stay that home because watch" → ✅ He stayed at home and watched a movie (stêid / uótcht) — 💡 -ed final soa /d/ ou /t/ leve; at (ât), and (ân) e a (â) são fracos (2026-12-21) · fila
-- [ ] #escuta · call · **escuta** — ❌ ouvi "cool" → ✅ call (kól) — 💡 call tem ó aberto; cool é kúul (2026-12-21) · fila
-- [ ] #escuta · go to · **escuta** — ❌ ouvi "didn't to work" → ✅ didn't go to work (gôu-tâ) — 💡 go curto + to fraco emendados; depois de didn't vem verbo base (2026-12-21) · fila
+- [ ] #escuta #e3 · does · **escuta** — ❌ ouvi "this feel better" → ✅ Does he feel better today? (dâz-í) — 💡 does he é fraco e emendado, o h de he quase some; verbo base depois (2026-12-21) · fila
+- [ ] #escuta #e1 · stayed · **escuta** — ❌ ouvi "this stay that home because watch" → ✅ He stayed at home and watched a movie (stêid / uótcht) — 💡 -ed final soa /d/ ou /t/ leve; at (ât), and (ân) e a (â) são fracos (2026-12-21) · fila
+- [ ] #escuta #e5 · call · **escuta** — ❌ ouvi "cool" → ✅ call (kól) — 💡 call tem ó aberto; cool é kúul (2026-12-21) · fila
+- [ ] #escuta #e3 · go to · **escuta** — ❌ ouvi "didn't to work" → ✅ didn't go to work (gôu-tâ) — 💡 go curto + to fraco emendados; depois de didn't vem verbo base (2026-12-21) · fila
 - [ ] #p11 · work · **modals** — ❌ My wife has to works / because I had to worked late → ✅ My wife has to work / because I had to work late — 💡 o -s vai no has e o passado no had; depois de to o verbo fica na base (2026-12-01) ×2 · fila
 - [ ] #p8 · have to · **modals** — ❌ I have that work tomorrow / I have that paid the lunch → ✅ I have to work tomorrow / I have to pay for lunch — 💡 "tenho que" = have to (não "have that"); he/she → has to; depois de to, verbo base; negativa don't have to = não precisa (2026-12-06) ×2 · fila
 - [ ] #p9 #p11 · want · **verb-patterns** — ❌ they want go / My daughter want be → ✅ they want to go / My daughter wants to be a doctor — 💡 want + to + verbo base; he/she → wants (visto em aula) (2026-12-03) ×2 · fila
@@ -194,13 +194,13 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p8 · last sunday · **naturalidade** — ❌ In the Last Sunday → ✅ Last Sunday — 💡 last Sunday sem in nem the (2026-12-23) · fila
 - [ ] #p10 · open · **present-past** — ❌ open box slowly → ✅ opened the box slowly — 💡 história no passado: o verbo também (open → opened) (2026-12-23) · fila
 - [ ] #p4 · come · **preposições** — ❌ come in to church → ✅ Come to the church — 💡 come to um lugar; come in = entrar (2026-12-23) · fila
-- [ ] #escuta · opened · **escuta** — ❌ ouvi open → ✅ era opened — 💡 o -ed soa d rápido depois de n (2026-12-23) · fila
-- [ ] #escuta · it · **escuta** — ❌ ouvi in → ✅ era it — 💡 it é palavra fraca, soa ít curto (2026-12-23) · fila
-- [ ] #escuta · on it · **escuta** — ❌ ouvi all want → ✅ era on it — 💡 on it soa colado: ón-ít (2026-12-23) · fila
+- [ ] #escuta #e1 · opened · **escuta** — ❌ ouvi open → ✅ era opened — 💡 o -ed soa d rápido depois de n (2026-12-23) · fila
+- [ ] #escuta #e2 · it · **escuta** — ❌ ouvi in → ✅ era it — 💡 it é palavra fraca, soa ít curto (2026-12-23) · fila
+- [ ] #escuta #e3 · on it · **escuta** — ❌ ouvi all want → ✅ era on it — 💡 on it soa colado: ón-ít (2026-12-23) · fila
 - [ ] #p10 · doesn't · **do-does-did** — ❌ My brother works on Saturdays, so he went to church → ✅ My brother works on Saturdays, so he doesn't go to church — 💡 rotina (on Saturdays) = presente; not + he = doesn't + verbo base (2026-12-27) · fila
-- [ ] #escuta · based in · **escuta** — ❌ ouvi "space is" → ✅ based in (BÊIST in) — 💡 o -ed de based soa /t/ e gruda no in: bêis-tin (2026-12-27) · fila
-- [ ] #escuta · want · **escuta** — ❌ ouvi "one more details" → ✅ You guys want more details (uânt) — 💡 want e one soam parecidos; o t de want quase some antes de more; one more details não fecha (one + singular) (2026-12-27) · fila
-- [ ] #escuta · linked · **escuta** — ❌ ouvi "I have a link than" → ✅ I'll have it linked in (LÍNKT in) — 💡 I'll é curtinho; -ed de linked soa /t/ e gruda no in (2026-12-27) · fila
+- [ ] #escuta #e1 #e3 · based in · **escuta** — ❌ ouvi "space is" → ✅ based in (BÊIST in) — 💡 o -ed de based soa /t/ e gruda no in: bêis-tin (2026-12-27) · fila
+- [ ] #escuta #e5 · want · **escuta** — ❌ ouvi "one more details" → ✅ You guys want more details (uânt) — 💡 want e one soam parecidos; o t de want quase some antes de more; one more details não fecha (one + singular) (2026-12-27) · fila
+- [ ] #escuta #e1 #e3 · linked · **escuta** — ❌ ouvi "I have a link than" → ✅ I'll have it linked in (LÍNKT in) — 💡 I'll é curtinho; -ed de linked soa /t/ e gruda no in (2026-12-27) · fila
 
 ## Pronúncia
 

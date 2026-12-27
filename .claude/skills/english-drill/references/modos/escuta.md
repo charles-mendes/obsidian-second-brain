@@ -57,6 +57,9 @@ EOF
 **`ditado [tópico]`** (~5 min): só o passo 3, com **5 frases novas** geradas de uma vez (sem palavras-chave nem perguntas).
 
 ### Classificar os erros do ditado
+Cada erro de escuta leva **uma tag de causa** (duas, se for claro) junto de `#escuta`. Elas alimentam o `Perfil de Escuta.md`:
+`#e1` final some (-ed, -s, plural) · `#e2` palavra fraca · `#e3` palavras coladas · `#e4` contração · `#e5` sons parecidos (*want x one*). Palavra desconhecida e ortografia **não** têm tag (vocabulário e ortografia, regras abaixo).
+
 - **Não ouviu o final**: *-ed* (*walked* → *walk*), *-s* (*he works* → *he work*), plural.
 - **Contração**: *I'd, he's, we'll, didn't*.
 - **Palavras grudadas**: *want to* ("uána"), *going to* ("gâna"), *did you* ("dídja"), *a lot of* ("â-LÓ-râv").
@@ -73,9 +76,9 @@ Em cada erro de escuta, explique **por que** soa assim, com a pronúncia aproxim
   - Erro de ortografia e palavra desconhecida não tiram o ✅.
 - **Caderno**: erro de escuta usa a tag `#escuta` e o tópico `escuta`, com as mesmas listas e caixas dos outros (seção 5). `#escuta` não entra no Perfil.
   ```
-  - [ ] #escuta · walked · **escuta** — ❌ ouvi "walk" → ✅ era "walked" (uókt) — 💡 o -ed soa /t/ depois de k (AAAA-MM-DD) · fila
+  - [ ] #escuta #e1 · walked · **escuta** — ❌ ouvi "walk" → ✅ era "walked" (uókt) — 💡 o -ed soa /t/ depois de k (AAAA-MM-DD) · fila
   ```
-- **Revisão** de um item `#escuta` (aquecimento, `review`, sessão curta, plano do dia): **ditado de uma frase nova** com o mesmo som (`gerar` com 1 frase e `tocar`). Pergunte antes de abrir a janela. Se não der (nuvem ou sem fone), pule sem mover a caixa.
+- **Revisão** de um item `#escuta` (aquecimento, `review`, sessão curta, plano do dia): **ditado de uma frase nova** com o mesmo som. Com **3 ou mais itens abertos** de uma causa no `Perfil de Escuta.md`, escolha frases cheias dessa causa (`gerar` com 1 frase e `tocar`). Pergunte antes de abrir a janela. Se não der (nuvem ou sem fone), pule sem mover a caixa.
 - **Histórico**: `escuta (<tópico>, <n> frases, média de <x> repetições, <k>/<n> de 1ª)` (no `ditado`, troque o começo para `ditado`). `<n>` = frases do ditado; `<x>` = média de `vezes_tocada`; `<k>` = frases certas ouvindo **1 vez** e sem 0.8x.
 
 ### Material
