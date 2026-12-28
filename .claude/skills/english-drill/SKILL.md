@@ -120,7 +120,7 @@ O aluno só chama a skill e **você decide**: **3 blocos de ~20 min**, com pausa
 
 | Bloco | Treina | O que fazer (~20 min) |
 |---|---|---|
-| 1. Revisão leve | começo leve + erros e tópico da semana | **começo leve** (~3 min, sem nota) → até 3 flashes → **6 a 8 questões**: ~4 do caderno (vencidos, mistura de padrões; 1 pode ser a checagem de 30 dias, seção 5) + 2 a 4 do tópico da semana, com a regra em 2 linhas. As questões saem do capítulo da História quando couber |
+| 1. Revisão leve | começo leve + erros e tópico da semana | **começo leve** (~3 min, sem nota) → até 3 flashes → **6 a 8 questões**: ~4 do caderno (vencidos, mistura de padrões; **1 de cada um dos 3 padrões com mais erros abertos** da tabela Resumo de `Padrões de Erro.md`, quando houver vencido neles; 1 pode ser a checagem de 30 dias, seção 5) + 2 a 4 do tópico da semana, com a regra em 2 linhas. As questões saem do capítulo da História quando couber |
 | 2. Entender | 👂 `escuta` **ou** 📖 `texto` | **~10 min de input fácil, sem nota**: o capítulo mais longo da História (~10 frases, quase todas as palavras conhecidas), lido (`texto`) ou ouvido (`escuta`). Depois **~10 min de atividade**: 2-3 perguntas sobre o capítulo e, na escuta, ditado de 2-3 frases (sobrando tempo, ditado dos itens `#escuta`) |
 | 3. Produzir | 🗣️ `fala` **ou** ✍️ escrita | `fala`: fluxo do modo · escrita: ~6 perguntas de `conversa` + 3 frases sobre o dia (como no `diary`). Com o tópico da semana no 5º dia ou mais, a atividade é a **missão da semana** |
 

@@ -226,6 +226,17 @@ const naoMedidas = skills.filter((s) => /estimad/i.test(s.origem));
 if (naoMedidas.length) melhorar.push({ t: `${naoMedidas.length} habilidades ainda não medidas`, d: `${naoMedidas.map((s) => s.nome).join(', ')}. Faça escuta, fala e conversa por voz para medir de verdade.`, tag: 'Medição', nivel: 'medio' });
 topicos.filter((t) => t.total >= 8 && t.pct !== null && t.pct < 60).slice(0, 2).forEach((t) => melhorar.push({ t: `Acerto baixo em ${t.topico}`, d: `${t.pct}% em ${t.total} questões (${t.sessoes} sessões).`, tag: 'Desempenho', nivel: 'medio' }));
 if (semDias !== null && semDias >= 2) melhorar.push({ t: `${semDias} dias sem estudar`, d: 'A versão mínima de 10 min já conta como dia cumprido.', tag: 'Constância', nivel: semDias >= 4 ? 'alto' : 'medio' });
+// Vídeos sem resumo (ou com o resumo ainda marcado como não escrito)
+{
+  const dirRes = path.join(ing, '6 - Prática', 'Resumos de Vídeos'), dirVid = path.join(ing, '6 - Prática', 'Vídeos');
+  const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const resumos = (() => { try { return fs.readdirSync(dirRes).filter((f) => !/Exemplo/i.test(f)).map((f) => ({ n: norm(f.replace(/[.]md$/, '')), pend: /Resumo ainda não escrito|⏳/.test(fs.readFileSync(path.join(dirRes, f), 'utf8')) })); } catch { return []; } })();
+  const pend = [];
+  try { for (const d of fs.readdirSync(dirVid)) { const j = path.join(dirVid, d, 'video.json'); if (!fs.existsSync(j)) continue; let t = ''; try { t = JSON.parse(fs.readFileSync(j, 'utf8')).titulo || ''; } catch {} if (!t) continue; const r = resumos.find((x) => x.n.includes(norm(t))); if (!r || r.pend) pend.push(t); } } catch { /* sem vídeos */ }
+  if (pend.length) melhorar.push({ t: `${pend.length} vídeo(s) sem resumo`, d: pend.join(' · '), tag: 'Vídeos', nivel: 'baixo' });
+}
+// Aquecimento: os 3 padrões com mais erros abertos puxam 1 questão cada no bloco 1 do plano
+const top3 = [...padroes].sort((a, b) => b.abertos - a.abertos).slice(0, 3).filter((p) => p.abertos > 0);
 const prior = unidades.filter((u) => u.status === 'prioridade').length;
 if (prior) melhorar.push({ t: `${prior} unidades do livro marcadas como prioridade`, d: 'Você errou no nivelamento: são as próximas a estudar.', tag: 'Livro', nivel: 'baixo' });
 
@@ -246,6 +257,7 @@ const faltam = (plano.data === hojeStr ? plano.blocos.filter((b) => !b.ok) : [])
 proximos.push(plano.data === hojeStr && !faltam.length && plano.blocos.length ? { t: 'Plano de hoje completo', d: 'Dia cumprido. Descanse ou faça um extra leve (deck ou conversa).' } : { t: 'Rodar o plano do dia', d: `/english-drill${faltam.length ? ` — faltam: ${faltam.map((b) => b.nome).join(', ')}` : ''}` });
 if (vencidos.length) proximos.push({ t: 'Limpar revisões vencidas', d: `${vencidos.length} itens + ${palavrasVenc} palavras com revisão vencida.` });
 if (topicoSemana[1]) proximos.push({ t: `Tópico da semana: ${topicoSemana[1]}`, d: topicoSemana[2] ? `Desde ${topicoSemana[2]}.` : '' });
+if (top3.length) proximos.push({ t: 'Aquecimento com seus 3 padrões mais fortes de erro', d: top3.map((p) => `#${p.n} ${p.curto} (${p.abertos})`).join(' · ') + '. O plano do dia puxa 1 questão de cada.' });
 if (naoMedidas.length) proximos.push({ t: 'Medir escuta e fala', d: 'Um bloco de escuta (ditado) e um de fala já dão evidência real para o octógono.' });
 
 // ───────────── Conteúdo do vault: mapa, regras, jornada, plano, materiais ─────────────
@@ -396,7 +408,7 @@ const data = {
   palavrasAll: palavras.map((p) => ({ ...p, venc: !p.conhecida && !!p.revisar && toDay(p.revisar) <= hoje })),
   mapa, regras, roteiro, rotina, principios, plano4, decks, notasVoc, materiais, pratica,
   unidades, unidadeAtual, nivelamento, aulas, topicoSemana: topicoSemana[1] || '', topicoDesde: topicoSemana[2] || '', plano,
-  insights: { melhorar: melhorar.slice(0, 7), bons: bons.slice(0, 7), proximos },
+  insights: { melhorar: melhorar.slice(0, 12), bons: bons.slice(0, 7), proximos },
 };
 
 const tpl = fs.readFileSync(path.join(aqui, 'dashboard.template.html'), 'utf8');

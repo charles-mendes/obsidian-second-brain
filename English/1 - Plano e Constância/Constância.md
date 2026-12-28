@@ -29,6 +29,8 @@ Meta de resultado, não de esforço. Escolha uma e escreva a frase de teste:
 - [ ] Contar o que fiz ontem usando passado simples, sem errar -ed/irregulares
 - [ ] Entender 6 Minute English com 70% de acerto nas perguntas
 
+**Meta escolhida (28/12):** contar o que fiz ontem usando passado simples, sem errar -ed/irregulares (os padrões #1, #2, #3 e #12 do Padrões de Erro). Sem exigir estudo diário: estudo quando tenho tempo.
+
 **Teste final (data: 2027-01-17):** gravar 1 minuto falando sobre o tema e ouvir procurando erros.
 
 ## Tracker (automático)
