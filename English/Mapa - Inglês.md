@@ -12,7 +12,7 @@ Voltar para [[00 - Início]]
 
 - [[Roteiro B1 ao C2]] — o que priorizar em cada nível
 - [[Método de Estudo]] — rotina diária, revisão espaçada e prática ativa
-- [[Constância]] — gatilho, tracker de dias e meta de 4 semanas
+- [[Constância]] — rotina, tracker de dias e meta de 4 semanas
 - [[Análise Geral das Aulas]] — análise dos 12 vídeos das aulas de terça: onde erro, onde travo, o que melhorou · [[Plano de Ação]] · [[Aula a Aula]]
 - [[Aulas dos 14 Padrões]] — 14 PowerPoints para estudar e ensinar cada padrão de erro
 

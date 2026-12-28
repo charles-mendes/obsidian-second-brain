@@ -8,16 +8,14 @@ tags:
 
 Voltar para [[Mapa - Inglês]] · Método em [[Método de Estudo]]
 
-## Meu gatilho (empilhar hábito)
+## Como eu estudo
 
-> **Depois de** ______________ (algo que já faço todo dia: almoço, café, fim do expediente), **eu abro o Claude Code e rodo `/english-drill`.**
-
-Preencha a lacuna acima. O gatilho precisa ser uma ação que já acontece sozinha.
+Sem gatilho fixo: estudo **quando tenho tempo**. A meta é **3 dias por semana** (editável no painel), e cada dia conta mesmo na versão mínima.
 
 ## Regras
 
 - **Versão mínima (dia ruim):** 10 min. Só o Anki ou só 1 bloco do `/english-drill`. Conta como dia cumprido.
-- **Nunca pular 2 dias seguidos.** Errar um dia é normal, dois viram pausa.
+- **Evitar passar mais de 4 dias sem estudar.** O painel avisa quando isso acontece. Errar um dia é normal.
 - **Recompensa:** depois de cada dia cumprido, algo pequeno (um episódio, café bom). Só depois de estudar.
 - **Marcar o dia:** não precisa. Rodou o `/english-drill`, o tracker atualiza sozinho.
 
