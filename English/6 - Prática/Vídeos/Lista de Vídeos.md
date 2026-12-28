@@ -32,5 +32,23 @@ Canal **phillip che** (engenheiro de software na Amazon, fala calma, muitas paus
 | ⬜ | The Coding Sloth · [I Have Spent 1000+ Hours With Claude Code. This Is What I Learned](https://www.youtube.com/watch?v=YAsxyoTWFDA) | 23 | — |
 | ⬜ | Anime Engineering Senpai · [Are ALL Software Engineers Burning Out?](https://www.youtube.com/watch?v=kI9K_XysquQ) | 7 | — |
 
+## Extra — discursos motivacionais (só áudio, sem imagem)
+> Enviados por você para o seu WhatsApp em 2026-12-28 (links do YouTube Music). São faixas de áudio, sem vídeo e sem legenda automática: use para escuta e ditado, não para ler junto. Fala de discurso é rápida e emotiva; comece pelos curtos.
+
+| Status | Faixa | Min | Velocidade |
+|---|---|---|---|
+| ⬜ | Iron Faith · [The time is now](https://music.youtube.com/watch?v=MwazvQ28xYE) | 2 | — |
+| ⬜ | Zero Excuses · [Pain into Power](https://music.youtube.com/watch?v=eIcEhaaBEl4) | 3 | — |
+| ⬜ | Iron Faith · [Get up Soldier](https://music.youtube.com/watch?v=ck0iSTE6H9Q) | 3 | — |
+| ⬜ | Fearless Motivation · [Don't You Dare Give Up (Motivational Speech)](https://music.youtube.com/watch?v=ZPYxjaqQX7k) | 3 | — |
+| ⬜ | Billy Alsbrooks · [Vision](https://music.youtube.com/watch?v=ApkDqifURLo) | 4 | — |
+| ⬜ | Coach Pain & Motiversity · [Intro](https://music.youtube.com/watch?v=3jAB7MFdZoM) | 4 | — |
+| ⬜ | WorkoutDrive · [YOU CHOSE THIS](https://music.youtube.com/watch?v=IxpFWy6vQ28) | 5 | — |
+| ⬜ | Motiversity · [It's Hard (Motivational Speech)](https://music.youtube.com/watch?v=LyBGX1hUlm0) | 8 | — |
+| ⬜ | Coach Pain & Motiversity · [Why I Run (Motivational Speech)](https://music.youtube.com/watch?v=i_hNKIXx9MU) | 8 | — |
+| ⬜ | Motiversity & Marcus Taylor · [Resilience Mentality (Motivational Speech)](https://music.youtube.com/watch?v=3C9uNmZ2Rtg) | 9 | — |
+| ⬜ | Coach Pain · [When It Hurts (Motivational Speech)](https://music.youtube.com/watch?v=aKQGHJK0XIQ) | 9 | — |
+| ⬜ | Coach Pain & Motiversity · [Never Give Up (Motivational Speech)](https://music.youtube.com/watch?v=F9fNtBh_otY) | 10 | — |
+
 ## Mais canais seus para depois
 Dev Leader (.NET e IA), Conner Ardman, Josh tried coding, Web Dev Simplified, Hello Interview (entrevistas de system design), Fireship (muito rápido, só no fim).
