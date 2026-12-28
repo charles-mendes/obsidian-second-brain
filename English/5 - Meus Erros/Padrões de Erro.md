@@ -239,7 +239,7 @@ Treinar: `/english-drill articles`
 
 ✅ *I**'m** 35.* · *I paid the **water bill**.* · *I bought a **new shield**.*
 
-Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill diary`
+Treinar: `/english-drill calcos` (treino principal) · apoio: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill diary`
 
 ### Meus erros
 <!-- erros:p8 -->

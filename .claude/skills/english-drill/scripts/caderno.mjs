@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 
 const MAX_ATIVOS = 20, INTERVALO = { 1: 1, 2: 3, 3: 7 }, DIAS_CHECAGEM = 30, DIAS_TESTE = 30;
 // Sessões que NÃO contam para o nível inicial das questões (não são de gramática com nota comparável)
-const SEM_NIVEL = new Set(['escuta', 'ditado', 'texto', 'fala', 'nivel', 'nível', 'corrigir', 'deck', 'teste']);
+const SEM_NIVEL = new Set(['escuta', 'ditado', 'texto', 'fala', 'nivel', 'nível', 'corrigir', 'deck', 'teste', 'calcos']);
 const PRODUCAO = new Set(['fala', 'conversa', 'diary']); // sessões de produção (para a regra do foco de fala)
 const aqui = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);

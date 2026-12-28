@@ -200,10 +200,11 @@ test('nivelInicial: última sessão de gramática com total ≥ 5 abaixo de 60% 
   assert.deepEqual(r.nivelInicialBase, { data: '2026-12-21', sessao: 'unit 4 (continuous)', acertos: 4, total: 5 });
 });
 
-test('nivelInicial ignora escuta, ditado, texto, fala, nivel, corrigir, deck, teste e sessões com menos de 5 questões', () => {
+test('nivelInicial ignora escuta, ditado, texto, fala, nivel, corrigir, deck, teste, calcos e sessões com menos de 5 questões', () => {
   assert.equal(nivelDe(['| 2026-12-10 | dia (modals) | 9 | 10 |', '| 2026-12-11 | escuta (do-does-did) | 1 | 6 |', '| 2026-12-12 | fala (do-does-did, 4 frases) | 0 | 5 |',
     '| 2026-12-13 | deck (todos) | 0 | 8 |', '| 2026-12-14 | nivel (Present) | 3 | 9 |', '| 2026-12-15 | texto (modals) | 1 | 5 |', '| 2026-12-16 | ditado (x) | 0 | 6 |',
-    '| 2026-12-17 | corrigir | 1 | 7 |', '| 2026-12-18 | teste (2026-12) | 4 | 20 |', '| 2026-12-19 | dia (modals) (parou na 3) | 0 | 4 |']), 2);
+    '| 2026-12-17 | corrigir | 1 | 7 |', '| 2026-12-18 | teste (2026-12) | 4 | 20 |', '| 2026-12-19 | dia (modals) (parou na 3) | 0 | 4 |',
+    '| 2026-12-20 | calcos | 3 | 10 |']), 2);
 });
 
 test('erro novo consertado vai para "Em observação" (seção criada depois da Fila), sem caixa nem revisão; Perfil conta ×N mas não Abertos', () => {

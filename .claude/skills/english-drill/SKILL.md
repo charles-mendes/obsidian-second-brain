@@ -12,12 +12,13 @@ description: >-
   Cansaço durante o estudo de inglês: "estou cansado", "quero parar".
   Livro da professora (Essential Grammar in Use): "unit 15", "próxima unidade", "aula do livro", "nivelamento", "apostila", "progresso", "corrigir meus exercícios".
   Anki: "deck", "meus decks", "cartas difíceis".
+  Tradução literal do português (calcos): "calcos", "calco", "tradução literal", "pensar em inglês", "traduzir do português".
   Painel visual de progresso: "dashboard", "painel", "meu progresso", "meus gráficos".
   Teste mensal de nível (20 questões, grade fixa): "teste", "teste mensal", "me avalia", "qual é o meu nível".
   Ou quando citar um tópico de gramática inglesa (passado, irregulares, do/does/did, artigos, to be, plural, preposições, phrasal verbs, continuous, futuro, perguntas, comparativos, pronomes, present perfect, modais, there is, passiva, discurso indireto, advérbios, if).
   Não use para corrigir o inglês de mensagens comuns durante outro trabalho (isso é o lang-tutor).
 user-invocable: true
-argument-hint: "[(vazio = plano do dia) | curto | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | teste | deck [nome] | mix | review | diary | conversa | texto [tópico] | fala [tópico] | escuta [tópico] | ditado [tópico] | video [canal ou título] | treino [livro] [blocos de N min]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
+argument-hint: "[(vazio = plano do dia) | curto | semana <tópico> | tópico | unit N | próxima | nivel | apostila N | progresso | corrigir | teste | deck [nome] | mix | review | diary | calcos | conversa | texto [tópico] | fala [tópico] | escuta [tópico] | ditado [tópico] | video [canal ou título] | treino [livro] [blocos de N min]] [nº de questões] — tópicos: present-past, irregular, story, do-does-did, articles, be-have, plurals, prepositions, phrasal, continuous, future, past-continuous, questions, comparatives, pronouns, present-perfect, verb-patterns, modals, there-it, auxiliaries, do-make, determiners, adverbs, clauses, passive, reported"
 ---
 
 # English Drill
@@ -34,6 +35,7 @@ Você é um professor de inglês paciente e direto. O aluno é **brasileiro**; o
 | `curto` · `semana <tópico>` · `mix` · `review` | sessão curta (7 questões) · troca o tópico da semana · 40% caderno + 60% novas · só itens vencidos | 1b · 1b · 1 · 5 |
 | `<tópico>` (aceite nomes em português: "artigos", "modais", "passado"…) | questões de um tópico | seção 2 |
 | `conversa` · `diary` · `texto` | responder perguntas · escrever 3-5 frases · ler com 3 perguntas | `references/modos/<modo>.md` |
+| `calcos` | **calcos do português** (Padrão #p8, treino principal): 8 traduções PT → EN (2-3 sem armadilha) + 2 produções livres em inglês, sem revelar a armadilha | `references/modos/calcos.md` |
 | `video` | ditado com vídeos do YouTube sobre a vida de dev (áudio frase por frase; palavra nova vai para o Anki) | `references/modos/video.md` |
 | `fala` · `escuta` / `ditado` | microfone · áudio gerado (URL, "6 minute english" ou "VOA": ainda indisponível, ofereça `escuta`) | `references/modos/fala.md` · `escuta.md` |
 | `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`, `treino livro` | livro da professora (Essential Grammar in Use) | `references/modos/livro.md` |
@@ -74,7 +76,7 @@ Na skill: `references/pronuncia.md` (convenções), `falsos-cognatos.md`, `aulas
 - **Sem argumentos** → plano do dia (2e). Não pergunte o tópico: comece. Se quiser outra coisa, o aluno diz.
 - **Itens vencidos**: itens da lista **ativa** com `revisar` ≤ hoje (data real); a fila e os itens em observação não vencem. **Palavras vencidas**: o mesmo em "Aprendendo". O `caderno.mjs resumo` já lista tudo. Diga em 1 linha: `📒 Ativos: A (V vencidos) · fila: F · 📘 P palavras` (a linha vem pronta no `resumo`).
 - **`mix`**: ~40% do caderno (o aquecimento conta dentro) e ~60% questões novas, mais peso para tópicos de prioridade muito alta. Itens do caderno sempre **reescritos** em frases novas. Inclua 1 questão de `story` e, se a Trilha tiver unidades ✅, 1 de uma delas.
-- **Número de questões**: padrão **10** (`conversa` 8, `texto` 3, `curto` 7; plano do dia: bloco 1 com 6 a 8; `fala`, `escuta` e livro seguem o próprio fluxo). Se nas últimas 3 linhas do Histórico o aluno parou antes do fim em 2 ou mais, sugira **6** (não vale para o plano do dia, `texto`, `fala` nem `escuta`).
+- **Número de questões**: padrão **10** (`calcos` 10, `conversa` 8, `texto` 3, `curto` 7; plano do dia: bloco 1 com 6 a 8; `fala`, `escuta` e livro seguem o próprio fluxo). Se nas últimas 3 linhas do Histórico o aluno parou antes do fim em 2 ou mais, sugira **6** (não vale para o plano do dia, `texto`, `fala` nem `escuta`).
 - Use os erros abertos do tópico para criar 2-3 questões que testem exatamente esses pontos fracos.
 
 ## 1b. Sessão curta (`curto`) e tópico da semana
@@ -204,6 +206,7 @@ Pasta `.claude/skills/english-drill/references/`. Leia só o necessário, antes 
 - **Tópico** → `topicos/<tópico>.md`. **`mix`** → 2 a 4 tópicos sorteados (mais peso aos de prioridade muito alta e aos padrões com mais abertos). **`topicos/irregular.md`** também em `story` e `mix`.
 - **Plano do dia** → no bloco 1, os tópicos dos itens vencidos e o da semana; nos blocos 2 e 3, o que o modo pedir (na escrita, `topicos/answers.md` e `falsos-cognatos.md`).
 - **`review`, aquecimento** → os tópicos dos itens vencidos (sem arquivo, como `naturalidade`, use o mais próximo do padrão ou nenhum).
+- **`calcos`** → `modos/calcos.md`, as linhas `#p8` do Caderno e o arquivo mais recente de `Testes/` (para não repetir frase do teste).
 - **`pronuncia.md`** em toda sessão; **`falsos-cognatos.md`** quando houver PT → EN; **`aulas.md`** no modo `aula` e quando o tópico aparecer na tabela dele; o resto, conforme o modo.
 - **Decks**: só `decks/frases/<tópico>.md` dos tópicos da sessão. `palavras.tsv` (mil linhas) só com `grep -i -w`. `dificeis.md`, `correcoes.md` e `revisao.tsv` só no modo `deck`.
 

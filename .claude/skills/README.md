@@ -47,13 +47,14 @@ Dados do aluno (fora da skill, em `5 - Meus Erros/`):
 ## english-drill
 
 Tópicos: `present-past`, `irregular`, `story`, `do-does-did`, `articles`, `be-have`, `plurals`, `prepositions`, `phrasal`, `continuous`, `future`, `past-continuous`, `questions`, `comparatives`, `pronouns`, `present-perfect`, `verb-patterns`, `modals`, `there-it`, `auxiliaries`, `do-make`, `determiners`, `adverbs`, `clauses`, `passive`, `reported`.
-Modos: `mix`, `review`, `diary` e os do livro da professora: `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`. E `deck [nome]` para treinar com as cartas difíceis dos decks do Anki.
+Modos: `mix`, `review`, `diary`, `calcos` e os do livro da professora: `unit N`, `próxima`, `nivel`, `apostila N`, `progresso`, `corrigir`. E `deck [nome]` para treinar com as cartas difíceis dos decks do Anki.
 
 ```
 /english-drill irregular 10
 /english-drill mix
 /english-drill review      # só os erros com revisão vencida
 /english-drill diary       # escreva 3-5 frases sobre ontem e receba a correção completa
+/english-drill calcos      # 8 traduções PT → EN + 2 respostas livres, treino do Padrão 8 (calcos do português)
 /english-drill nivel       # nivelamento no livro da professora (1 questão por unidade)
 /english-drill próxima     # aula da próxima unidade do livro + questões + apostila
 /english-drill unit 31     # uma unidade específica do livro
