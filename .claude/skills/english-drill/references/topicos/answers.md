@@ -15,7 +15,7 @@ Lido pela skill /english-drill no modo `conversa`, no 🍅3 do `treino` e na que
 | *Did you pay the rent?* | *Yes, I did. / No, I didn't.* | *I paid it yesterday.* |
 | *Can your son swim?* | *Yes, he can. / No, he can't.* | *He can swim very well.* |
 | *Are you tired?* | *Yes, I am. / No, I'm not.* | *I'm tired because I worked late.* |
-| *Have you ever played ARC Raiders?* | *Yes, I have. / No, I haven't.* | *I played it last week.* |
+| *Have you ever worked remotely?* | *Yes, I have. / No, I haven't.* | *I worked remotely last year.* |
 | *Will you work tomorrow?* | *Yes, I will. / No, I won't.* | *I'll work in the morning.* |
 
 - Truque do **did**: tire o *did* e ponha o verbo no passado. *What **did** you **eat**?* → *I **ate** rice and beans.*

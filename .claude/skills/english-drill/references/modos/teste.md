@@ -13,7 +13,7 @@ Mede o aluno **sem ajuda**, todo mês, sempre com a **mesma grade de 20 questõe
 - **Palavra que o aluno não conhece** (`📘 Palavra nova`): **a questão continua nos 20 e vale ❌**. Anote a palavra à parte e ensine no fim, junto da correção.
 - **Parou antes do fim**: o teste **não vale** (sem correção, sem Caderno, sem Histórico). Diga que dá para refazer outro dia.
 - Em questão de **corrigir frase**, diga no enunciado quantos erros há (`Corrija a frase (2 erros):`), como no resto da skill. Mostre `Questão N/20`.
-- **Frases novas**: nunca repita frase de teste anterior (leia o último arquivo de `Testes/`) nem use o texto de uma carta de `correcoes.md`. Use a vida do aluno (trabalho, família, igreja, programação, jogos, comida), como no resto da skill. Sem armadilha que dependa de palavra difícil: o teste mede gramática, não vocabulário.
+- **Frases novas**: nunca repita frase de teste anterior (leia o último arquivo de `Testes/`) nem use o texto de uma carta de `correcoes.md`. Use a vida do aluno (trabalho, família, igreja, programação, entrevista, trabalho remoto, comida), como no resto da skill. Sem armadilha que dependa de palavra difícil: o teste mede gramática, não vocabulário.
 
 ### Grade fixa (igual todo mês)
 

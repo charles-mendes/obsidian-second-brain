@@ -18,7 +18,7 @@ Preencha a lacuna acima. O gatilho precisa ser uma ação que já acontece sozin
 
 - **Versão mínima (dia ruim):** 10 min. Só o Anki ou só 1 bloco do `/english-drill`. Conta como dia cumprido.
 - **Nunca pular 2 dias seguidos.** Errar um dia é normal, dois viram pausa.
-- **Recompensa:** depois de cada dia cumprido, algo pequeno (jogar ARC Raiders, um episódio, café bom). Só depois de estudar.
+- **Recompensa:** depois de cada dia cumprido, algo pequeno (um episódio, café bom). Só depois de estudar.
 - **Marcar o dia:** não precisa. Rodou o `/english-drill`, o tracker atualiza sozinho.
 
 ## Meta de curto prazo (4 semanas)

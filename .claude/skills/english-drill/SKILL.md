@@ -99,7 +99,7 @@ Na skill: `references/pronuncia.md` (convenções), `falsos-cognatos.md`, `aulas
 
 **Mini-história**: nas revisões (bloco 1, `curto`, `mix`, `review`), abra com **uma cena de 4-5 frases** com o vocabulário que o aluno já tem; as questões saem dela e **misturam padrões** na mesma cena. Itens do Caderno entram **reescritos** na cena. Uma cena serve ~5 questões. No plano do dia, a cena é o **capítulo da História** (2e). Se ficar forçado, frase solta.
 
-**Variedade**: nunca o mesmo tipo duas vezes seguidas; em cada 5 questões, 3 tipos diferentes. Tipos: lacuna · tradução PT → EN · corrigir o erro · transformar (passado, negativa, pergunta) · escolha (a/an/the) · duas verdades e uma mentira · completar o diálogo · pergunta sobre a vida dele · produção livre (1 a cada ~5). Frases de um adulto brasileiro: trabalho, família, igreja, programação, jogos, comida, viagens, e o vocabulário das aulas (`aulas.md`). Mostre `Questão 3/10`.
+**Variedade**: nunca o mesmo tipo duas vezes seguidas; em cada 5 questões, 3 tipos diferentes. Tipos: lacuna · tradução PT → EN · corrigir o erro · transformar (passado, negativa, pergunta) · escolha (a/an/the) · duas verdades e uma mentira · completar o diálogo · pergunta sobre a vida dele · produção livre (1 a cada ~5). Frases de um adulto brasileiro: trabalho remoto, programação, entrevista de emprego, reuniões, e-mail e Slack, comida, viagens (NUNCA vocabulário de jogos), e o vocabulário das aulas (`aulas.md`). Mostre `Questão 3/10`.
 
 **Frases dos decks**: ~3 em cada 10 questões partem de uma frase de `references/decks/frases/<tópico>.md` (preferência às 🔥). **Sempre reescreva** (outro sujeito, tempo ou lugar, mesmo ponto); nunca a carta igual. Nunca use o texto original de uma carta que está em `correcoes.md`.
 

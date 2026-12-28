@@ -33,7 +33,7 @@ Links para notas de outros vaults abrem o vault correspondente no Obsidian.
 | `1 - Plano e Constância/` | Roteiro B1 ao C2, método de estudo e o tracker de constância |
 | `2 - Aulas da Professora/` | Resumo das aulas de terça, notas originais do Notion, análise das aulas (com transcrições) e os vídeos (só no PC) |
 | `3 - Livro de Gramática/` | Trilha do *Essential Grammar in Use* e uma apostila por unidade |
-| `4 - Vocabulário/` | Chunks, collocations, word families, phrasal verbs, ARC Raiders, planilha de 1000 chunks e os decks do Anki (só no PC) |
+| `4 - Vocabulário/` | Chunks, collocations, word families, phrasal verbs, planilha de 1000 chunks e os decks do Anki (só no PC) |
 | `5 - Meus Erros/` | Tudo do `/english-drill`: Caderno, Perfil, Padrões, Minhas Regras, Minhas Palavras, Habilidades, mapa mental e as 14 aulas em PowerPoint |
 | `6 - Prática/` | Áudios de escuta e fala (só no PC) e resumos de vídeos assistidos |
 | `Anexos/` | Imagens coladas (`Imagens`) e outros arquivos (`Arquivos`) |

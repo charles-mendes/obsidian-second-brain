@@ -61,8 +61,6 @@ Treinar: `/english-drill story`
 - 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · na fila
 - 🔄 ❌ Then she ate lunch and goes home → ✅ Then she ate lunch and went home — 💡 last Saturday vale para os DOIS verbos; depois de and o passado continua: CONTE OS VERBOS · *story* · desde 2026-12-22 · na fila
 - 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 6
-- 🔄 ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) · *story* · desde 2026-11-29 · na fila
-- 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · na fila
 <!-- /erros:p1 -->
 
 ---
@@ -171,7 +169,6 @@ Treinar: `/english-drill review` (e o [[Minhas Palavras]])
 <!-- erros:p5 -->
 - 🔄 ❌ the met was at 10 AM / meet = reunião / The meet was at 9 AM, and I meeting my boss → ✅ the meeting was at 10 AM / The meeting was at 9 AM, and I met my boss — 💡 meeting = reunião (a/the + meeting); meet = encontrar, conhecer (I/we + meet); met = passado de meet · *vocabulário* · desde 2026-11-24 ×5 · caixa 1
 - 🔄 ❌ We paid the build → ✅ We paid the bill — 💡 bill = conta; build = construir · *vocabulário* · desde 2026-11-23 ×2 · na fila
-- 🔄 ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador · *vocabulário* · desde 2026-11-29 · na fila
 - 🔄 ❌ I fill relaxed → ✅ I feel relaxed — 💡 feel (fíil) = sentir; fill (fíl) = encher (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
 - 🔄 ❌ I'm heart myself / She was hurts → ✅ I hurt myself / She was hurt — 💡 hurt (hârt) = machucar; heart (hárt) = coração; hurt é igual nas 3 formas (visto em aula) · *vocabulário* · desde 2026-12-03 · na fila
 - 🔄 ❌ I want the office → ✅ I went to the office — 💡 want (querer, uónt) x went (passado de go, uént): palavras parecidas · *vocabulário* · desde 2026-12-06 · na fila
@@ -255,7 +252,6 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ I returned it three times / return to the gym → ✅ I went back three times / go back to the gym — 💡 voltar (a um lugar) = go back / come back; return = devolver (aulas de terça) · *vocabulário* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ many youngs → ✅ many young people — 💡 young é adjetivo, não ganha -s; "os jovens" = young people (aulas de terça) · *plurals* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · na fila
-- 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · na fila
 - 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · na fila
 - 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · na fila
 - 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · na fila

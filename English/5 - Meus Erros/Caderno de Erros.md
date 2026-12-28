@@ -9,9 +9,9 @@ tags:
 Gerado pela skill /english-drill. Revise com `/english-drill review`.
 Cada erro tem a tag do padrão (#p1, #p2… ou #novo) e a palavra-chave. Padrões em [[Perfil de Erros]].
 
-Tópico da semana: do-does-did (desde 2026-12-20)
+Tópico da semana: modals (desde 2026-12-27)
 Foco: fala (até 2027-01-17)
-Plano do dia: 2026-12-23 · revisão ✅ · escuta ✅ · escrita ✅
+Plano do dia: 2026-12-28 · revisão ⬜ · escuta ⬜ · fala ⬜
 
 ## Histórico de sessões
 
@@ -121,10 +121,8 @@ Erros abertos que aguardam vaga na lista ativa (sem caixa). Quando um item ativo
 - [ ] #p1 #p6 · begin · **irregular** — ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) (2026-11-24) · fila
 - [ ] #p11 · drive · **irregular** — ❌ My father taught me how to drove → ✅ ...how to drive — 💡 depois de to (e de did), o verbo fica na base: to drive, did you go (2026-11-27) · fila
 - [ ] #p10 · go · **story** — ❌ Last Sunday we goes to church → ✅ Last Sunday we went to church — 💡 a palavra de tempo vale também para o 1º verbo; -s nunca com we (2026-11-27) · fila
-- [ ] #p1 · craft · **story** — ❌ Yesterday I found a blueprint and building a suord new → ✅ Yesterday I found a blueprint and crafted a new shield — 💡 depois de and continua no passado; craft → crafted (regular) (2026-11-29) · fila
 - [ ] #p8 · new · **naturalidade** — ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad (2026-11-29) · fila
 - [ ] #p1 · shoot · **story** — ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar (2026-11-29) · fila
-- [ ] #p5 · player · **vocabulário** — ❌ A play shot me → ✅ A player shot me — 💡 play = jogar; player = jogador (2026-11-29) · fila
 - [ ] #p8 · me · **gramática** — ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my (2026-11-29) · fila
 - [ ] #novo · an · **articles** — ❌ an American players → ✅ an American player — 💡 a/an só com singular (2026-11-29) · fila
 - [ ] #p4 · work · **preposições** — ❌ he bought food in work → ✅ he buys food at work — 💡 no trabalho = at work (sem the); at home, at school, at church (2026-12-01) · fila

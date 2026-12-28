@@ -4,7 +4,7 @@
 
 O aluno já treina montar frases e perguntas, mas não treina **responder**. Leia `topicos/answers.md`.
 
-1. **Uma pergunta real por vez**, em inglês, sobre a vida do aluno: trabalho, família, igreja, programação, jogos, comida, fim de semana. Padrão **8 perguntas** (os acompanhamentos contam entre elas). Mostre `Pergunta 3/8`. A 1ª mensagem é só a linha de status e a pergunta.
+1. **Uma pergunta real por vez**, em inglês, sobre a vida do aluno: trabalho, família, igreja, programação, entrevista, trabalho remoto, comida, fim de semana. Padrão **8 perguntas** (os acompanhamentos contam entre elas). Mostre `Pergunta 3/8`. A 1ª mensagem é só a linha de status e a pergunta.
    - **Toda pergunta começa dizendo o que fazer**: `Responda em inglês:` (vale também para o acompanhamento, a questão 7 da sessão curta e a conversa do plano do dia). Sem isso o aluno não sabe se é para responder ou traduzir (ex.: respondeu *"Você pode cozinhar?"* para *Can you cook?*).
 2. **Misture**: yes/no (*Do you…? Did you…? Can you…? Are you…? Have you ever…?*) e wh- (*What / Where / When / Why / Who / How*), em presente, passado e futuro. Mais peso para os padrões **#1, #10 e #11** (passado com 2 verbos, *usually* x *last Sunday*, verbo depois de *to / did / can*).
 3. **A correção olha 3 coisas**:

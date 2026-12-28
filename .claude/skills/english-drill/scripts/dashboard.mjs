@@ -302,7 +302,7 @@ const plano4 = acaoIni ? { ini: acaoIni, fim: acaoFim, meta: wiki((secPre(acaoS,
 const decks = ler(F.decks).split('\n').filter((l) => l.startsWith('|')).map(cells).filter((c) => !isSep(c) && c[0] !== 'Deck').map((c) => ({ nome: wiki(c[0]), cartas: +c[1] || 0, palavras: +c[2] || 0, expr: +c[3] || 0, frases: +c[4] || 0, estudadas: +c[5] || 0, dificeis: +c[6] || 0, correcoes: +c[7] || 0 }));
 
 // Notas de vocabulário (itens = linhas de tabela)
-const notasVoc = ['Chunks', 'Collocations', 'Phrasal Verbs', 'Word Families', 'ARC Raiders'].map((nome) => { let rows = 0, hdr = 0, tab = false;
+const notasVoc = ['Chunks', 'Collocations', 'Phrasal Verbs', 'Word Families'].map((nome) => { let rows = 0, hdr = 0, tab = false;
   for (const l of ler(dirE('4 - Vocabulário', nome + '.md')).split('\n')) { if (l.startsWith('|')) { if (!tab) { tab = true; hdr = 2; } if (hdr > 0) hdr--; else rows++; } else tab = false; }
   return { nome, itens: rows }; });
 if (fs.existsSync(dirE('4 - Vocabulário', '1000 Chunks de Inglês.xlsx'))) notasVoc.unshift({ nome: '1000 Chunks (planilha)', itens: 1000, planilha: true });

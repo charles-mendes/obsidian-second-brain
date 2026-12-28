@@ -10,7 +10,7 @@ tags:
 Gerado por `escuta-perfil.mjs` a partir dos itens `#escuta` do [[Caderno de Erros]] (modos `escuta`, `ditado` e `video`). Não edite à mão.
 Aqui estão os **sons** que você não ouve, não a gramática: para a gramática, veja o [[Perfil de Erros]].
 
-Última atualização: 2026-12-27 · 10 erros de escuta registrados
+Última atualização: 2026-12-28 · 10 erros de escuta registrados
 
 > [!tip] Seus sons mais difíceis agora
 > 1. **Palavras coladas (want to, did you, on it)** (5 abertos)
