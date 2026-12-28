@@ -331,6 +331,53 @@ if (palavrasVideo) materiais.push({ cat: 'Deck Anki', titulo: 'Videos Dev', det:
 for (const f of lsDir(dirE('6 - Prática')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Prática', titulo: f.replace(/\.md$/, ''), det: 'Nota de prática.', data: '', link: '' });
 const pratica = { fala: falaWav.length, escuta: escutaDirs.length, videosDev: videosDev.length, palavrasVideo, videos: materiais.filter((m) => m.cat === 'Vídeo').length, apostilas: materiais.filter((m) => m.cat === 'Apostila').length, ppt: materiais.filter((m) => m.cat === 'Aula PPT').length };
 
+// Acerto por semana (segunda a domingo), só sessões completas; sessões interrompidas ficam à parte
+const segunda = (s) => { const n = toDay(s); return fromDay(n - ((n + 3) % 7)); };   // 1970-01-01 foi quinta
+const acertoSemanal = (() => { const m = new Map(); for (const s of sessoes) { if (s.total <= 0 || s.kind === "teste") continue; const k = segunda(s.data); const o = m.get(k) || { ini: k, ac: 0, total: 0, sessoes: 0, interrompidas: 0 }; if (s.parou) o.interrompidas++; else { o.ac += s.ac; o.total += s.total; o.sessoes++; } m.set(k, o); }
+  return [...m.values()].sort((a, b) => a.ini.localeCompare(b.ini)).map((o) => ({ ...o, pct: o.total ? Math.round((o.ac / o.total) * 100) : null })); })();
+// Arquivos de configuração do aluno (criados com valores padrão; podem ser editados à mão e não são sobrescritos)
+const lerJson = (nome, padrao) => { const f = path.join(OUT_DIR, nome); if (!fs.existsSync(f)) { fs.mkdirSync(OUT_DIR, { recursive: true }); fs.writeFileSync(f, JSON.stringify(padrao, null, 2)); return padrao; } try { return { ...padrao, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return padrao; } };
+const metas = lerJson("metas.json", { dias7: 5, completas: 80, escuta1: 50, calcos: 10, base: 5, s3: 5, fila: 40, gapAviso: 3 });
+const temas = lerJson("temas-vocab.json", {
+  "Entrevista e trabalho": ["meeting", "meet", "agreement", "financial advisor"],
+  "Dia a dia": [],
+});
+const temaDe = (w) => { for (const [tema, lista] of Object.entries(temas)) if (lista.some((x) => x.toLowerCase() === w.toLowerCase())) return tema; return "Dia a dia"; };
+const vocabPorTema = Object.entries(palavras.filter((p) => !p.conhecida).reduce((o, p) => { const k = temaDe(p.w); o[k] = (o[k] || 0) + 1; return o; }, {})).map(([tema, n]) => ({ tema, n }));
+
+// Escuta e vídeo: acerto na 1ª tentativa (ex.: "0/4 de 1ª" ou "10 frases, 0 de 1ª")
+const prim1 = (lista) => { let ok = 0, tot = 0; for (const s of lista) { const m = s.raw.match(/(\d+)(?:\/(\d+))?\s*de 1ª/); if (!m) continue; const n = m[2] ? +m[2] : +((s.raw.match(/(\d+)\s*frases/) || [])[1] || 0); if (!n) continue; ok += +m[1]; tot += n; } return { ok, tot, pct: tot ? Math.round((ok / tot) * 100) : null }; };
+const sessEscuta = sessoes.filter((s) => s.kind === "escuta" || s.kind === "video");
+const esc1 = prim1(sessEscuta), esc1ant = prim1(sessEscuta.filter((s) => toDay(s.data) <= hoje - 7));
+
+// Progresso por padrão: erros novos por semana, último erro e tendência (14 dias contra os 14 anteriores)
+const semanasRec = [...Array(6)].map((_, i) => segunda(fromDay(hoje - 7 * (5 - i))));
+const progressoPadroes = padroes.map((p) => {
+  const tag = "p" + p.n, its = itens.filter((i) => i.data && i.tags.includes(tag));
+  const porSemana = semanasRec.map((s) => its.filter((i) => segunda(i.data) === s).length);
+  const ult = its.map((i) => i.data).sort().pop() || "";
+  const rec = its.filter((i) => toDay(i.data) > hoje - 14).length, ant = its.filter((i) => toDay(i.data) <= hoje - 14 && toDay(i.data) > hoje - 28).length;
+  return { n: p.n, nome: p.curto, abertos: p.abertos, porSemana, ultimo: ult, diasSem: ult ? hoje - toDay(ult) : null, rec, ant, tend: rec < ant ? "melhorou" : rec > ant ? "piorou" : "igual" };
+}).sort((x, y) => y.abertos - x.abertos);
+const novosPad = (re, de, ate) => { const ns = padroes.filter((p) => re.test(p.nome)).map((p) => "p" + p.n); return itens.filter((i) => i.data && i.tags.some((g) => ns.includes(g)) && toDay(i.data) > hoje - ate && toDay(i.data) <= hoje - de).length; };
+
+const abertosDe = (re) => soma(padroes.filter((p) => re.test(p.nome)), (p) => p.abertos);
+const completas = sessoes.filter((s) => s.total > 0 && s.kind !== "teste");
+const pctCompl = (de, ate) => { const l = completas.filter((s) => toDay(s.data) > hoje - ate && toDay(s.data) <= hoje - de); return pct(l.filter((s) => !s.parou).length, l.length); };
+const diasEm = (de, ate) => [...setDias].filter((d) => d > hoje - ate && d <= hoje - de).length;
+const tend = (atual, ant, maiorMelhor) => (atual === null || ant === null || ant === undefined ? null : { delta: atual - ant, bom: atual === ant ? null : (atual > ant) === maiorMelhor });
+const tendPad = (re) => { const r = novosPad(re, 0, 14), a = novosPad(re, 14, 28); return { delta: r - a, bom: r === a ? null : r < a, txt: r + " erros novos em 14 dias (antes: " + a + ")" }; };
+const prontoEntrevista = [
+  { id: "dias7", rotulo: "Dias estudados nos últimos 7", valor: diasEm(0, 7), meta: metas.dias7, fmt: "n", maiorMelhor: true, dica: "Constância vence volume.", tend: tend(diasEm(0, 7), diasEm(7, 14), true) },
+  { id: "completas", rotulo: "Sessões concluídas (sem parar no meio)", valor: pctCompl(0, 14), meta: metas.completas, fmt: "%", maiorMelhor: true, dica: "Últimos 14 dias. Sessão curta e terminada vale mais.", tend: tend(pctCompl(0, 14), pctCompl(14, 28), true) },
+  { id: "escuta1", rotulo: "Escuta e vídeo: acerto na 1ª tentativa", valor: esc1.pct, meta: metas.escuta1, fmt: "%", maiorMelhor: true, dica: esc1.tot ? esc1.ok + " de " + esc1.tot + " frases. Entrevista é ouvir uma vez só." : "Sem dados ainda.", tend: tend(esc1.pct, esc1ant.pct, true) },
+  { id: "calcos", rotulo: "Tradução literal do português (abertos)", valor: abertosDe(/Calcos/i), meta: metas.calcos, fmt: "n", maiorMelhor: false, dica: "É o que mais denuncia o nível numa conversa.", tend: tendPad(/Calcos/i) },
+  { id: "base", rotulo: "Verbo fora da forma base (abertos)", valor: abertosDe(/forma base|depois de .*to/i), meta: metas.base, fmt: "n", maiorMelhor: false, dica: "doesn't plays, can training.", tend: tendPad(/forma base|depois de .*to/i) },
+  { id: "s3", rotulo: "-s da 3ª pessoa (abertos)", valor: abertosDe(/-s da 3/i), meta: metas.s3, fmt: "n", maiorMelhor: false, dica: "he works, she needs.", tend: tendPad(/-s da 3/i) },
+  { id: "fila", rotulo: "Erros esperando na fila", valor: itens.filter((i) => i.tipo === "fila").length, meta: metas.fila, fmt: "n", maiorMelhor: false, dica: "Só " + ativos.length + " estudam por vez; o resto espera.", tend: null },
+];
+const gap = { dias: semDias, aviso: semDias !== null && semDias >= metas.gapAviso, ultimo: ultimo === null ? "" : fromDay(ultimo) };
+
 // ───────────── Saída ─────────────
 const data = {
   gerado: new Date().toLocaleString('sv-SE'), hoje: hojeStr, inicio: inicioStr,
@@ -338,6 +385,7 @@ const data = {
     abertos: abertosTotal, vezes: vezesTotal, ativos: ativos.length, fila: itens.filter((i) => i.tipo === 'fila').length, dominados: dominadosN, vencidos: vencidos.length,
     palavras: palavras.length, palavrasAprendendo: palavras.filter((p) => !p.conhecida).length, palavrasConhecidas: palavras.filter((p) => p.conhecida).length, palavrasVenc,
     emObservacao, habMaisBaixa, nivelMedio, nivelRotulo: rotuloNivel(nivelMedio), meta, metaRotulo: rotuloNivel(meta), aulas: aulas.length, tendencia },
+  acertoSemanal, prontoEntrevista, progressoPadroes, vocabPorTema, gap, metasEntrevista: metas,
   dias, sessoes: sessoes.slice(-14).reverse(), porGrupo: Object.values(porGrupo).map((g) => ({ ...g, pct: pct(g.ac, g.total) })), acertoPorGrupo, testes, topicos,
   padroes, candidatos, verbosIrr, skills: skills.map((s) => ({ ...s, rotulo: rotuloNivel(s.nivel) })), skillHist,
   caixas: { erros: [1, 2, 3, 4, 5].map((c) => ativos.filter((i) => i.caixa === c).length), palavras: [1, 2, 3, 4, 5].map((c) => palavras.filter((p) => !p.conhecida && p.caixa === c).length) },

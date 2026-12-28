@@ -127,7 +127,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
   <div class="logo"><i>EN</i><div><b>English Hub</b><small>Painel de estudos</small></div></div>
   <nav id="nav">
     <a href="#visao">◎ Visão geral</a><a href="#const">▦ Constância</a><a href="#desemp">↗ Desempenho</a><a href="#hab">✦ Habilidades</a>
-    <a href="#erros">⚠ Erros e padrões</a><a href="#vocab">Aa Vocabulário</a><a href="#livro">▤ Livro e aulas</a><a href="#mapa">◈ Mapa mental</a><a href="#rota">➜ Jornada</a><a href="#material">❖ Biblioteca</a><a href="#fluxo">⇢ Fluxogramas</a>
+    <a href="#erros">⚠ Erros e padrões</a><a href="#vocab">Aa Vocabulário</a><a href="#livro">▤ Livro e aulas</a><a href="#rota">➜ Jornada</a><a href="#material">❖ Biblioteca</a><a href="#fluxo">⇢ Fluxogramas</a>
   <div class="nl">Detalhes</div>
     <a href="#/sessoes">◷ Sessões</a><a href="#/erros">✎ Erros</a><a href="#/vocab">Aa Palavras</a><a href="#/livro">▥ Unidades do livro</a><a href="#/mapa">◈ Mapa mental</a><a href="#/regras">✦ Minhas regras</a><a href="#/material">❖ Materiais</a>
   </nav>
@@ -141,12 +141,14 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
     <div style="display:flex;gap:8px;flex-wrap:wrap" id="pills"></div>
   </header>
 
+  <div id="gap"></div>
   <section id="visao" style="margin-top:0">
     <div class="grid g4" id="kpis"></div>
     <div class="hero" style="margin-top:16px">
       <div class="card"><h3>Meu nível <em>média das 8 habilidades</em></h3><div id="nivel"></div></div>
       <div class="card"><h3>Radar de habilidades <em>meta C1</em></h3><div id="radar"></div></div>
     </div>
+    <div class="card" style="margin-top:16px"><h3>🎯 Pronto para a entrevista? <em>trabalho remoto no exterior</em></h3><div id="pronto"></div></div>
     <div class="grid g3" style="margin-top:16px">
       <div class="card"><h3>🔴 Pontos a melhorar</h3><div class="list" id="melhorar"></div></div>
       <div class="card"><h3>🟢 Pontos fortes</h3><div class="list" id="bons"></div></div>
@@ -167,7 +169,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
 
   <section id="desemp"><h2>Desempenho</h2>
     <div class="grid g21">
-      <div class="card"><h3>Taxa de acerto por dia <em>meta 80%</em></h3><div id="linha"></div></div>
+      <div class="card"><h3>Taxa de acerto por semana <em>só sessões completas · meta 80%</em></h3><div id="linha"></div></div>
       <div class="card"><h3>Tipos de sessão</h3><div id="donut"></div></div>
     </div>
     <div class="grid g2" style="margin-top:16px">
@@ -192,6 +194,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
       <div class="card"><h3>Padrões de erro <a class="more" href="#/erros">Ver todos os erros →</a></h3><div id="pad"></div><div class="legend"><span><i style="background:var(--g)"></i>resolvidos</span><span><i style="background:var(--r)"></i>abertos</span></div></div>
       <div class="card"><h3>Memória: caixas de revisão <em>1 = novo · 5 = fixo</em></h3><div id="caixas"></div><div class="legend"><span><i style="background:var(--v)"></i>erros ativos</span><span><i style="background:var(--c)"></i>palavras</span></div></div>
     </div>
+    <div class="card" style="margin-top:16px"><h3>Progresso por padrão <em>erros novos por semana · últimas 6 semanas</em></h3><div id="progPad"></div></div>
     <div class="grid g2" style="margin-top:16px">
       <div class="card"><h3>Erros que mais se repetem <a class="more" href="#/erros?tipo=ativo">Ver todos →</a></h3><div id="top"></div></div>
       <div class="card"><h3>Candidatos a novos padrões & verbos</h3><div id="cand"></div></div>
@@ -201,7 +204,8 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
   <section id="vocab"><h2>Vocabulário</h2>
     <div class="grid g3">
       <div class="card"><h3>Banco de palavras <a class="more" href="#/vocab">Ver palavras →</a></h3><div id="pal"></div></div>
-      <div class="card" style="grid-column:span 2"><h3>Palavras aprendidas ao longo do tempo <em>acumulado</em></h3><div id="palTempo"></div></div>
+      <div class="card"><h3>Vocabulário por tema <em>serve ao seu objetivo?</em></h3><div id="vtema"></div></div>
+      <div class="card"><h3>Palavras aprendidas ao longo do tempo <em>acumulado</em></h3><div id="palTempo"></div></div>
     </div>
   </section>
 
@@ -212,12 +216,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
     </div>
   </section>
 
-  <section id="mapa"><h2>Mapa mental <small>os seus padrões de erro: quanto maior o círculo, mais erros abertos</small></h2>
-    <div class="card"><h3>Mapa dos padrões <span><em>clique em um padrão</em> <a class="more" href="#/mapa">Abrir o mapa completo →</a></span></h3><div id="mapaMini"></div>
-      <div class="legend"><span><i style="background:var(--r)"></i>10 ou mais abertos</span><span><i style="background:var(--a)"></i>5 a 9</span><span><i style="background:var(--c)"></i>1 a 4</span><span><i style="background:var(--g)"></i>dominado</span></div></div>
-  </section>
-
-  <section id="rota"><h2>Jornada <small>da onde você está até o C1 e o plano da professora</small></h2>
+    <section id="rota"><h2>Jornada <small>da onde você está até o C1 e o plano da professora</small></h2>
     <div class="card"><h3>Rota de níveis <em id="rotaSub"></em></h3><div id="rotaNiv"></div></div>
     <div class="grid g3" style="margin-top:16px" id="rotaEtapas"></div>
     <div class="grid g2" style="margin-top:16px">
@@ -242,7 +241,6 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
     <div class="grid" style="gap:16px">
       <div class="card"><h3>1 · Seu dia de estudo</h3><div id="f1"></div></div>
       <div class="card"><h3>2 · Ciclo do erro e repetição espaçada</h3><div id="f2"></div></div>
-      <div class="card"><h3>3 · Como este painel se atualiza</h3><div id="f3"></div></div>
     </div>
   </section>
   </div>
@@ -251,7 +249,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
 <div class="tip" id="tip"></div>
 <script>
 const D = /*__DATA__*/null;
-const $ = (id) => document.getElementById(id);
+const $ = (id) => document.getElementById(id) || document.createElement('div');
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const K = D.kpi, nf = (n) => (n ?? 0).toLocaleString('pt-BR');
@@ -376,20 +374,44 @@ $('qdia').innerHTML = cols(D.dias.map((d) => ({ data: d.data, ok: d.ac, ko: d.to
   $('atv').innerHTML = cols(all.map((s) => ({ data: s, e: D.erroPorDia[s] || 0, w: D.palavrasPorDia[s] || 0 })), 560, 250, [{ k: 'e', c: 'var(--v)' }, { k: 'w', c: 'var(--c)' }], (r) => `<b>${br(r.data)}</b><br>${r.e} erros novos · ${r.w} palavras novas`) + `<div class="legend"><span><i style="background:var(--v)"></i>erros novos</span><span><i style="background:var(--c)"></i>palavras novas</span></div>`;
 }
 
-// linha de acerto
+// linha de acerto (por semana, só sessões completas)
 {
-  const R = D.dias.filter((d) => d.pct !== null), W = 700, H = 260, L = 36, B = 26, T = 12;
-  if (R.length < 2) $('linha').innerHTML = empty('Precisa de pelo menos 2 dias de estudo.');
+  const R = D.acertoSemanal.filter((d) => d.pct !== null), W = 700, H = 260, L = 36, B = 26, T = 12;
+  if (R.length < 2) $('linha').innerHTML = empty('Precisa de pelo menos 2 semanas de estudo.');
   else {
     const x = (i) => L + (i * (W - L - 14)) / (R.length - 1), y = (p) => T + (H - T - B) * (1 - p / 100);
     let g = [0, 25, 50, 75, 100].map((p) => `<line x1="${L}" x2="${W}" y1="${y(p)}" y2="${y(p)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(p) + 3}" text-anchor="end">${p}%</text>`).join('');
     g += `<line x1="${L}" x2="${W}" y1="${y(80)}" y2="${y(80)}" stroke="var(--g)" stroke-dasharray="5 4" opacity=".7"/>`;
     const pts = R.map((d, i) => [x(i), y(d.pct)]);
-    const path = pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ');
-    g += `<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient></defs><path d="${path} L${pts[pts.length - 1][0]} ${y(0)} L${pts[0][0]} ${y(0)}Z" fill="url(#ga)"/><path d="${path}" fill="none" stroke="var(--v)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
-    g += R.map((d, i) => `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="5.5" fill="${pctColor(d.pct)}" stroke="var(--bg)" stroke-width="2.5" data-tip="<b>${br(d.data)}</b><br>${d.pct}% · ${d.ac}/${d.total} em ${d.sessoes} sessão(ões)"/>${R.length <= 14 || i % Math.ceil(R.length / 12) === 0 ? `<text x="${pts[i][0]}" y="${H - 8}" text-anchor="middle">${br(d.data)}</text>` : ''}`).join('');
+    g += `<path d="${pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ')}" fill="none" stroke="#8b5cf6" stroke-width="3"/>`;
+    g += R.map((d, i) => `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="6" fill="${pctColor(d.pct)}" stroke="var(--bg)" stroke-width="2.5" data-tip="<b>Semana de ${br(d.ini)}</b><br>${d.pct}% · ${d.ac}/${d.total} em ${d.sessoes} sessão(ões) completa(s)${d.interrompidas ? '<br>+ ' + d.interrompidas + ' interrompida(s), fora da conta' : ''}"/><text x="${pts[i][0]}" y="${H - 8}" text-anchor="middle">${br(d.ini)}</text>`).join('');
     $('linha').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
   }
+}
+
+// pronto para a entrevista
+$('pronto').innerHTML = '<div class="grid g3">' + D.prontoEntrevista.map((i) => {
+  const ok = i.valor !== null && (i.maiorMelhor ? i.valor >= i.meta : i.valor <= i.meta), v = i.valor === null ? '–' : i.valor + (i.fmt === '%' ? '%' : '');
+  const T = i.tend, seta = !T || T.bom === null ? '→' : (T.delta > 0 ? '↑' : '↓'), cor = !T || T.bom === null ? 'var(--mu)' : T.bom ? 'var(--g)' : 'var(--r)';
+  const tx = T ? `<span style="color:${cor};font-weight:700">${seta} ${T.bom === null ? 'igual' : T.bom ? 'melhorou' : 'piorou'}</span> ${esc(T.txt || (T.delta > 0 ? '+' : '') + T.delta + (i.fmt === '%' ? ' pts' : '') + ' contra o período anterior')}<br>` : '';
+  return `<div class="kpi card" style="--k:var(--${ok ? 'g' : 'r'})"><div class="v" style="color:var(--${ok ? 'g' : 'r'})">${v}</div><div class="l">${esc(i.rotulo)}</div><div class="d">${tx}Meta: ${i.maiorMelhor ? '≥' : '≤'} ${i.meta}${i.fmt === '%' ? '%' : ''} · ${esc(i.dica)}</div></div>`; }).join('') + '</div><p class="sub" style="margin-top:10px">Metas editáveis em <b>Dashboard/metas.json</b>.</p>';
+
+// aviso de gap
+if (D.gap.aviso) $('gap').innerHTML = `<div class="card" style="border-color:var(--r);margin-bottom:16px"><b style="color:var(--r)">⚠ ${D.gap.dias} dias sem estudar</b> <span class="sub">Último dia: ${br(D.gap.ultimo)}. A versão mínima de 10 minutos já conta como dia cumprido.</span></div>`;
+
+// progresso por padrão
+{
+  const sem = D.progressoPadroes[0] ? D.progressoPadroes[0].porSemana.length : 0, max = Math.max(1, ...D.progressoPadroes.flatMap((p) => p.porSemana));
+  $('progPad').innerHTML = '<div class="scroll"><table style="width:100%;border-collapse:collapse;font-size:13px"><tr style="text-align:left;color:var(--mu)"><th>Padrão</th><th>Por semana (mais antiga → atual)</th><th>Último erro</th><th>14 dias</th></tr>' + D.progressoPadroes.map((p) => {
+    const bars = p.porSemana.map((n) => `<span data-tip="${n} erro(s) novo(s)" style="display:inline-block;width:18px;margin-right:3px;height:${4 + Math.round((n / max) * 26)}px;background:${n ? 'var(--v)' : 'var(--grid)'};border-radius:3px;vertical-align:bottom"></span>`).join('');
+    const cor = p.tend === 'melhorou' ? 'var(--g)' : p.tend === 'piorou' ? 'var(--r)' : 'var(--mu)', ic = p.tend === 'melhorou' ? '↓ melhorou' : p.tend === 'piorou' ? '↑ piorou' : '→ igual';
+    return `<tr style="border-top:1px solid var(--grid)"><td style="padding:8px 6px"><b>${esc(p.nome)}</b><br><span class="sub">${p.abertos} abertos</span></td><td>${bars}</td><td>${p.ultimo ? 'há ' + p.diasSem + ' d (' + br(p.ultimo) + ')' : '–'}</td><td style="color:${cor};font-weight:700">${ic}<br><span class="sub" style="font-weight:400">${p.rec} novos (antes ${p.ant})</span></td></tr>`; }).join('') + '</table></div>';
+}
+
+// vocabulário por tema
+{
+  const tot = D.vocabPorTema.reduce((s, x) => s + x.n, 0) || 1;
+  $('vtema').innerHTML = hbars(D.vocabPorTema.map((x) => ({ l: x.tema, v: Math.round((x.n / tot) * 100), n: x.n })), (r) => r.n + ' palavras') + '<p class="sub" style="margin-top:10px">Edite os temas em <b>Dashboard/temas-vocab.json</b>.</p>';
 }
 
 // acerto por grupo e teste mensal
