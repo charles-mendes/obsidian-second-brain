@@ -24,8 +24,8 @@ Voltar para [[Mapa - Inglês]] · Controle e revisão dos erros: [[Caderno de Er
 | [[#Padrão 9 — -s da 3ª pessoa]] | 12 | 0 | 35 |
 | [[#Padrão 4 — Preposição com lugar e movimento]] | 12 | 0 | 34 |
 | [[#Padrão 10 — Tempo verbal não segue a palavra de tempo]] | 12 | 0 | 29 |
-| [[#Padrão 5 — Palavras parecidas]] | 9 | 0 | 14 |
-| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 8 | 0 | 18 |
+| [[#Padrão 5 — Palavras parecidas]] | 8 | 0 | 13 |
+| [[#Padrão 1 — Volta pro presente no 2º verbo]] | 7 | 0 | 17 |
 | [[#Padrão 3 — Confunde verbos irregulares parecidos]] | 4 | 0 | 10 |
 | [[#Padrão 2 — Regulariza verbo irregular com -ed]] | 4 | 0 | 9 |
 | [[#Padrão 13 — Monta errado o -ing]] | 4 | 0 | 4 |
@@ -61,6 +61,7 @@ Treinar: `/english-drill story`
 - 🔄 ❌ I put my phone... and forget it → ✅ ...and forgot it — 💡 forget → forgot (família get/got) · *irregular* · desde 2026-11-24 ×2 · na fila
 - 🔄 ❌ Then she ate lunch and goes home → ✅ Then she ate lunch and went home — 💡 last Saturday vale para os DOIS verbos; depois de and o passado continua: CONTE OS VERBOS · *story* · desde 2026-12-22 · na fila
 - 🔄 ❌ but she begin at 9 AM → ✅ but it began at 9 AM — 💡 begin → began (família sing/sang, drink/drank) · *irregular* · desde 2026-11-24 · na fila · também padrão 6
+- 🔄 ❌ A play shoot in my and get my loot → ✅ A player shot me and took my loot — 💡 cada verbo no passado: shoot → shot, take → took; sabia "shot" no teste, esqueceu de usar · *story* · desde 2026-11-29 · na fila
 <!-- /erros:p1 -->
 
 ---
@@ -252,6 +253,7 @@ Treinar: `/english-drill be-have`, `/english-drill adverbs`, `/english-drill dia
 - 🔄 ❌ I returned it three times / return to the gym → ✅ I went back three times / go back to the gym — 💡 voltar (a um lugar) = go back / come back; return = devolver (aulas de terça) · *vocabulário* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ many youngs → ✅ many young people — 💡 young é adjetivo, não ganha -s; "os jovens" = young people (aulas de terça) · *plurals* · desde 2026-12-20 ×2 · na fila
 - 🔄 ❌ We are a lot cool → ✅ We are very cool — 💡 muito + adjetivo = very; muito + verbo = a lot (I like it a lot) · *adverbs* · desde 2026-06-23 · na fila
+- 🔄 ❌ a shield new → ✅ a new shield — 💡 adjetivo vem ANTES do substantivo: new shield, rare gun, American squad · *naturalidade* · desde 2026-11-29 · na fila
 - 🔄 ❌ shoot in my → ✅ shot me — 💡 atirar em alguém = shoot someone (sem "in"); mim = me, meu = my · *gramática* · desde 2026-11-29 · na fila
 - 🔄 ❌ took shawer fast → ✅ took a quick shower — 💡 banho rápido = a quick shower: adjetivo ANTES do substantivo, com "a" · *naturalidade* · desde 2026-12-01 · na fila
 - 🔄 ❌ at 10 PM to night → ✅ at 10 PM (ou at 10 at night) — 💡 PM já é "da noite"; tonight = hoje à noite · *naturalidade* · desde 2026-12-01 · na fila
