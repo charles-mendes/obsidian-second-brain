@@ -10,6 +10,12 @@ Fichas feitas pela skill /english-drill: o erro, a regra com as minhas palavras 
 
 ## Padrão 8 — Calcos do português
 
+- 2026-12-28 · ❌ Leo paid the electricity bill (era conta de água) → ✅ Leo paid the water bill
+  - 🧠 Minha regra: o tipo da conta vem antes de *bill* (sem "of").
+  - ✍️ Minha frase: I pay the car bill on Monday. (melhor: car payment)
+- 2026-12-28 · ❌ went the church → ✅ went to church
+  - 🧠 Minha regra: *went to church* = ir à igreja (atividade, sem the); *the church* = o prédio.
+  - ✍️ Minha frase: I will go to church next Saturday.
 - 2026-12-07 · ❌ I'm developer → ✅ I'm a developer
   - 🧠 Minha regra: em português "eu sou desenvolvedor" não leva "um", mas em inglês leva o artigo a/an (um, uma): um carro, uma pessoa, um guarda-chuva. Com profissão é obrigatório.
   - ✍️ Minha frase: My mother is a hairdresser.
