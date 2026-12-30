@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2f5de5f8306b41dc",
+        "id": "1134e3aea21f339f",
         "type": "tabs",
         "children": [
           {
-            "id": "cb196d1618b39c59",
+            "id": "a632846cd908f426",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Prática/Resumos de Vídeos/Vídeo - How to learn English fast (Even if you're a beginner).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Vídeo - How to learn English fast (Even if you're a beginner)"
+              "title": "New tab"
             }
           }
         ]
