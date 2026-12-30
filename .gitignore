@@ -24,3 +24,7 @@ English/6 - Prática/Vídeos/**/*.webm
 English/6 - Prática/Vídeos/**/*.json
 English/4 - Vocabulário/Anki Vídeos/*.apkg
 English/4 - Vocabulário/Anki Vídeos/.midia/
+
+# Painel Renda Digital: seus lançamentos de lucro ficam só na sua máquina
+Empreendedorismo/painel-renda-digital/data/
+Empreendedorismo/painel-renda-digital/node_modules/

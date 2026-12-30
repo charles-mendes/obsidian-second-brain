@@ -1,0 +1,8 @@
+{
+  "name": "painel-renda-digital",
+  "version": "1.0.0",
+  "description": "Painel local de acompanhamento das 5 melhores ideias de renda digital",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "license": "ISC"
+}

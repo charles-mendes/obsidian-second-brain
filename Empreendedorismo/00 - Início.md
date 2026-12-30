@@ -14,6 +14,7 @@ Objetivo: construir patrimônio, criar riqueza e tirar projetos do papel.
 - [[Formas de Ficar Rico]] — visão geral dos caminhos para riqueza
 - [[Pirâmide da Alavancagem]] — como aumentar a renda sem depender só do tempo
 - [[Competências para Construir uma Empresa de Milhões]] — ordem de prioridade para aprender
+- [[00 - Renda Digital]] — pasta para ganhar dinheiro de forma digital
 - [[Plataforma de Edição de Vídeo por IA]] — projeto em andamento
 
 ## Outros vaults
@@ -34,6 +35,7 @@ Links para notas de outros vaults abrem o vault correspondente no Obsidian.
 | `Fundamentos/` | Conceitos base: formas de ficar rico, alavancagem, mentalidade |
 | `Riqueza/` | Construtores de patrimônio e criadores de riqueza |
 | `Construir Empresa/` | Competências e estratégia para montar uma empresa |
+| `Renda Digital/` | Ganhar dinheiro online: ideias, IA First, marketing digital e projeto das 10 fontes de renda (índice: [[00 - Renda Digital]]) |
 | `Projetos/` | Projetos próprios em andamento |
 | `Referências/` | Listas de vídeos, livros e playlists |
 | `Anexos/Imagens` | Prints e imagens coladas (pasta padrão de anexos) |

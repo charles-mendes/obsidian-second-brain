@@ -27,8 +27,15 @@ Voltar para [[00 - Início]]
 ## Construir uma empresa
 
 - [[Competências para Construir uma Empresa de Milhões]] — o que aprender e em que ordem
+
+## Renda Digital
+
+- [[00 - Renda Digital]] — índice da pasta para ganhar dinheiro online
 - [[Empresa IA First]] — como usar IA para validar, construir e escalar
 - [[Ideias de Negócio e Renda Extra]] — Naval, serviços locais, licitações, produtos digitais e argumentos de venda
+- [[Projeto automatizar 10 fontes de renda pela internet para faturar 1 milhão em 2027]] — meta R$ 1 milhão em 2027
+- [[Reels Salvos - Estratégias de Renda Online]] — estratégias dos reels salvos de 29/12/2026
+- Marketing digital: [[Bem-vindos ao Curso!]], [[Elementos básicos do marketing digital]], [[Guia Completo de Marketing Digital de Conteúdo]]
 
 ## Projetos
 

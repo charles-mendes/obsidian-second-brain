@@ -1,0 +1,556 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Painel Renda Digital</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap">
+<style>
+/* Layout: uma faixa de indicadores no topo, depois cinco cartões expansíveis em ordem de prioridade,
+   cada um com o passo a passo à esquerda e o acompanhamento (métrica, lucro) à direita. */
+:root{
+  --bg:#f2f5f5; --surface:#ffffff; --surface-2:#f7faf9; --ink:#13232a; --muted:#5a6b72; --line:#d9e2e4;
+  --accent:#0a6b63; --accent-ink:#ffffff; --accent-soft:#dcf0ed;
+  --pos:#0f7a55; --pos-soft:#dcf3e8; --warn:#9a5600; --warn-soft:#fbecd2; --neg:#b3261e; --neg-soft:#fbe0de;
+  --f-ui:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-head:'IBM Plex Sans Condensed','IBM Plex Sans',system-ui,sans-serif;
+  --f-num:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1518; --surface:#142126; --surface-2:#101b1f; --ink:#e5eef0; --muted:#94a7ad; --line:#25363c;
+    --accent:#45c8b8; --accent-ink:#06211e; --accent-soft:#113530;
+    --pos:#52cf9c; --pos-soft:#12372b; --warn:#e8a548; --warn-soft:#3a2b10; --neg:#f2877f; --neg-soft:#3d1b19;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1518; --surface:#142126; --surface-2:#101b1f; --ink:#e5eef0; --muted:#94a7ad; --line:#25363c;
+  --accent:#45c8b8; --accent-ink:#06211e; --accent-soft:#113530;
+  --pos:#52cf9c; --pos-soft:#12372b; --warn:#e8a548; --warn-soft:#3a2b10; --neg:#f2877f; --neg-soft:#3d1b19;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.5;
+  padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance;letter-spacing:.005em}
+h1{font-size:30px;line-height:1.15}
+h2{font-size:20px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+p{margin:0}
+.muted{color:var(--muted)}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{display:flex;gap:12px 24px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap}
+header.top p{max-width:60ch;margin-top:6px;color:var(--muted)}
+.sync{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.sync[data-s="erro"]{color:var(--neg);border-color:var(--neg)}
+.sync[data-s="salvo"]{color:var(--pos)}
+
+/* indicadores */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.kpi{padding:16px 18px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.kpi+.kpi{border-left:1px solid var(--line)}
+.kpi .l{font-size:12px;color:var(--muted)}
+.kpi .v{font-family:var(--f-num);font-size:24px;font-weight:500;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.kpi .s{font-size:12px;color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:3px;width:0}
+.bar.pos>i{background:var(--pos)}
+.neg-t{color:var(--neg)} .pos-t{color:var(--pos)}
+
+.sec-head{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
+.sec-head p{color:var(--muted);max-width:70ch}
+
+/* critério da escolha */
+.why-box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:8px 28px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.why-box p{color:var(--muted);font-size:14px}
+.why-box b{color:var(--ink);font-weight:600}
+
+/* cartões */
+.ideas{display:flex;flex-direction:column;gap:12px}
+details.idea{background:var(--surface);border:1px solid var(--line);border-radius:10px}
+details.idea>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;gap:10px 16px;align-items:center;
+  grid-template-columns:36px minmax(0,1.6fr) auto minmax(110px,.8fr) minmax(0,.7fr) 18px}
+details.idea>summary::-webkit-details-marker{display:none}
+.chev{width:10px;height:10px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s;justify-self:center;margin-top:-4px}
+details[open]>summary .chev{transform:rotate(-135deg);margin-top:4px}
+.rank{width:32px;height:32px;border-radius:8px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-family:var(--f-num);font-weight:600}
+.ititle{min-width:0}
+.ititle .n{font-weight:600;overflow-wrap:anywhere}
+.ititle .c{font-size:12px;color:var(--muted)}
+.pill{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill[data-st="andamento"]{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.pill[data-st="faturando"]{background:var(--pos-soft);border-color:transparent;color:var(--pos)}
+.pill[data-st="pausada"]{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+.pill[data-st="descartada"]{background:var(--neg-soft);border-color:transparent;color:var(--neg)}
+.prog{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+.lucro-s{text-align:right;font-family:var(--f-num);font-weight:500;font-variant-numeric:tabular-nums}
+.lucro-s small{display:block;font-family:var(--f-ui);font-weight:400;font-size:11px;color:var(--muted)}
+
+.body{border-top:1px solid var(--line);padding:18px 16px 20px;display:flex;flex-direction:column;gap:18px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}
+.facts div{min-width:0}
+.facts dt{font-size:12px;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.phase{display:flex;flex-direction:column;gap:6px}
+.phase h3{margin-bottom:2px}
+.step{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer}
+.step:hover{background:var(--surface-2)}
+.step input{margin-top:4px;width:16px;height:16px;accent-color:var(--accent);flex:none}
+.step span{min-width:0;overflow-wrap:anywhere}
+.step.done span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+
+.panel{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:12px;color:var(--muted)}
+input[type=text],input[type=number],input[type=date],select,textarea{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-width:0}
+textarea{resize:vertical;min-height:64px}
+.row{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.metric{display:flex;align-items:center;gap:10px}
+.metric .val{font-family:var(--f-num);font-size:22px;min-width:3ch;text-align:center;font-variant-numeric:tabular-nums}
+.btn{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.sq{width:34px;height:34px;padding:0;font-size:18px;line-height:1}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+.btn.danger{color:var(--neg);border-color:var(--neg)}
+.btn.link{border:0;background:none;color:var(--muted);padding:2px 6px;font-size:12px}
+.lancs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.lanc{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.lanc .d{color:var(--muted);font-family:var(--f-num);font-size:12px}
+.lanc .nt{min-width:0;overflow-wrap:anywhere;color:var(--muted)}
+.empty{font-size:13px;color:var(--muted)}
+.alert{font-size:12px;color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:4px 10px}
+
+/* fila e descartes */
+.queue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.q .t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.q b{font-weight:600}
+.q p{font-size:14px;color:var(--muted)}
+.tag{font-size:11px;padding:1px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.tag.A{background:var(--pos-soft);color:var(--pos)}
+.tag.B{background:var(--warn-soft);color:var(--warn)}
+.tag.X{background:var(--neg-soft);color:var(--neg)}
+.table-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+th,td{text-align:left;padding:9px 14px;border-top:1px solid var(--line)}
+th{font-size:12px;color:var(--muted);font-weight:500;border-top:0}
+td.r,th.r{text-align:right}
+footer{font-size:12px;color:var(--muted);max-width:80ch}
+
+@media (max-width:860px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi:nth-child(3){border-left:0}
+  .kpi:nth-child(n+3){border-top:1px solid var(--line)}
+  .why-box,.queue{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  details.idea>summary{grid-template-columns:36px minmax(0,1fr) 18px;grid-template-areas:"r t c" ". p p" ". g g" ". l l"}
+  details.idea>summary .rank{grid-area:r}
+  details.idea>summary .ititle{grid-area:t}
+  details.idea>summary .chev{grid-area:c}
+  details.idea>summary .pillbox{grid-area:p}
+  details.idea>summary .prog{grid-area:g}
+  details.idea>summary .lucro-s{grid-area:l;text-align:left}
+}
+@media (max-width:480px){.kpi .v{font-size:20px}.row{grid-template-columns:1fr}.lanc{grid-template-columns:auto minmax(0,1fr) auto}.lanc .x{grid-column:1/-1;justify-self:end}}
+</style></head><body>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Painel Renda Digital</h1>
+      <p>As 5 ideias escaláveis (produtos e audiência, sem prestar serviço) com mais chance de dar lucro para você começar agora, com passo a passo, acompanhamento e registro do lucro de cada uma.</p>
+    </div>
+    <span class="sync" id="sync" data-s="carregando">Carregando seus dados…</span>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Resumo"></section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Por que estas 5</h2>
+      <p>Filtro: 100% digital, sem prestar serviço e sem trabalho manual, para a renda crescer sem depender das suas horas. A ordem é a ordem sugerida para começar.</p>
+    </div>
+    <div class="why-box">
+      <p><b>Renda estável primeiro.</b> Trabalho remoto internacional usa os seus 8 anos de Java e Laravel e financia o resto.</p>
+      <p><b>Uma fonte que escala.</b> Agentes de IA para empresas é a ideia com maior teto, e combina com a trilha de FDE.</p>
+      <p><b>Mesmos clientes, duas ofertas.</b> Sites para negócios locais é a porta de entrada: o dono de empresa que pede site também compra automação.</p>
+      <p><b>Produto por último.</b> Produto digital de nicho entra no fim, com pré-venda, porque depende de ter quem compre. Só entram ideias 100% digitais, sem trabalho manual.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Aplicação das ideias</h2>
+      <p>Abra cada ideia, marque os passos conforme faz, atualize a métrica e registre o lucro. Tudo fica salvo.</p>
+    </div>
+    <div class="ideas" id="ideas"></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Todos os lançamentos de lucro</h2>
+      <p>Use valor negativo quando a ideia deu prejuízo no período.</p>
+    </div>
+    <div class="table-wrap"><table id="hist"><thead><tr><th>Data</th><th>Ideia</th><th>Nota</th><th class="r">Lucro</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Fila: entram quando uma das 5 render</h2>
+      <p>Também são boas ideias, mas ficam para depois para você não abrir muitas frentes ao mesmo tempo.</p>
+    </div>
+    <div class="queue" id="queue"></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Descartadas</h2>
+      <p>Não geram lucro relevante, são isca de curso ou fogem do seu critério (serviço, emprego, trabalho manual).</p>
+    </div>
+    <div class="queue" id="trash"></div>
+  </section>
+
+  <footer>Os números dos reels (faturamentos, ganhos por mês) são promessas de terceiros e não foram verificados. As estimativas de investimento e prazo deste painel são minhas. Confira cada uma com o seu custo real antes de investir dinheiro.</footer>
+</div>
+
+<script>
+const META_ANUAL = 1000000, META_MES = META_ANUAL / 12;
+
+const STATUS = [
+  ['nao','A começar'],['andamento','Em andamento'],['faturando','Gerando lucro'],['pausada','Pausada'],['descartada','Descartada']
+];
+
+const IDEIAS = [
+  { id:'kits', rank:1, nome:'Kits e templates de código prontos', cat:'Produto digital · Só com condição',
+    porque:'Você monta projetos Laravel e Java do zero há anos. Um starter pronto (login, pagamento, painel) economiza semanas de outros devs, e a venda é por download: o mesmo arquivo vende 1 ou 1.000 vezes.',
+    fatos:[['Investimento','Muito baixo, só tempo'],['Primeira renda','Algumas semanas a 2 meses'],['Risco','Médio (existem kits grátis)'],['Gargalo','Divulgação, não a criação']],
+    metrica:{rotulo:'Vendas feitas',meta:10},
+    lucroDica:'Vendas do kit menos taxas da plataforma',
+    fases:[
+      {n:'Escolher',p:['Ver kits à venda em marketplaces (Gumroad, Lemon Squeezy, lojas de templates) e o que mais vende','Escolher 1 kit específico com diferencial claro (ex.: Laravel + assinatura + painel admin)']},
+      {n:'Construir',p:['Montar o kit com README e instalação em 10 minutos','Testar do zero em máquina limpa','Escrever a página de venda com demonstração e preço']},
+      {n:'Vender',p:['Publicar em 1 plataforma de venda de produtos digitais','Divulgar 1 post por dia durante 7 dias em comunidades de devs','Responder dúvidas, corrigir e lançar a 1ª atualização']}
+    ]},
+  { id:'produto', rank:2, nome:'Produto digital de nicho com pré-venda', cat:'Produto digital · Só com condição',
+    porque:'Escala sem gastar mais tempo por venda, mas só funciona com quem compre. Por isso a pré-venda vem antes de produzir qualquer coisa.',
+    fatos:[['Investimento','Muito baixo'],['Primeira renda','Algumas semanas, se houver pré-venda'],['Risco','Alto sem público'],['Gargalo','Divulgação, não a criação']],
+    metrica:{rotulo:'Pessoas que toparam comprar',meta:10},
+    lucroDica:'Vendas do produto menos custos',
+    fases:[
+      {n:'Escolher e testar',p:['Escolher um tema em que você tem experiência real (ex.: carreira dev, inglês para dev)','Descrever o produto em uma oferta curta com preço','Oferecer em pré-venda a 10 pessoas antes de produzir']},
+      {n:'Produzir só se houver demanda',p:['Se pelo menos 3 toparem, escrever o conteúdo com apoio de IA','Revisar tudo à mão, sem fatos nem depoimentos inventados','Gerar o PDF e definir pagamento e entrega']},
+      {n:'Divulgar e decidir',p:['Divulgar por 7 dias (1 post por dia)','Depois de 30 dias, decidir: manter, melhorar ou descartar']}
+    ]},
+  { id:'curso', rank:3, nome:'Curso ou comunidade para devs (Java/Laravel para IA)', cat:'Produto digital · Só com condição',
+    porque:'Você é dev sênior fazendo a transição para IA e FDE. O que você aprende vira aula para outros devs na mesma situação. Grava uma vez e vende várias.',
+    fatos:[['Investimento','Baixo'],['Primeira renda','1 a 3 meses, com pré-venda'],['Risco','Médio'],['Gargalo','Ter público de devs']],
+    metrica:{rotulo:'Pré-inscritos ou compradores',meta:20},
+    lucroDica:'Vendas do curso menos taxas e custos',
+    fases:[
+      {n:'Definir',p:['Escrever a transformação em 1 frase (ex.: dev Java ou Laravel que consegue uma vaga de IA em 90 dias)','Montar o programa em 6 a 8 aulas','Conversar com 10 devs e perguntar se pagariam e quanto']},
+      {n:'Pré-venda',p:['Abrir pré-venda com preço de lançamento para 20 vagas','Só produzir se pelo menos 5 pagarem']},
+      {n:'Produzir e entregar',p:['Gravar as aulas, usando IA para roteiro e revisão','Entregar a turma 1 e pedir depoimentos reais','Transformar em curso gravado e vender sempre']}
+    ]},
+  { id:'saas', rank:4, nome:'Micro-SaaS: ferramenta própria por assinatura', cat:'Software próprio · Só com condição',
+    porque:'É o que mais escala: o software atende mil usuários sem mais horas suas. Também é o de maior risco, então a validação vem antes do código.',
+    fatos:[['Investimento','Baixo (tempo e hospedagem)'],['Primeira renda','2 a 4 meses'],['Risco','Alto se construir antes de validar'],['Gargalo','Achar um problema que alguém pague para resolver']],
+    metrica:{rotulo:'Pessoas na lista de espera',meta:30},
+    lucroDica:'Assinaturas recebidas menos custos de hospedagem e IA',
+    fases:[
+      {n:'Achar o problema',p:['Listar 10 irritações repetidas que você já sentiu como dev','Confirmar em fóruns e comunidades que outras pessoas reclamam e já pagam por soluções parciais','Escolher 1 e escrever a promessa em uma frase']},
+      {n:'Validar sem código',p:['Criar uma página de espera com a promessa e o preço','Levar 30 pessoas para a lista de espera','Conversar com 5 delas e perguntar se pagariam']},
+      {n:'Construir o mínimo',p:['Construir só a função central, com apoio de IA','Cobrar desde o 1º usuário','Revisar segurança (autenticação, segredos) e o custo de IA por uso']},
+      {n:'Medir',p:['Chegar a 10 assinantes pagantes','Medir cancelamento e custo por usuário','Decidir: manter, melhorar ou parar']}
+    ]},
+  { id:'canal', rank:5, nome:'Canal de conteúdo com afiliados (teste de 90 dias)', cat:'Audiência · Só com condição',
+    porque:'Audiência é o ativo que mais escala e ainda alimenta as outras 4 ideias. Mas demora e paga pouco no começo: um reel citou ~1 milhão de views rendendo cerca de US$ 1.600 (dado não verificado).',
+    fatos:[['Investimento','Muito baixo'],['Primeira renda','3 a 12 meses'],['Risco','Alto (depende de constância)'],['Gargalo','Publicar toda semana por meses']],
+    metrica:{rotulo:'Vídeos publicados',meta:30},
+    lucroDica:'Comissões de afiliado e monetização',
+    fases:[
+      {n:'Preparar',p:['Escolher 1 tema e 1 público (ex.: dev que quer trabalhar com IA)','Definir 3 formatos fixos de vídeo curto','Abrir o canal ou perfil e entrar em 1 programa de afiliados do tema']},
+      {n:'Publicar',p:['Publicar 3 vídeos por semana durante 30 dias','Anotar views, seguidores e cliques no link a cada semana']},
+      {n:'Decidir',p:['Aos 90 dias, comparar com o objetivo e decidir: continuar, mudar de tema ou parar','Se houver público, usá-lo para vender as ideias 1 a 4']}
+    ]}
+];
+
+const FILA = [
+  ['B','Newsletter paga para devs','Combina com o canal: audiência própria com assinatura. Entra depois de ter público.'],
+  ['B','Plugins e extensões (Chrome, VS Code, Obsidian)','Produtos pequenos e vendáveis. Entram se o micro-SaaS ou os kits mostrarem que você consegue vender software.']
+];
+const LIXO = [
+  ['X','Agentes de IA e sites para empresas (serviço)','Funciona, mas é prestação de serviço: troca tempo por dinheiro. Fora do seu critério.'],
+  ['X','Trabalho remoto internacional (emprego)','Renda estável, mas é salário e não escala.'],
+  ['X','Serviços locais manuais (ar-condicionado e similares)','Trabalho manual, limitado ao seu tempo.'],
+  ['X','Apps, pesquisas e microtarefas pagas','Pagam centavos e não escalam.'],
+  ['X','Apostador profissional','O próprio autor diz que 99% perdem.'],
+  ['X','Canal dark repetitivo e canal infantil com IA','Risco de monetização negada e pouca receita.'],
+  ['X','Cursos que mostram "minhas comissões" e vendem o método','Quem lucra é quem vende o curso.'],
+  ['X','PDF genérico em 5 minutos','Sem nicho, revisão e canal de venda, ninguém paga.'],
+  ['X','Manifestação e "salto quântico"','Não gera renda.']
+];
+
+/* ---------- utilitários ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  for (const k in (attrs||{})){
+    const v = attrs[k];
+    if (k==='class') e.className = v;
+    else if (k==='text') e.textContent = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (v===true) e.setAttribute(k,'');
+    else if (v!==false && v!=null) e.setAttribute(k, v);
+  }
+  for (const c of kids.flat()){ if (c==null||c===false) continue; e.append(c.nodeType ? c : document.createTextNode(c)); }
+  return e;
+}
+const brl = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const brlSigned = n => (n>0?'+':'') + brl(n);
+const hoje = () => new Date().toLocaleDateString('sv-SE');
+const fmtData = s => { const p = String(s||'').split('-'); return p.length===3 ? p[2]+'/'+p[1]+'/'+p[0] : s; };
+const clone = o => JSON.parse(JSON.stringify(o));
+const vazio = () => ({status:'nao', done:{}, metric:0, next:'', notes:'', startedAt:'', updatedAt:''});
+const totalPassos = i => i.fases.reduce((a,f)=>a+f.p.length,0);
+
+/* ---------- estado ---------- */
+const state = { ideas:{}, lucros:[] };
+const refs = {};
+let db = null, mode = 'carregando';
+const dirty = {}, chains = {}, confirming = new Set();
+let loadTimer = null, ideasReady = false, lucrosReady = false;
+
+function get(id){ return state.ideas[id] || vazio(); }
+function ensure(id){ if(!state.ideas[id]) state.ideas[id] = vazio(); return state.ideas[id]; }
+
+function setSync(s, extra){
+  const el = $('#sync'); if(!el) return;
+  const map = {carregando:'Carregando seus dados…', salvando:'Salvando…', salvo:'Salvo neste computador', erro:'Não foi possível salvar. Tente de novo.', local:'Sem banco: salvando só neste navegador', lento:'Demorando para carregar. O que você digitar pode não ser salvo.'};
+  el.dataset.s = s; el.textContent = map[s] || s;
+}
+
+/* ---------- persistência (servidor local, data/painel.json) ---------- */
+async function api(method, url, body){
+  const r = await fetch(url, {method, headers:{'Content-Type':'application/json'}, body: body ? JSON.stringify(body) : undefined});
+  if(!r.ok) throw new Error(await r.text());
+  return r.json();
+}
+function queue(key, fn){ chains[key] = (chains[key]||Promise.resolve()).then(fn); return chains[key]; }
+function persistIdea(id){
+  const it = ensure(id); it.updatedAt = new Date().toISOString();
+  if(!it.startedAt && (it.status!=='nao' || Object.keys(it.done).length)) it.startedAt = hoje();
+  setSync('salvando');
+  queue('i'+id, () => api('PUT', '/api/ideias/'+id, clone(state.ideas[id])))
+    .then(()=>setSync('salvo')).catch(()=>setSync('erro'));
+}
+const timers = {};
+function persistLater(id){ clearTimeout(timers[id]); timers[id] = setTimeout(()=>persistIdea(id), 600); }
+function addLucro(ideaId, data, valor, nota){
+  setSync('salvando');
+  return api('POST', '/api/lucros', {ideaId, date:data, amount:valor, note:nota})
+    .then(r=>{ state.lucros.push(r); setSync('salvo'); paint(); }).catch(()=>setSync('erro'));
+}
+function delLucro(id){
+  setSync('salvando');
+  return api('DELETE', '/api/lucros/'+id)
+    .then(()=>{ state.lucros = state.lucros.filter(l=>l.id!==id); setSync('salvo'); paint(); }).catch(()=>setSync('erro'));
+}
+
+/* ---------- construção da página ---------- */
+function buildIdea(ide){
+  const r = refs[ide.id] = {};
+  const id = ide.id;
+  const total = totalPassos(ide);
+
+  r.pill = h('span',{class:'pill'});
+  r.progText = h('span',{class:'num'});
+  r.progBar = h('i');
+  r.lucroTot = h('span',{class:'num'});
+  r.lucroSub = h('small',{text:'lucro registrado'});
+  const sum = h('summary',{},
+    h('span',{class:'rank',text:String(ide.rank)}),
+    h('div',{class:'ititle'}, h('div',{class:'n',text:ide.nome}), h('div',{class:'c',text:ide.cat})),
+    h('span',{class:'pillbox'}, r.pill),
+    h('div',{class:'prog'}, r.progText, h('div',{class:'bar'}, r.progBar)),
+    h('div',{class:'lucro-s'}, r.lucroTot, r.lucroSub),
+    h('span',{class:'chev','aria-hidden':'true'})
+  );
+
+  // passo a passo
+  r.steps = [];
+  let idx = 0;
+  const fasesEl = ide.fases.map((f,fi)=>{
+    const items = f.p.map(txt=>{
+      const k = idx++;
+      const cb = h('input',{type:'checkbox',id:`${id}-s${k}`,onchange:()=>{
+        const it = ensure(id);
+        if(cb.checked) it.done[k] = true; else delete it.done[k];
+        if(cb.checked && it.status==='nao') it.status = 'andamento';
+        persistIdea(id); paint();
+      }});
+      const row = h('label',{class:'step',for:`${id}-s${k}`}, cb, h('span',{text:txt}));
+      r.steps[k] = {cb,row};
+      return row;
+    });
+    return h('div',{class:'phase'}, h('h3',{text:`${fi+1}. ${f.n}`}), items);
+  });
+
+  // acompanhamento
+  r.status = h('select',{id:`${id}-status`,onchange:()=>{ ensure(id).status = r.status.value; persistIdea(id); paint(); }},
+    STATUS.map(([v,t])=>h('option',{value:v,text:t})));
+  r.metricVal = h('span',{class:'val'});
+  r.metricBar = h('i');
+  const bump = d => { const it = ensure(id); it.metric = Math.max(0,(it.metric||0)+d); if(d>0 && it.status==='nao') it.status='andamento'; persistIdea(id); paint(); };
+  r.next = h('input',{type:'text',id:`${id}-next`,placeholder:'O que você vai fazer em seguida?',oninput:()=>{ ensure(id).next = r.next.value; persistLater(id); }});
+  r.notes = h('textarea',{id:`${id}-notes`,placeholder:'O que aprendeu, objeções dos clientes, números…',oninput:()=>{ ensure(id).notes = r.notes.value; persistLater(id); }});
+  r.activity = h('div',{class:'empty'});
+
+  // lucro
+  r.fData = h('input',{type:'date',id:`${id}-ldata`,value:hoje()});
+  r.fValor = h('input',{type:'number',id:`${id}-lvalor`,step:'0.01',inputmode:'decimal',placeholder:'0,00'});
+  r.fNota = h('input',{type:'text',id:`${id}-lnota`,placeholder:ide.lucroDica});
+  r.fErro = h('div',{class:'alert',hidden:true});
+  r.list = h('ul',{class:'lancs'});
+  const submit = () => {
+    const v = parseFloat(String(r.fValor.value).replace(',','.'));
+    if(!isFinite(v) || v===0){ r.fErro.textContent='Digite um valor diferente de zero.'; r.fErro.hidden=false; return; }
+    if(!r.fData.value){ r.fErro.textContent='Escolha a data.'; r.fErro.hidden=false; return; }
+    r.fErro.hidden = true;
+    addLucro(id, r.fData.value, v, r.fNota.value.trim());
+    if(v>0){ const it = ensure(id); if(it.status!=='faturando'){ it.status='faturando'; persistIdea(id); } }
+    r.fValor.value=''; r.fNota.value='';
+  };
+  const form = h('form',{class:'panel',onsubmit:e=>{e.preventDefault();submit();}},
+    h('h3',{text:'Registrar lucro'}),
+    h('div',{class:'row'},
+      h('div',{class:'field'},h('label',{for:`${id}-ldata`,text:'Data'}),r.fData),
+      h('div',{class:'field'},h('label',{for:`${id}-lvalor`,text:'Lucro em R$ (negativo se deu prejuízo)'}),r.fValor)),
+    h('div',{class:'field'},h('label',{for:`${id}-lnota`,text:'Nota'}),r.fNota),
+    r.fErro,
+    h('button',{class:'btn primary',type:'submit',text:'Registrar lucro'}),
+    r.list
+  );
+
+  const track = h('div',{class:'panel'},
+    h('h3',{text:'Acompanhamento'}),
+    h('div',{class:'field'},h('label',{for:`${id}-status`,text:'Situação'}),r.status),
+    h('div',{class:'field'},
+      h('label',{text:`${ide.metrica.rotulo} (meta: ${ide.metrica.meta})`}),
+      h('div',{class:'metric'},
+        h('button',{class:'btn sq',type:'button','aria-label':'Diminuir',text:'−',onclick:()=>bump(-1)}),
+        r.metricVal,
+        h('button',{class:'btn sq',type:'button','aria-label':'Aumentar',text:'+',onclick:()=>bump(1)}),
+        h('div',{class:'bar',style:'flex:1'},r.metricBar))),
+    h('div',{class:'field'},h('label',{for:`${id}-next`,text:'Próxima ação'}),r.next),
+    h('div',{class:'field'},h('label',{for:`${id}-notes`,text:'Anotações'}),r.notes),
+    r.activity
+  );
+
+  const body = h('div',{class:'body'},
+    h('p',{text:ide.porque}),
+    h('dl',{class:'facts'}, ide.fatos.map(([a,b])=>h('div',{},h('dt',{text:a}),h('dd',{text:b})))),
+    h('div',{class:'cols'},
+      h('div',{class:'col'}, h('h3',{text:`Passo a passo (${total} passos)`}), fasesEl),
+      h('div',{class:'col'}, track, form))
+  );
+  r.root = h('details',{class:'idea',open:ide.rank===1}, sum, body);
+  return r.root;
+}
+
+function buildStatic(){
+  $('#ideas').append(...IDEIAS.map(buildIdea));
+  const card = ([t,n,d]) => h('div',{class:'q'}, h('div',{class:'t'},h('b',{text:n}),h('span',{class:'tag '+t,text:t==='X'?'Descartar':(t==='A'?'Prioridade alta':'Só com condição')})), h('p',{text:d}));
+  $('#queue').append(...FILA.map(card));
+  $('#trash').append(...LIXO.map(card));
+}
+
+/* ---------- pintura (só atualiza o que mudou) ---------- */
+function lucroDe(id){ return state.lucros.filter(l=>l.ideaId===id).reduce((a,l)=>a+(+l.amount||0),0); }
+function diasDesde(iso){ if(!iso) return null; const t = Date.parse(iso); return isFinite(t) ? Math.floor((Date.now()-t)/864e5) : null; }
+function setVal(el, v){ if(document.activeElement!==el && el.value!==v) el.value = v; }
+
+function paintIdea(ide){
+  const r = refs[ide.id], it = get(ide.id), total = totalPassos(ide);
+  const feitos = Object.keys(it.done).filter(k=>it.done[k]).length;
+  const pst = STATUS.find(s=>s[0]===it.status) || STATUS[0];
+  r.pill.textContent = pst[1]; r.pill.dataset.st = it.status;
+  r.progText.textContent = `${feitos}/${total} passos`;
+  r.progBar.style.width = (total? feitos/total*100 : 0) + '%';
+  const lt = lucroDe(ide.id);
+  r.lucroTot.textContent = brl(lt);
+  r.lucroTot.className = 'num ' + (lt>0?'pos-t':lt<0?'neg-t':'');
+  r.steps.forEach((s,k)=>{ const on = !!it.done[k]; s.cb.checked = on; s.row.classList.toggle('done',on); });
+  if(document.activeElement!==r.status) r.status.value = it.status;
+  r.metricVal.textContent = it.metric||0;
+  r.metricBar.style.width = Math.min(100,(it.metric||0)/ide.metrica.meta*100)+'%';
+  setVal(r.next, it.next||''); setVal(r.notes, it.notes||'');
+
+  const dias = diasDesde(it.updatedAt);
+  r.activity.replaceChildren();
+  if(it.updatedAt){
+    r.activity.append(`Última atividade: ${dias===0?'hoje':dias===1?'ontem':'há '+dias+' dias'}${it.startedAt?' · iniciada em '+fmtData(it.startedAt):''}`);
+    if(it.status==='andamento' && dias>=7) r.activity.append(h('div',{class:'alert',style:'margin-top:6px',text:`Parada há ${dias} dias. Defina a próxima ação ou pause a ideia.`}));
+  } else r.activity.append('Ainda sem atividade. Marque o primeiro passo para começar.');
+
+  const mine = state.lucros.filter(l=>l.ideaId===ide.id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.createdAt||'').localeCompare(a.createdAt||''));
+  r.list.replaceChildren();
+  if(!mine.length) r.list.append(h('li',{class:'empty',style:'padding-top:8px',text:'Nenhum lucro registrado ainda.'}));
+  mine.forEach(l=>{
+    const ask = confirming.has(l.id);
+    r.list.append(h('li',{class:'lanc'},
+      h('span',{class:'d',text:fmtData(l.date)}),
+      h('span',{class:'nt',text:l.note||''}),
+      h('span',{class:'num '+(l.amount<0?'neg-t':'pos-t'),text:brlSigned(l.amount)}),
+      h('button',{class:'btn link x',type:'button',text:ask?'Confirmar exclusão':'Excluir',onclick:()=>{
+        if(ask){ confirming.delete(l.id); delLucro(l.id); } else { confirming.add(l.id); paint(); setTimeout(()=>{ if(confirming.delete(l.id)) paint(); },4000); }
+      }})));
+  });
+}
+
+function paintKpis(){
+  const totalLucro = state.lucros.reduce((a,l)=>a+(+l.amount||0),0);
+  const mes = hoje().slice(0,7);
+  const lucroMes = state.lucros.filter(l=>(l.date||'').startsWith(mes)).reduce((a,l)=>a+(+l.amount||0),0);
+  const andamento = IDEIAS.filter(i=>['andamento','faturando'].includes(get(i.id).status)).length;
+  const passos = IDEIAS.reduce((a,i)=>a+Object.keys(get(i.id).done).filter(k=>get(i.id).done[k]).length,0);
+  const passosT = IDEIAS.reduce((a,i)=>a+totalPassos(i),0);
+  const k = (l,v,s,bar,cls) => h('div',{class:'kpi'}, h('span',{class:'l',text:l}), h('span',{class:'v '+(cls||''),text:v}), bar||null, h('span',{class:'s',text:s}));
+  const barOf = (p,pos) => h('div',{class:'bar '+(pos?'pos':'')}, h('i',{style:`width:${Math.max(0,Math.min(100,p))}%`}));
+  $('#kpis').replaceChildren(
+    k('Lucro total registrado', brl(totalLucro), `${state.lucros.length} lançamento${state.lucros.length===1?'':'s'}`, null, totalLucro>0?'pos-t':totalLucro<0?'neg-t':''),
+    k('Lucro neste mês', brl(lucroMes), `Meta de 2027 pede ${brl(META_MES)} por mês`, barOf(lucroMes/META_MES*100,true), lucroMes<0?'neg-t':''),
+    k('Ideias em andamento', `${andamento} de ${IDEIAS.length}`, 'Andamento ou gerando lucro', barOf(andamento/IDEIAS.length*100)),
+    k('Passos concluídos', `${passos}/${passosT}`, passosT? Math.round(passos/passosT*100)+'% do plano':'', barOf(passosT?passos/passosT*100:0))
+  );
+}
+
+function paintHist(){
+  const tb = $('#hist tbody'); tb.replaceChildren();
+  const rows = state.lucros.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.createdAt||'').localeCompare(a.createdAt||''));
+  if(!rows.length){ tb.append(h('tr',{},h('td',{colspan:'4',class:'empty',text:'Nenhum lançamento ainda. Registre o primeiro lucro dentro de uma das ideias.'}))); return; }
+  rows.forEach(l=>{
+    const nome = (IDEIAS.find(i=>i.id===l.ideaId)||{}).nome || l.ideaId;
+    tb.append(h('tr',{},h('td',{class:'num',text:fmtData(l.date)}),h('td',{text:nome}),h('td',{class:'muted',text:l.note||''}),h('td',{class:'r num '+(l.amount<0?'neg-t':'pos-t'),text:brlSigned(l.amount)})));
+  });
+}
+
+function paint(){ paintKpis(); IDEIAS.forEach(paintIdea); paintHist(); }
+
+/* ---------- inicialização ---------- */
+async function init(){
+  buildStatic(); paint();
+  try{
+    const d = await api('GET', '/api/estado');
+    state.ideas = d.ideas || {}; state.lucros = d.lucros || [];
+    setSync('salvo');
+  }catch(e){
+    setSync('erro'); $('#sync').textContent = 'Servidor local fora do ar. Rode iniciar.bat';
+  }
+  paint();
+}
+init();
+</script>
+</body></html>
