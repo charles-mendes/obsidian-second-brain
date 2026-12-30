@@ -4,7 +4,7 @@
 
 Este modo treina **ouvir**. Você não escuta o áudio: o `scripts/escuta.py` gera e toca no PC e devolve um **JSON**. Só funciona no PC do aluno (precisa de som e janela). Na nuvem, avise e ofereça outro modo.
 
-**No app English Hub**, o `tocar` e o `ouvir` mostram o **player no navegador** (embaixo da tela do chat) e devolvem o mesmo JSON; nos avisos, diga "painel" em vez de "janela". Sem o app, abre a janela do PC.
+**No app English Hub**, o `tocar` e o `ouvir` mostram o **player no navegador** (dentro da conversa, no chat) e devolvem o mesmo JSON; nos avisos, diga "painel" em vez de "janela". Sem o app, abre a janela do PC.
 
 ### Como chamar o programa
 Bash, com o mesmo Python da fala (sem ele, `python` ou `py`):
@@ -24,11 +24,11 @@ S="$(git rev-parse --show-toplevel)/.claude/skills/english-drill/scripts/escuta.
 # 🙈 NÃO ABRA este comando: o texto do áudio está nele.
 # Feche os olhos para o que vem abaixo.
 #
-"$PY" "$S" gerar --voz en-GB-SoniaNeural --slug routine --texto - <<'EOF'
+"$PY" "$S" gerar --voz en-US-AriaNeural --slug routine --texto - <<'EOF'
 <texto>
 EOF
 ```
-- **Vozes**: `en-US-AriaNeural`, `en-US-GuyNeural`, `en-GB-SoniaNeural`, `en-GB-RyanNeural`. Alterne a cada sessão, entre sotaque americano e britânico, e diga qual é (`🇬🇧 voz britânica`).
+- **Vozes**: `en-US-AriaNeural`, `en-US-GuyNeural`, `en-US-JennyNeural`, `en-US-AndrewNeural`. **Só inglês americano**: o aluno pediu, não use vozes `en-GB`. Alterne entre essas vozes a cada sessão (feminina e masculina).
 - O `conferir` também recebe o ditado pelo stdin (`--escrito - <<'EOF'`).
 - Frases inventadas: sem nomes completos nem dados pessoais do aluno (o texto vai para o serviço de voz da Microsoft).
 - Veio `erro` → explique em 1 linha. Faltou dependência: `pip install -r .claude/skills/english-drill/scripts/requirements.txt`. Faltou o ffmpeg: `winget install ffmpeg`.

@@ -27,7 +27,7 @@ sys.dont_write_bytecode = True  # não criar __pycache__ dentro do vault
 from fala import RAIZ, Argumentos, Falha, avisar, comparar, relativo
 import hub
 
-VOZES = ["en-US-AriaNeural", "en-US-GuyNeural", "en-GB-SoniaNeural", "en-GB-RyanNeural"]
+VOZES = ["en-US-AriaNeural", "en-US-GuyNeural", "en-US-JennyNeural", "en-US-AndrewNeural"]  # só inglês americano (pedido do aluno)
 LENTO = 0.8                # velocidade da versão lenta
 MAX_TOCAR = 480            # o Claude Code só espera 10 min pelo comando
 METADADOS = ("frases.json", "transcricao.json")

@@ -245,14 +245,14 @@ async function enviar(texto) {
         else if (ev.t === 'acao') { ac.push(ev.v); live = ev.v; draw(); }
         else if (ev.t === 'fim') fim = ev;
         else if (ev.t === 'midia') {
-          if (ev.tipo === 'completo') { // o player entra no chat, no ponto em que foi tocado, e fica lá
-            if (txt) paint(txt, ''); else b.closest('.msg').remove();
-            abreMidia(ev); txt = ''; bq = null; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
-          } else { abreMidia(ev); $('in').focus(); }
+          // todo player (áudio completo, frase do ditado, gravação de fala) entra no chat, no ponto em que apareceu, e fica lá
+          if (txt) paint(txt, ''); else b.closest('.msg').remove();
+          abreMidia(ev); txt = ''; bq = null; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>');
+          if (ev.tipo !== 'completo') $('in').focus();
         }
         else if (ev.t === 'midia_fim') {
           const cc = cartas.get(ev.id);
-          if (cc && cc.paraChat) { cartas.delete(ev.id); cc.el.classList.add('inl'); if (txt) paint(txt, ''); else b.closest('.msg').remove(); chatAudio(cc.el); txt = ''; bq = null; live = null; b = bubble('a', '<div class="typing"><span></span><span></span><span></span></div>'); }
+          if (cc && cc.paraChat) cartas.delete(ev.id); // frase concluída: o player já está no chat e fica lá para ouvir de novo
           else fechaMidia(ev.id);
         }
         else if (ev.t === 'painel') { pills(ev.kpi); if (!$('painel').hidden || $('painel').src) $('painel').src = '/painel?x=' + Date.now(); }
@@ -274,7 +274,7 @@ async function enviar(texto) {
 // ── fala e escuta no navegador (no lugar das janelas do PC) ──
 const cartas = new Map();
 const mmss = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
-function fechaMidia(id) { const c = cartas.get(id); if (!c) return; try { c.limpar && c.limpar(); } catch {} c.el.remove(); cartas.delete(id); }
+function fechaMidia(id) { const c = cartas.get(id); if (!c) return; try { c.limpar && c.limpar(); } catch {} (c.el.closest('.msg') || c.el).remove(); cartas.delete(id); }
 function fimMidia(id, corpo) {
   const c = cartas.get(id); if (c && c.enviado) return; if (c) c.enviado = true;
   const bin = corpo instanceof ArrayBuffer;
@@ -285,7 +285,7 @@ function playerHistorico(x) { const el = document.createElement('div'); el.class
 function abreMidia(m) {
   if (cartas.has(m.id)) return;
   const el = document.createElement('div'); el.className = 'mid';
-  if (m.tipo === 'completo') { el.classList.add('inl'); chatAudio(el); } else $('dock').appendChild(el);
+  el.classList.add('inl'); chatAudio(el);
   const c = { el, enviado: false }; cartas.set(m.id, c);
   if (m.tipo === 'fala') cartaFala(c, m); else cartaAudio(c, m);
 }

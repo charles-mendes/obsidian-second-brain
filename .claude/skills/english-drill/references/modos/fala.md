@@ -4,7 +4,7 @@
 
 Você **não escuta áudio**. O `scripts/fala.py` grava e transcreve no PC e devolve um **JSON**: é ele que você lê. Só funciona no PC do aluno (precisa de microfone e janela). Na nuvem, avise e ofereça outro modo.
 
-**No app English Hub** (chat no navegador) o programa detecta o app sozinho (variáveis `ENGLISH_HUB_URL`/`ENGLISH_HUB_SEGREDO`) e usa o **microfone do navegador**: o painel de gravação aparece embaixo da tela do chat, em vez da janela do PC. O comando, o JSON e o fluxo são os mesmos; só troque "janela" por "painel" nos avisos. Sem o app, abre a janela de sempre.
+**No app English Hub** (chat no navegador) o programa detecta o app sozinho (variáveis `ENGLISH_HUB_URL`/`ENGLISH_HUB_SEGREDO`) e usa o **microfone do navegador**: o painel de gravação aparece dentro da conversa, no chat, em vez da janela do PC. O comando, o JSON e o fluxo são os mesmos; só troque "janela" por "painel" nos avisos. Sem o app, abre a janela de sempre.
 
 **Limite** (diga 1 vez, na 1ª sessão de `fala` do Histórico): o Whisper mostra se **você foi entendido**, não se o sotaque está perfeito. Ele tende a "adivinhar" palavras, então é mais tolerante que um nativo.
 
