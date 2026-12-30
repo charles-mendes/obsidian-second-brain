@@ -325,6 +325,12 @@ for (const f of lsDir(dirE('6 - Prática', 'Resumos de Vídeos')).filter((x) => 
   const t = ler(dirE('6 - Prática', 'Resumos de Vídeos', f)), fm = (k) => (t.match(new RegExp('^' + k + ':\\s*(.+)$', 'm')) || [])[1] || '';
   materiais.push({ cat: 'Vídeo', titulo: limpa((t.match(/^# (?:Vídeo - )?(.+)$/m) || [, f])[1]), det: [fm('canal'), wiki((secPre(secoes(t), 'Ideia principal').find((l) => l.trim()) || '')).slice(0, 230)].filter(Boolean).join(' · '), data: fm('assistido'), link: fm('link') });
 }
+// Vídeos de entrevista da Lista de Vídeos (ainda sem resumo): aparecem como material para assistir, sem duplicar os que já têm resumo
+{ const lista = ler(dirE('6 - Prática', 'Vídeos', 'Lista de Vídeos.md')), sec = (lista.split(/^## Extra — entrevistas.*$/m)[1] || '').split(/^## /m)[0];
+  for (const l of sec.split('\n').filter((x) => /^\|\s*(⬜|🔄|✅)/.test(x))) {
+    const c = l.split('|').map((x) => x.trim()), m = (c[2] || '').match(/^(.*?)\s*·\s*\[(.+)\]\((.+)\)$/), id = m && (m[3].match(/[?&]v=([\w-]+)/) || [])[1];
+    if (m && id && !materiais.some((x) => x.link && x.link.includes(id))) materiais.push({ cat: 'Para assistir', titulo: m[2], det: `${m[1]} · ${c[3]} min · entrevista de emprego (${c[1] === '✅' ? 'assistido' : 'para assistir'})`, data: '', link: m[3] });
+  } }
 for (const f of lsDir(dirE('3 - Livro de Gramática', 'Apostilas')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Apostila', titulo: f.replace(/\.md$/, ''), det: 'Apostila gerada pela skill para a unidade do livro.', data: '', link: '' });
 for (const f of lsDir(dirE('5 - Meus Erros', 'Aulas PowerPoint')).filter((x) => x.endsWith('.pptx')).sort()) materiais.push({ cat: 'Aula PPT', titulo: f.replace(/\.pptx$/, ''), det: '9 slides com roteiro do professor, para estudar e depois ensinar.', data: '', link: '' });
 for (const f of lsDir(dirE('2 - Aulas da Professora', 'Análise das Aulas')).filter((x) => x.endsWith('.md'))) materiais.push({ cat: 'Análise', titulo: f.replace(/\.md$/, ''), det: 'Análise das aulas da professora.', data: '', link: '' });

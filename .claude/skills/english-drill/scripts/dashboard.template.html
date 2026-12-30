@@ -131,7 +131,7 @@ button.mais{display:block;margin:14px auto 0;background:var(--l0);color:var(--tx
   <div class="nl">Detalhes</div>
     <a href="#/sessoes">◷ Sessões</a><a href="#/erros">✎ Erros</a><a href="#/vocab">Aa Palavras</a><a href="#/livro">▥ Unidades do livro</a><a href="#/mapa">◈ Mapa mental</a><a href="#/regras">✦ Minhas regras</a><a href="#/material">❖ Materiais</a>
   </nav>
-  <div class="side-f"><div id="gen"></div><button class="th" id="th">☾ / ☀ Tema</button></div>
+  <div class="side-f"><div id="gen"></div><button class="th" id="term" hidden title="Abre o terminal do computador na pasta do projeto">⌨️ Abrir Terminal</button><button class="th" id="th">☾ / ☀ Tema</button></div>
 </aside>
 <main>
   <div id="detail" hidden></div>
@@ -543,6 +543,7 @@ function flow(nodes, edges, W, H) {
 }
 
 // tema + menu ativo
+if (location.protocol.startsWith('http')) { $('term').hidden = false; $('term').onclick = () => fetch('/api/terminal', { method: 'POST' }); } // só funciona quando aberto pelo English Hub
 $('th').onclick = () => { const t = document.documentElement; t.dataset.theme = t.dataset.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('en-theme', t.dataset.theme); };
 if (localStorage.getItem('en-theme')) document.documentElement.dataset.theme = localStorage.getItem('en-theme');
 const links = [...document.querySelectorAll('#nav a')];
@@ -762,7 +763,7 @@ VIEWS.regras = {
 };
 
 // ─── Materiais (detalhe) ───
-const CATS = ['Vídeo', 'Apostila', 'Aula PPT', 'Análise', 'Deck Anki', 'Vocabulário', 'Prática'];
+const CATS = ['Vídeo', 'Para assistir', 'Apostila', 'Aula PPT', 'Análise', 'Deck Anki', 'Vocabulário', 'Prática'];
 VIEWS.material = {
   title: '▤ Biblioteca de materiais', sub: 'Vídeos resumidos, apostilas, aulas em PowerPoint, decks do Anki, notas de vocabulário e práticas de fala e escuta.',
   defs: [

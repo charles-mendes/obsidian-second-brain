@@ -229,6 +229,13 @@ const server = http.createServer(async (req, res) => {
       if (ocupado) return json(res, 409, { erro: 'Aguarde a resposta terminar.' });
       sessao = { id: null }; historico = []; salvar(); return json(res, 200, { ok: true });
     }
+    if (req.method === 'POST' && u.pathname === '/api/terminal') {   // abre o terminal do PC na pasta do projeto (raiz do repositório)
+      const opts = { detached: true, stdio: 'ignore', windowsHide: false, cwd: raiz };
+      if (process.platform === 'win32') spawn('cmd.exe', ['/c', 'start', '', '/D', raiz, 'powershell.exe', '-NoExit'], opts).unref();
+      else if (process.platform === 'darwin') spawn('open', ['-a', 'Terminal', raiz], opts).unref();
+      else spawn('x-terminal-emulator', [], opts).unref();
+      return json(res, 200, { ok: true, pasta: raiz });
+    }
     if (req.method === 'POST' && u.pathname === '/api/parar') {
       if (ocupado) { ocupado.abortado = true; ocupado.child.kill(); }
       return json(res, 200, { ok: true });

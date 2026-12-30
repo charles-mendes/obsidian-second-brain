@@ -87,6 +87,7 @@ textarea{flex:1;background:transparent;border:0;outline:0;color:var(--tx);font:i
   <div class="nl">Ações rápidas</div>
   <div id="qs"></div>
   <div class="side-f">
+    <button class="btn" id="term" title="Abre o terminal do computador na pasta do projeto">⌨️ Abrir Terminal</button>
     <button class="btn" id="th">☾ / ☀ Tema</button>
     <div style="font-size:11.5px;color:var(--mu);padding:0 4px">Usa a sua assinatura do Claude Code, sem API. As respostas gravam no Caderno e atualizam o painel.</div>
   </div>
@@ -386,6 +387,7 @@ $('in').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKe
 const resize = () => { const t = $('in'); t.style.height = 'auto'; t.style.height = Math.min(180, t.scrollHeight) + 'px'; };
 $('in').addEventListener('input', resize);
 $('nova').onclick = async () => { if (busy) return; if (!confirm('Começar uma nova conversa? O histórico desta tela é apagado (o Caderno e o Perfil continuam).')) return; await fetch('/api/nova', { method: 'POST' }); welcome(); };
+$('term').onclick = () => fetch('/api/terminal', { method: 'POST' });
 $('th').onclick = () => { const t = document.documentElement; t.dataset.theme = t.dataset.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('eh-theme', t.dataset.theme); };
 if (localStorage.getItem('eh-theme')) document.documentElement.dataset.theme = localStorage.getItem('eh-theme');
 
