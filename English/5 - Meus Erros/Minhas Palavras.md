@@ -16,12 +16,11 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] electricity bill (i-lék-TRÍ-sâ-ti bíl) = conta de luz · ex.: The electricity bill is high. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-27
 - [ ] get (guét) = receber, conseguir · ex.: I get a lot of emails. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
 - [ ] leave (líiv) = sair de (um lugar) · ex.: I leave home at 8. · aprendida 2026-11-23 · caixa 3 · revisar 2026-12-09
-- [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×4 · caixa 2 · revisar 2026-12-30
-- [ ] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · caixa 3 · revisar 2026-12-30
+- [ ] meeting (MÍI-tin) = reunião · ex.: The meeting is at 10. · aprendida 2026-11-24 ×4 · caixa 3 · revisar 2027-01-06
 - [ ] miss (mís) = perder (ônibus, voo, prazo), sentir falta · ex.: I always miss the bus. · aprendida 2026-11-27 ×2 · caixa 3 · revisar 2026-12-29
 - [ ] groceries (GRÔU-sâ-riz) = compras de mercado, mantimentos · ex.: I buy groceries on Saturdays. · aprendida 2026-12-01 · caixa 2 · revisar 2026-12-25
 - [ ] hungry (RÂN-gri, h soprado) = com fome (≠ angry, ÉN-gri = com raiva) · ex.: The kids are hungry. · aprendida 2026-12-02 · caixa 2 · revisar 2026-12-10
-- [ ] service (SÂR-vis) = culto (de igreja), também serviço · ⚠️ cult = seita · ex.: The service is at 7. · aprendida 2026-12-02 ×4 · caixa 1 · revisar 2026-12-28
+- [ ] service (SÂR-vis) = culto (de igreja), também serviço · ⚠️ cult = seita · ex.: The service is at 7. · aprendida 2026-12-02 ×4 · caixa 2 · revisar 2027-01-02
 - [ ] soda (SÔU-dâ) = refrigerante · ⚠️ refrigerator (ri-FRÍ-djâ-rêi-târ) = geladeira · ex.: A burger and a soda, please. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] spend (spénd) = gastar (dinheiro), passar (tempo) · ⚠️ não existe "expend" no dia a dia · ex.: I spend a lot on food. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
 - [ ] trip (tríp) = viagem (uma viagem específica) · travel = viajar (verbo) · ex.: Our first trip to the Caribbean. · aprendida 2026-12-03 · caixa 1 · revisar 2026-12-04
@@ -61,7 +60,12 @@ Palavras que o aluno não sabia, com pronúncia aproximada ("como brasileiro lê
 - [ ] niece (NÍIS) = sobrinha (≠ cousin, KÂ-zin = prima) · ex.: My niece is five. · aprendida 2026-12-22 · caixa 1 · revisar 2026-12-23
 - [ ] turn (TÂRN) = vez (de fazer algo); também virar · ex.: Wait your turn. · aprendida 2026-12-22 · caixa 1 · revisar 2026-12-23
 - [ ] after that (ÉF-târ dhét) = depois disso · ex.: I worked, and after that I went home. · aprendida 2026-12-23 · caixa 1 · revisar 2026-12-24
+- [ ] scare (SKÉR) = assustar · ex.: Don't scare the cat. · aprendida 2026-12-30 · caixa 1 · revisar 2026-12-31
+- [ ] coat (KÔUT) = casaco, sobretudo · ex.: It's cold, take your coat. · aprendida 2026-12-30 · caixa 1 · revisar 2026-12-31
+- [ ] turn around (târn â-RÁUND) = virar-se, dar meia-volta (≠ look around = olhar ao redor) · ex.: Please turn around. · aprendida 2026-12-30 · caixa 1 · revisar 2026-12-31
 
 ## Conhecidas
 
 Palavras que saíram da lista "Aprendendo" (mantidas aqui como histórico).
+
+- [x] meet (míit) = encontrar, conhecer · ex.: I meet my team on Mondays. · aprendida 2026-11-24 ×5 · conhecida 2026-12-30

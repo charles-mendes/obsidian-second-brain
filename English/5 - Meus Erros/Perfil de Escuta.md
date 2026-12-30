@@ -10,20 +10,20 @@ tags:
 Gerado por `escuta-perfil.mjs` a partir dos itens `#escuta` do [[Caderno de Erros]] (modos `escuta`, `ditado` e `video`). Não edite à mão.
 Aqui estão os **sons** que você não ouve, não a gramática: para a gramática, veja o [[Perfil de Erros]].
 
-Última atualização: 2026-12-29 · 10 erros de escuta registrados
+Última atualização: 2026-12-30 · 15 erros de escuta registrados
 
 > [!tip] Seus sons mais difíceis agora
-> 1. **Palavras coladas (want to, did you, on it)** (5 abertos)
-> 2. **Final da palavra some (-ed, -s, plural)** (4 abertos)
-> 3. **Sons parecidos (want x one, call x cool, ship x sheep)** (2 abertos)
+> 1. **Palavras coladas (want to, did you, on it)** (6 abertos)
+> 2. **Final da palavra some (-ed, -s, plural)** (5 abertos)
+> 3. **Sons parecidos (want x one, call x cool, ship x sheep)** (5 abertos)
 
 ## Causas
 
 | # | Causa | Vezes | Abertos | Dominados |
 |---|---|---|---|---|
-| E3 | [[#Palavras coladas (want to, did you, on it)]] | 5 | 5 | 0 |
-| E1 | [[#Final da palavra some (-ed, -s, plural)]] | 4 | 4 | 0 |
-| E5 | [[#Sons parecidos (want x one, call x cool, ship x sheep)]] | 2 | 2 | 0 |
+| E3 | [[#Palavras coladas (want to, did you, on it)]] | 6 | 6 | 0 |
+| E1 | [[#Final da palavra some (-ed, -s, plural)]] | 5 | 5 | 0 |
+| E5 | [[#Sons parecidos (want x one, call x cool, ship x sheep)]] | 5 | 5 | 0 |
 | E2 | [[#Palavra fraca (a, the, to, of, it, in, and)]] | 1 | 1 | 0 |
 
 ## Palavras coladas (want to, did you, on it)
@@ -38,6 +38,7 @@ Aqui estão os **sons** que você não ouve, não a gramática: para a gramátic
 - 🔄 *on it* — ouvi all want → ✅ era on it · desde 2026-12-23
 - 🔄 *based in* — ouvi "space is" → ✅ based in (BÊIST in) · desde 2026-12-27
 - 🔄 *linked* — ouvi "I have a link than" → ✅ I'll have it linked in (LÍNKT in) · desde 2026-12-27
+- 🔄 *in his* — ouvi "is he" → ✅ era "in his" (ín-iz) · desde 2026-12-30
 
 ## Final da palavra some (-ed, -s, plural)
 
@@ -50,6 +51,7 @@ Aqui estão os **sons** que você não ouve, não a gramática: para a gramátic
 - 🔄 *opened* — ouvi open → ✅ era opened · desde 2026-12-23
 - 🔄 *based in* — ouvi "space is" → ✅ based in (BÊIST in) · desde 2026-12-27
 - 🔄 *linked* — ouvi "I have a link than" → ✅ I'll have it linked in (LÍNKT in) · desde 2026-12-27
+- 🔄 *standing* — ouvi "stand" → ✅ era "was standing" (STÉN-din) · desde 2026-12-30
 
 ## Sons parecidos (want x one, call x cool, ship x sheep)
 
@@ -60,6 +62,9 @@ Aqui estão os **sons** que você não ouve, não a gramática: para a gramátic
 **Meus erros:**
 - 🔄 *call* — ouvi "cool" → ✅ call (kól) · desde 2026-12-21
 - 🔄 *want* — ouvi "one more details" → ✅ You guys want more details (uânt) · desde 2026-12-27
+- 🔄 *under* — ouvi "on" → ✅ era "under" (ÂN-dâr) · desde 2026-12-30
+- 🔄 *held* — ouvi "hand" → ✅ era "held" (HÉLD) · desde 2026-12-30
+- 🔄 *came* — ouvi "can" → ✅ era "came" (KÊIM) · desde 2026-12-30
 
 ## Palavra fraca (a, the, to, of, it, in, and)
 

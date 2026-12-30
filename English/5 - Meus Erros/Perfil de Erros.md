@@ -10,17 +10,17 @@ Mantido pela skill /english-drill. Ela **lê** este arquivo no início de cada s
 As contagens são recalculadas a partir das tags (#p1, #p2…) do [[Caderno de Erros]].
 Explicação de cada padrão e a lista completa dos erros: [[Padrões de Erro]].
 
-Última atualização: 2026-12-28
+Última atualização: 2026-12-30
 
 ## Padrões
 
 | # | Padrão | Exemplos reais do aluno | Quantas vezes | Abertos |
 |---|---|---|---|---|
 | 8 | **Calcos do português** | *bill of light* · *a shield **new*** · *shoot **in my*** (atirou em mim) · *water bill → **bill of water*** · *hoje de manhã → **today early*** | 60 | 40 |
-| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 53 | 15 |
+| 11 | **Verbo depois de *to* / *did* / *does* / modal fora da forma base** | *Kevin doesn't **plays*** · *I can **training*** · *forgot to **paid*** | 55 | 15 |
 | 10 | **Tempo verbal não segue a própria palavra de tempo** (*usually* = presente; *last Sunday* = passado) | *Yesterday he **brings**… usually he **bought*** (trocou os dois) · *Last Sunday we **goes*** · *last Friday she **order*** · *last Friday she **orderer*** · *Today I **wake** up at 7 am* | 31 | 13 |
 | 9 | **-s da 3ª pessoa** (esquece com he/she/it ou põe com I) | *Usually I works* · *I usually **plays*** · *she usually **order*** · *Usually Marta **order*** | 35 | 12 |
-| 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 34 | 11 |
+| 4 | **Preposição com lugar/movimento** | *went **at** office* · *left **at** house* · *got out **at** the building* · *went **to home*** | 35 | 11 |
 | 5 | **Palavras parecidas** | *bill x build* · *meeting x met x meet* · *play x player* | 13 | 8 |
 | 1 | **Volta pro presente no 2º verbo** depois de *and / but / so* | *paid the bill and **leave** home* · *found a blueprint and **building*** · *A player **shoot** me and **get** my loot* (sabia "shot" no teste!) | 18 | 6 |
 | 2 | **Regulariza verbo irregular** (-ed) | *thinked, teached, payed, costed* | 10 | 4 |
